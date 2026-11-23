@@ -1,0 +1,52 @@
+# Run `pre-commit install` once; hooks then run on every commit.
+# Local hooks call pinned tools via `python -m` (same versions as CI; also avoids
+# Windows Smart App Control blocking the generated .exe launchers).
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+      - id: check-yaml
+      - id: check-toml
+      - id: check-added-large-files
+        args: ["--maxkb=500"]
+      - id: check-merge-conflict
+      - id: detect-private-key
+
+  - repo: local
+    hooks:
+      - id: ruff-check
+        name: ruff check
+        entry: python -m ruff check --fix
+        language: system
+        types: [python]
+      - id: ruff-format
+        name: ruff format
+        entry: python -m ruff format
+        language: system
+        types: [python]
+      - id: mypy
+        name: mypy --strict
+        entry: python -m mypy core sim db server --strict
+        language: system
+        types: [python]
+        pass_filenames: false
+      - id: no-formatted-sql
+        name: no string-formatted SQL
+        entry: python scripts/check_sql_formatting.py
+        language: system
+        types: [python]
+        # tests/ contains deliberate bad-SQL examples for the guard's own tests.
+        files: ^(core|sim|db|server|scripts)/
+      - id: bandit
+        name: bandit
+        entry: python -m bandit -q -r core sim db server scripts -ll
+        language: system
+        types: [python]
+        pass_filenames: false
+      - id: detect-secrets
+        name: detect-secrets
+        entry: python -m detect_secrets.pre_commit_hook --baseline .secrets.baseline
+        language: system
+        exclude: ^\.secrets\.baseline$
