@@ -20,7 +20,7 @@ Status: ⬜ planned · 🟡 partial · ✅ done (with test / tool that proves it
 | 13 | Concurrency safety | locks + documented ordering; race test | M4 | ⬜ |
 | 14 | Pinned dependencies, no known CVEs | exact `==` pins; `pip-audit` in CI | M0 | ✅ |
 | 15 | Static analysis clean | `bandit -ll` in CI | M0 | ✅ |
-| 16 | Safe file paths | cache/log dirs from config, confined to `data/` and `logs/` | M2/M7 | ⬜ |
+| 16 | Safe file paths | map cache has a fixed name inside `data/` (`sim/loader.py`, tested); log path inside `logs/` still to come | M2/M7 | 🟡 |
 | 17 | Least exposure | binds `127.0.0.1` unless `HOST` set; README LAN warning | M7/M8 | 🟡 |
 
 ## Accepted pip-audit findings
