@@ -34,12 +34,12 @@ PostgreSQL 16 must be running locally (databases `dispatch` and `dispatch_test`)
 ## Quality gates (all must pass before every commit to main)
 
 ```bash
-ruff check . && ruff format --check .
-mypy core sim db server --strict
-pytest -q --cov=core --cov=sim --cov=db --cov=server --cov-fail-under=80
-bandit -q -r core sim db server scripts -ll
-pip-audit -r requirements.txt -r requirements-dev.txt
-pre-commit run --all-files
+python -m ruff check . && python -m ruff format --check .
+python -m mypy core sim db server --strict
+python -m pytest -q --cov=core --cov=sim --cov=db --cov=server --cov-fail-under=80
+python -m bandit -q -r core sim db server scripts -ll
+python -m pip_audit -r requirements.txt -r requirements-dev.txt
+python -m pre_commit run --all-files
 ```
 
 ## Docs
@@ -52,4 +52,5 @@ pre-commit run --all-files
 | Milestone | Status |
 |---|---|
 | M0 Scaffold | ✅ |
-| M1–M8 | ⬜ |
+| M1 OOP core | ✅ |
+| M2–M8 | ⬜ |
