@@ -11,7 +11,7 @@ Status: ⬜ planned · 🟡 partial · ✅ done (with test / tool that proves it
 | 4 | JWT HS256, ≤ 30 min expiry, claims validated, `none` rejected | `server/auth.py`, `algorithms=["HS256"]` fixed | M7 | ⬜ |
 | 5 | Role-based access on every non-public route | FastAPI dependency; 401/403 tests per route | M7 | ⬜ |
 | 6 | Strict input validation | Pydantic v2, `extra="forbid"`, bounds, enums, bbox check | M7 | ⬜ |
-| 7 | No SQL injection | ORM / bound `text()` only; `scripts/check_sql_formatting.py` in pre-commit + CI; bandit B608 | M0 | ✅ |
+| 7 | No SQL injection | ORM / bound `text()` only; `scripts/check_sql_formatting.py` (parses the code, does not follow variables) in pre-commit + CI; bandit B608 as second check | M0 | ✅ |
 | 8 | Rate limiting | slowapi per-IP limits on login and writes | M7 | ⬜ |
 | 9 | Request size limits | 16 KB body cap, pagination cap 200, WS message size + per-client queue cap | M7 | ⬜ |
 | 10 | CORS allowlist | `CORS_ORIGINS` from env, no `*` with credentials | M7 | ⬜ |
