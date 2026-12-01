@@ -54,4 +54,5 @@ python -m pre_commit run --all-files
 | M0 Scaffold | ✅ |
 | M1 OOP core | ✅ |
 | M2 Road graph and routing | ✅ |
-| M3–M8 | ⬜ |
+| M3 Traffic and incidents | ✅ |
+| M4–M8 | ⬜ |

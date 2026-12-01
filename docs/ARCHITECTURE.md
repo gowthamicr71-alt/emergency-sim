@@ -72,6 +72,24 @@ Anything else raises `InvalidStateTransitionError` and leaves the unit unchanged
   node can reach every other node. The map is saved with an atomic file replace, and the
   area is stored with it, so changing the area downloads a new map.
 
+## Traffic and incidents (M3)
+
+- **Congestion factor** per road, always >= 1: rush hour (default x1.8 from 08:00-10:00
+  and 17:00-20:00), random jams (x3-x5 for 10-20 minutes), floods (impassable for a set
+  time, then reopen by themselves). A jam and rush hour do not multiply: the slower wins.
+- **Closures** are stored only in `RoadGraph`; `TrafficModel.close_edge` passes them on.
+  A closure lasts until someone reopens the road.
+- **Thread safety:** all traffic data is one frozen snapshot, swapped in under a writer
+  lock. Route searches read it without a lock (thousands of reads per search, one write
+  per tick).
+- **Incident arrivals** are a seeded Poisson process. The rate is higher in rush hour, so
+  we use *thinning*: draw exponential gaps at the highest rate and keep each candidate
+  with probability rate(t) / highest rate.
+- **Repeatability:** one seed is split into two independent streams (arrivals, service
+  times). The same seed gives the same incidents whatever the tick length.
+- **Service time** on scene is log-normal with a configurable mean per incident type.
+- Simulation time 0 is midnight of day 1.
+
 ## Concurrency (filled in at M4)
 
 - Lock ordering rule: **always acquire `_queue_lock` before `_units_lock`**.
