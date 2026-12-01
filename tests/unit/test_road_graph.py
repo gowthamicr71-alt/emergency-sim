@@ -107,6 +107,29 @@ def test_same_node_cannot_be_added_twice() -> None:
         graph.add_node(1, 12.0, 77.0)
 
 
+def test_lists_of_nodes_and_edges_have_a_fixed_order() -> None:
+    """Nodes in the order added; edges grouped by start node, then in the order added."""
+    graph = diamond().to_road_graph()
+    assert graph.node_ids() == [1, 2, 3, 4, 5]
+    assert graph.edge_ids() == [(1, 2, 0), (1, 3, 0), (2, 4, 0), (3, 4, 0)]
+
+
+def test_edge_ids_include_closed_roads() -> None:
+    graph = diamond().to_road_graph()
+    graph.close_edge(1, 2)
+    assert (1, 2, 0) in graph.edge_ids()
+
+
+def test_position_and_has_edge() -> None:
+    graph = diamond().to_road_graph()
+    assert graph.position(2) == (12.901, 77.481)
+    assert graph.has_edge(1, 2, 0)
+    assert not graph.has_edge(2, 1, 0)
+    assert not graph.has_edge(1, 2, 1)
+    with pytest.raises(ValueError, match="99"):
+        graph.position(99)
+
+
 # ------------------------------------------------------------ nearest node
 
 

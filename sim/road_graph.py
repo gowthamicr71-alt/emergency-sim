@@ -104,6 +104,28 @@ class RoadGraph:
         """Return True if the junction exists."""
         return node_id in self._positions
 
+    def has_edge(self, u: int, v: int, key: int = 0) -> bool:
+        """Return True if the road exists (open or closed)."""
+        return (u, v, key) in self._edge_ids
+
+    def node_ids(self) -> list[int]:
+        """Return all junctions in the order they were added."""
+        return list(self._positions)
+
+    def edge_ids(self) -> list[EdgeId]:
+        """Return all roads (open and closed), grouped by start node.
+
+        A fixed order matters: the traffic model picks random roads from this
+        list, and the same seed must always pick the same roads.
+        """
+        return [(e.u, e.v, e.key) for edges in self._adjacency.values() for e in edges]
+
+    def position(self, node_id: int) -> tuple[float, float]:
+        """Return (lat, lon) of a junction."""
+        if node_id not in self._positions:
+            raise ValueError(f"unknown node {node_id}")
+        return self._positions[node_id]
+
     def straight_line_m(self, node_a: int, node_b: int) -> float:
         """Return the straight-line distance between two nodes in metres."""
         return haversine_m(*self._positions[node_a], *self._positions[node_b])
@@ -161,7 +183,6 @@ class RoadGraph:
 
     def _existing_id(self, u: int, v: int, key: int) -> EdgeId:
         """Return the edge id, or raise an error if there is no such road."""
-        edge_id = (u, v, key)
-        if edge_id not in self._edge_ids:
-            raise ValueError(f"no edge {edge_id}")
-        return edge_id
+        if not self.has_edge(u, v, key):
+            raise ValueError(f"no edge {(u, v, key)}")
+        return (u, v, key)
