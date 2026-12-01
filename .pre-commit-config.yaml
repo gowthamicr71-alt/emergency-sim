@@ -1,21 +1,43 @@
 # Run `pre-commit install` once; hooks then run on every commit.
-# Local hooks call pinned tools via `python -m` (same versions as CI; also avoids
-# Windows Smart App Control blocking the generated .exe launchers).
+# Every hook calls a pinned tool from requirements-dev.txt via `python -m`, so the
+# versions match CI, and Windows Smart App Control does not block .exe launchers.
 repos:
-  - repo: https://github.com/pre-commit/pre-commit-hooks
-    rev: v5.0.0
-    hooks:
-      - id: trailing-whitespace
-      - id: end-of-file-fixer
-      - id: check-yaml
-      - id: check-toml
-      - id: check-added-large-files
-        args: ["--maxkb=500"]
-      - id: check-merge-conflict
-      - id: detect-private-key
-
   - repo: local
     hooks:
+      - id: trailing-whitespace
+        name: trim trailing whitespace
+        entry: python -m pre_commit_hooks.trailing_whitespace_fixer
+        language: system
+        types: [text]
+      - id: end-of-file-fixer
+        name: fix end of files
+        entry: python -m pre_commit_hooks.end_of_file_fixer
+        language: system
+        types: [text]
+      - id: check-yaml
+        name: check yaml
+        entry: python -m pre_commit_hooks.check_yaml
+        language: system
+        types: [yaml]
+      - id: check-toml
+        name: check toml
+        entry: python -m pre_commit_hooks.check_toml
+        language: system
+        types: [toml]
+      - id: check-added-large-files
+        name: check for added large files
+        entry: python -m pre_commit_hooks.check_added_large_files --maxkb=500
+        language: system
+      - id: check-merge-conflict
+        name: check for merge conflicts
+        entry: python -m pre_commit_hooks.check_merge_conflict
+        language: system
+        types: [text]
+      - id: detect-private-key
+        name: detect private key
+        entry: python -m pre_commit_hooks.detect_private_key
+        language: system
+        types: [text]
       - id: ruff-check
         name: ruff check
         entry: python -m ruff check --fix

@@ -8,4 +8,5 @@ mypy==2.4.1
 bandit==1.9.4
 pip-audit==2.10.1
 pre-commit==4.7.0
+pre-commit-hooks==5.0.0   # run via python -m (see .pre-commit-config.yaml)
 detect-secrets==1.5.0
