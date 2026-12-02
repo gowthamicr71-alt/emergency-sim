@@ -41,7 +41,8 @@ Every custom exception inherits from `DispatchError`.
 ```
           assign()            arrive()            complete()
   IDLE ─────────────► EN_ROUTE ─────────► ON_SCENE ─────────► RETURNING
-   ▲                                                              │
+   ▲  ◄── release() ──────┘                                       │
+   │      (no route found after reserving)                        │
    └────────────────────────── arrive() ──────────────────────────┘
 ```
 
@@ -90,11 +91,53 @@ Anything else raises `InvalidStateTransitionError` and leaves the unit unchanged
 - **Service time** on scene is log-normal with a configurable mean per incident type.
 - Simulation time 0 is midnight of day 1.
 
-## Concurrency (filled in at M4)
+## Dispatch, scheduling and concurrency (M4)
 
-- Lock ordering rule: **always acquire `_queue_lock` before `_units_lock`**.
-- No database or routing I/O while holding `_units_lock`.
-- Incidents and vehicles contain no locks themselves; the manager's locks protect them.
+### Strategies and policies
+
+| Interface | Implementations | Used for |
+|---|---|---|
+| `DispatchStrategy` | `NaiveStrategy` (straight line), `SmartStrategy` (A* time) | which unit goes |
+| `SchedulingPolicy` | `FCFSPolicy` (deque), `PriorityPolicy` (heap), `PriorityAgeingPolicy` (heap) | which incident goes next |
+
+- **Ageing on a heap:** priority = severity + rate × waiting time. Every incident ages
+  at the same rate, so the order depends only on `severity - rate × reported_at`, a
+  value fixed at report time. A normal heap therefore works (O(log n)).
+- **Requeue:** an incident that could not be dispatched goes back to the *front* under
+  FCFS, and to its normal place under the priority policies.
+- `SmartStrategy` takes an optional `eta_predictor` for the later ML model.
+
+### DispatchManager (producer–consumer)
+
+```
+ request threads ── report() ──►  [ queue: SchedulingPolicy ]  ── dispatch_next() ──► clock thread
+   (producers)                         _queue_lock                    (consumer)
+                                                                         │
+                                       [ units: dict id → Vehicle ] ◄────┘
+                                              _units_lock
+```
+
+| Shared state | Protected by |
+|---|---|
+| waiting queue, set of reported ids | `_queue_lock` |
+| unit registry, every `Vehicle`, current strategy | `_units_lock` |
+
+- **Lock ordering rule:** if both locks are ever needed, take `_queue_lock` first, then
+  `_units_lock`. Today no method holds both at once.
+- **Critical section:** "find idle units → choose one → mark it assigned" runs under
+  `_units_lock` as one step, so two threads can never take the same unit.
+- **No slow work under a lock:** saving to the database and the final route search run
+  with no lock held. The unit is reserved first, so nobody else can take it meanwhile;
+  if no route is found, the unit is released and the incident goes back in the queue.
+  (`SmartStrategy` does search routes inside the critical section, because the choice
+  depends on them. That is the cost of a better choice: about 58 ms per dispatch on the
+  real map with 9 units.)
+- **Save before queue:** `report()` saves the incident before queueing it, so nothing is
+  dispatched without a stored record.
+- **Race demo:** `use_locks=False` (demo only) plus a test hook that sleeps inside the
+  critical section. Without locks, all 60 threads pick the same unit and 59 incidents
+  are lost; with locks, 0. Without the sleep the race was not seen in 50 runs, because
+  Python's GIL rarely switches threads at that exact point. Rare is not never.
 
 ## Data model (filled in at M5)
 
