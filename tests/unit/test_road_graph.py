@@ -6,9 +6,10 @@ from typing import Any
 
 import pytest
 
+from core.geo import haversine_m
 from core.incident import Incident, IncidentType
 from core.vehicles import Ambulance, EdgeLike
-from sim.road_graph import Edge, RoadGraph, haversine_m
+from sim.road_graph import Edge, RoadGraph
 from tests.fixtures.graphs import diamond
 
 

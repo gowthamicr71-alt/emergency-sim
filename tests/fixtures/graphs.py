@@ -9,7 +9,8 @@ from __future__ import annotations
 import random
 from dataclasses import dataclass, field
 
-from sim.road_graph import Edge, RoadGraph, haversine_m
+from core.geo import haversine_m
+from sim.road_graph import Edge, RoadGraph
 
 
 @dataclass
