@@ -4,7 +4,7 @@ pytest-cov==7.1.0
 httpx==0.28.1
 networkx==3.6.1        # ONLY used in tests to verify our own Dijkstra / A*
 ruff==0.17.6
-mypy==2.4.1
+mypy==1.18.2   # newest mypy that runs as plain Python (2.x needs a compiled helper, librt)
 bandit==1.9.4
 pip-audit==2.10.1
 pre-commit==4.7.0

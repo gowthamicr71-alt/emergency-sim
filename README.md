@@ -29,7 +29,27 @@ pre-commit install
 copy .env.example .env      # then fill in real secrets
 ```
 
-PostgreSQL 16 must be running locally (databases `dispatch` and `dispatch_test`).
+> **Windows Smart App Control:** if it blocks compiled Python files (errors such as
+> "An Application Control policy has blocked this file"), reinstall the affected
+> package as plain Python (same version, only slower):
+> ```bash
+> python -m pip install --force-reinstall --no-deps --no-binary mypy mypy==1.18.2
+> set DISABLE_SQLALCHEMY_CEXT=1
+> python -m pip install --force-reinstall --no-deps --no-binary sqlalchemy SQLAlchemy==2.1.9
+> ```
+> All tools are run as `python -m <tool>` for the same reason. pydantic and numpy have
+> no plain-Python version; if those are blocked, develop inside a Linux container.
+
+PostgreSQL 16 must be running locally, with databases `dispatch` and `dispatch_test`
+owned by a normal (non-superuser) role. Put both URLs in `.env`, then:
+
+```bash
+python -m db.migrate        # create / update the tables in DATABASE_URL
+python -m db.seed           # stations, units and the admin user (needs ADMIN_PASSWORD)
+```
+
+The database tests wipe `TEST_DATABASE_URL`, whose name must end in `_test`. To run
+the other tests without PostgreSQL: `python -m pytest -m "not postgres"`.
 
 ## Quality gates (all must pass before every commit to main)
 
@@ -56,4 +76,5 @@ python -m pre_commit run --all-files
 | M2 Road graph and routing | ✅ |
 | M3 Traffic and incidents | ✅ |
 | M4 Dispatch, scheduling, concurrency | ✅ |
-| M5–M8 | ⬜ |
+| M5 Database | ✅ |
+| M6–M8 | ⬜ |
