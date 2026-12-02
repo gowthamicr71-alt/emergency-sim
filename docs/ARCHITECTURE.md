@@ -139,6 +139,35 @@ Anything else raises `InvalidStateTransitionError` and leaves the unit unchanged
   are lost; with locks, 0. Without the sleep the race was not seen in 50 runs, because
   Python's GIL rarely switches threads at that exact point. Rare is not never.
 
-## Data model (filled in at M5)
+## Data model (M5)
+
+```
+ app_user ─┬──< sim_run ──< incident >── incident_type
+           └────────────────< incident (reported_by, optional)
+ station ──< unit >── unit_type
+ unit ──< dispatch >── incident         (one dispatch per incident)
+ request_log                            (stands alone)
+```
+`A ──< B` means one A has many B (B holds the foreign key). All foreign keys use
+`ON DELETE RESTRICT`.
+
+- **3NF:** names of types live once in `unit_type` / `incident_type`; a dispatch does not
+  repeat the run id (it follows from its incident).
+- **Database rules:** CHECK constraints for every range and allowed value, unique
+  usernames / call signs / station names, one dispatch per incident.
+- **PostgreSQL objects** (`db/sql/postgres_objects.sql`, applied by migration 0001):
+  - view `v_open_incidents` (joins incident, type, dispatch, unit)
+  - trigger `trg_mark_unit_busy`: inserting a dispatch marks the unit `EN_ROUTE` and the
+    incident `DISPATCHED` in the same transaction
+  - indexes `idx_incident_run (run_id, reported_at)` and `idx_dispatch_unit (unit_id, assigned_at)`
+  - partial unique index `uq_dispatch_one_open_per_unit`: a unit can have only one
+    dispatch that is not completed, so the database also refuses double assignment
+- **Incident ids** come from the identity sequence (`Repository.next_incident_id`), so the
+  domain object has its id before it is saved.
+- **Sessions:** one short session per repository call; sessions are never shared
+  between threads.
+- **Times:** `*_at` columns of type double are simulation seconds; timestamp-with-time-zone
+  columns are real time.
+
 
 ## Simulation tick order (filled in at M6)
