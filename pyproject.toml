@@ -12,7 +12,6 @@ requires-python = ">=3.11"
 [tool.ruff]
 line-length = 100
 target-version = "py311"
-extend-exclude = ["db/migrations/versions"]
 
 [tool.ruff.lint]
 select = [
@@ -33,7 +32,9 @@ ignore = [
 ]
 
 [tool.ruff.lint.per-file-ignores]
-"tests/**" = ["S101", "D"]   # asserts are the point of tests
+# Tests: asserts are the point of tests; S105/S106 flag the fake passwords that
+# the password and seed tests need on purpose (no real secret is ever in a test).
+"tests/**" = ["S101", "S105", "S106", "D"]
 "**/__init__.py" = ["D104"]
 
 # ---------------------------------------------------------------- mypy
