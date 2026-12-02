@@ -48,7 +48,8 @@ class VehicleStatus(Enum):
 # Any change that is not listed here raises InvalidStateTransitionError.
 ALLOWED_TRANSITIONS: dict[VehicleStatus, frozenset[VehicleStatus]] = {
     VehicleStatus.IDLE: frozenset({VehicleStatus.EN_ROUTE}),
-    VehicleStatus.EN_ROUTE: frozenset({VehicleStatus.ON_SCENE}),
+    # EN_ROUTE -> IDLE is release(): a reserved unit for which no route was found.
+    VehicleStatus.EN_ROUTE: frozenset({VehicleStatus.ON_SCENE, VehicleStatus.IDLE}),
     VehicleStatus.ON_SCENE: frozenset({VehicleStatus.RETURNING}),
     VehicleStatus.RETURNING: frozenset({VehicleStatus.IDLE}),
 }
@@ -199,6 +200,22 @@ class Vehicle(ABC):
                 f"unit {self.unit_id} has not reached the end of its route"
             )
         self.status = next_status
+        self._replace_route(None)
+
+    def release(self) -> None:
+        """Cancel a reservation: a unit on its way becomes idle again.
+
+        Used when no route to the incident can be found after the unit was
+        reserved. Only an EN_ROUTE unit can be released; a RETURNING unit uses
+        ``arrive`` to become idle.
+        """
+        if self.status is not VehicleStatus.EN_ROUTE:
+            raise InvalidStateTransitionError(
+                f"unit {self.unit_id} cannot be released while {self.status.value}"
+            )
+        self._check_transition(VehicleStatus.IDLE)
+        self.status = VehicleStatus.IDLE
+        self.incident = None
         self._replace_route(None)
 
     def complete(self) -> None:

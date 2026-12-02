@@ -310,3 +310,26 @@ def test_parked_unit_does_not_move(status: VehicleStatus) -> None:
 def test_bad_time_step_is_rejected(bad_time: float) -> None:
     with pytest.raises(ValueError, match="dt_seconds"):
         make_ambulance().advance(bad_time, GRAPH)
+
+
+# ------------------------------------------------------------ release
+
+
+def test_reserved_unit_can_be_released_if_no_route_is_found() -> None:
+    unit = make_ambulance()
+    unit.assign(make_incident())
+    unit.release()
+    assert (unit.status, unit.incident, unit.route) == (VehicleStatus.IDLE, None, None)
+    unit.assign(make_incident())  # it can be used again
+    assert unit.status is VehicleStatus.EN_ROUTE
+
+
+@pytest.mark.parametrize(
+    "status", [VehicleStatus.IDLE, VehicleStatus.ON_SCENE, VehicleStatus.RETURNING]
+)
+def test_only_a_unit_on_its_way_can_be_released(status: VehicleStatus) -> None:
+    unit = ambulance_in(status)
+    before = (unit.status, unit.incident, unit.route)
+    with pytest.raises(InvalidStateTransitionError):
+        unit.release()
+    assert (unit.status, unit.incident, unit.route) == before
