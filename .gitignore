@@ -1,0 +1,44 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+
+# --- Secrets / local config (NEVER commit) ---
+.env
+.env.*
+!.env.example
+
+# --- Databases ---
+*.db
+*.sqlite
+*.sqlite3
+
+# --- Cached map data, generated data, logs ---
+data/
+logs/
+*.graphml
+*.csv
+
+# --- Tool caches ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
