@@ -4,9 +4,7 @@ Command line:  python -m db.seed
 Needs DATABASE_URL and ADMIN_PASSWORD in the environment (or .env), and the
 cached map (data/cache/graph.graphml, created by sim/loader.py).
 
-Stations are placed at fixed fractions of the map area and snapped to the
-nearest road junction, so the layout works for any map area. Their names are
-generic on purpose: they are simulated, not real buildings.
+The station layout lives in sim/fleet.py, shared with the headless run.
 Seeding twice changes nothing.
 """
 
@@ -16,23 +14,13 @@ from pydantic import SecretStr
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 from core.users import Role
-from core.vehicles import UnitType
 from db.repository import Repository
 from db.session import PROJECT_ROOT, DatabaseSettings, make_engine, make_session_factory
 from server.auth import WeakPasswordError, check_password_strength, hash_password
+from sim.fleet import place_stations
 from sim.road_graph import RoadGraph
 
 ADMIN_USERNAME = "admin"
-
-# (name, kind, position as fractions of the map (south->north, west->east),
-#  unit type, number of units, call sign prefix)
-STATION_LAYOUT = [
-    ("Simulated Hospital A", "HOSPITAL", (0.3, 0.3), UnitType.AMBULANCE, 3, "AMB-A"),
-    ("Simulated Hospital B", "HOSPITAL", (0.7, 0.7), UnitType.AMBULANCE, 3, "AMB-B"),
-    ("Simulated Fire Station", "FIRE", (0.5, 0.5), UnitType.FIRE_ENGINE, 2, "FIRE"),
-    ("Simulated Police North", "POLICE", (0.8, 0.2), UnitType.POLICE_CAR, 2, "POL-N"),
-    ("Simulated Police South", "POLICE", (0.2, 0.8), UnitType.POLICE_CAR, 2, "POL-S"),
-]
 
 
 class SeedError(RuntimeError):
@@ -62,16 +50,19 @@ def seed_database(repo: Repository, graph: RoadGraph, admin_password: str | None
     except WeakPasswordError as error:
         raise SeedError(f"ADMIN_PASSWORD is too weak: {error}") from error
 
-    positions = [graph.position(node) for node in graph.node_ids()]
-    south, north = min(p[0] for p in positions), max(p[0] for p in positions)
-    west, east = min(p[1] for p in positions), max(p[1] for p in positions)
-
-    for name, kind, (up, right), unit_type, count, prefix in STATION_LAYOUT:
-        node = graph.nearest_node(south + up * (north - south), west + right * (east - west))
-        lat, lon = graph.position(node)
-        station_id = repo.add_station(name, kind, node_id=node, lat=lat, lon=lon)
-        for number in range(1, count + 1):
-            repo.add_unit(f"{prefix}-{number}", unit_type, station_id, current_node=node)
+    for station in place_stations(graph):
+        spec = station.spec
+        lat, lon = graph.position(station.node_id)
+        station_id = repo.add_station(
+            spec.name, spec.kind.value, node_id=station.node_id, lat=lat, lon=lon
+        )
+        for number in range(1, spec.count + 1):
+            repo.add_unit(
+                f"{spec.call_sign_prefix}-{number}",
+                spec.unit_type,
+                station_id,
+                current_node=station.node_id,
+            )
 
     if repo.find_user(ADMIN_USERNAME) is None:
         repo.create_user(ADMIN_USERNAME, hash_password(admin_password), Role.ADMIN)
