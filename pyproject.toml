@@ -12,6 +12,8 @@ requires-python = ">=3.11"
 [tool.ruff]
 line-length = 100
 target-version = "py311"
+# emergency-sim/ is a teammate's separate prototype with its own conventions.
+extend-exclude = ["emergency-sim"]
 
 [tool.ruff.lint]
 select = [
