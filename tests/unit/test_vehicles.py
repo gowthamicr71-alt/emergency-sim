@@ -333,3 +333,76 @@ def test_only_a_unit_on_its_way_can_be_released(status: VehicleStatus) -> None:
     with pytest.raises(InvalidStateTransitionError):
         unit.release()
     assert (unit.status, unit.incident, unit.route) == before
+
+
+# ------------------------------------------------------------ changing the route ahead (M6)
+
+
+def test_route_ahead_of_a_unit_standing_on_a_node() -> None:
+    unit = make_ambulance()
+    unit.assign(make_incident(), route_1_to_3())
+    assert unit.next_free_node() == 1
+    assert unit.edges_ahead() == [FakeEdge(1, 2), FakeEdge(2, 3)]
+
+
+def test_a_started_edge_is_not_part_of_the_route_ahead() -> None:
+    unit = make_ambulance(emergency_speed_factor=1.0)
+    unit.assign(make_incident(), route_1_to_3())
+    unit.advance(30.0, GRAPH)  # 30% along edge 1->2
+    assert unit.current_node == 1
+    assert unit.next_free_node() == 2
+    assert unit.edges_ahead() == [FakeEdge(2, 3)]
+
+
+def test_changing_the_route_ahead_keeps_progress_on_the_current_edge() -> None:
+    unit = make_ambulance(emergency_speed_factor=1.0)
+    unit.assign(make_incident(), route_1_to_3())
+    unit.advance(30.0, GRAPH)
+    unit.change_route_ahead(FakeRoute([FakeEdge(2, 4), FakeEdge(4, 3)]))
+    assert unit.edges_ahead() == [FakeEdge(2, 4), FakeEdge(4, 3)]
+    assert not unit.advance(69.0, GRAPH)  # 70 s were left on edge 1->2
+    assert unit.current_node == 1
+    assert not unit.advance(1.0, GRAPH)
+    assert unit.current_node == 2
+    assert unit.advance(200.0, GRAPH)
+    assert unit.current_node == 3
+
+
+def test_changing_the_route_ahead_at_a_node_replaces_the_whole_route() -> None:
+    unit = make_ambulance(emergency_speed_factor=1.0)
+    unit.assign(make_incident(), route_1_to_3())
+    unit.advance(100.0, GRAPH)  # exactly at node 2
+    unit.change_route_ahead(FakeRoute([FakeEdge(2, 4)]))
+    assert unit.next_free_node() == 2
+    assert unit.advance(100.0, GRAPH)
+    assert unit.current_node == 4
+
+
+def test_route_ahead_must_start_at_the_next_free_node() -> None:
+    unit = make_ambulance(emergency_speed_factor=1.0)
+    unit.assign(make_incident(), route_1_to_3())
+    unit.advance(30.0, GRAPH)
+    with pytest.raises(ValueError, match="node 2"):
+        unit.change_route_ahead(FakeRoute([FakeEdge(1, 4)]))
+    assert unit.edges_ahead() == [FakeEdge(2, 3)]
+
+
+@pytest.mark.parametrize("status", [VehicleStatus.IDLE, VehicleStatus.ON_SCENE])
+def test_only_moving_units_can_change_route(status: VehicleStatus) -> None:
+    unit = ambulance_in(status)
+    with pytest.raises(InvalidStateTransitionError):
+        unit.change_route_ahead(FakeRoute([]))
+
+
+def test_unit_without_a_route_has_nothing_ahead() -> None:
+    unit = make_ambulance()
+    assert unit.edges_ahead() == []
+    assert unit.next_free_node() == 1
+
+
+def test_finished_route_has_nothing_ahead() -> None:
+    unit = make_ambulance(emergency_speed_factor=1.0)
+    unit.assign(make_incident(), route_1_to_3())
+    assert unit.advance(500.0, GRAPH)
+    assert unit.edges_ahead() == []
+    assert unit.next_free_node() == 3

@@ -232,3 +232,20 @@ def test_changing_the_strategy_is_used_for_the_next_dispatch() -> None:
 def test_locks_are_on_by_default() -> None:
     assert manager().locks_enabled
     assert not manager(use_locks=False).locks_enabled
+
+
+# ------------------------------------------------------------ units_locked (M6)
+
+
+def test_units_locked_gives_the_units_sorted_by_id_while_holding_the_lock() -> None:
+    m = manager()
+    m.add_unit(FireEngine(unit_id=0, current_node=1, home_station_id=1))
+    with m.units_locked() as units:
+        assert [u.unit_id for u in units] == [0, 1]
+        assert m._units_lock.locked()  # a real threading.Lock here
+    assert not m._units_lock.locked()
+
+
+def test_units_locked_without_locks_still_gives_the_units() -> None:
+    with manager(use_locks=False).units_locked() as units:
+        assert [u.unit_id for u in units] == [1]

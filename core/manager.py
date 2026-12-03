@@ -24,8 +24,8 @@ route search happen with no lock held, so other threads are not kept waiting.
 from __future__ import annotations
 
 import threading
-from collections.abc import Callable
-from contextlib import AbstractContextManager, nullcontext
+from collections.abc import Callable, Iterator
+from contextlib import AbstractContextManager, contextmanager, nullcontext
 from dataclasses import dataclass
 from typing import Any, Protocol
 
@@ -106,6 +106,18 @@ class DispatchManager:
         """Return a new list of all units (changing the list changes nothing here)."""
         with self._units_lock:
             return list(self._units.values())
+
+    @contextmanager
+    def units_locked(self) -> Iterator[list[Vehicle]]:
+        """Hold the units lock while the caller reads or changes units.
+
+        The simulation clock thread uses this to move units. Inside the block,
+        do no slow work (route searches, database calls) and never ask for the
+        queue lock, because that would break the lock ordering rule.
+        Units come sorted by id, so a run is repeatable.
+        """
+        with self._units_lock:
+            yield sorted(self._units.values(), key=lambda unit: unit.unit_id)
 
     def set_strategy(self, strategy: DispatchStrategy) -> None:
         """Use a different strategy from the next dispatch on."""

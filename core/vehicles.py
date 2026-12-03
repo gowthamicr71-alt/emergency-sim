@@ -9,6 +9,7 @@ from __future__ import annotations
 import math
 from abc import ABC, abstractmethod
 from collections.abc import Sequence
+from dataclasses import dataclass
 from enum import Enum
 from typing import Protocol
 
@@ -93,6 +94,13 @@ class GraphLike(Protocol):
         """Return seconds needed for ``edge`` now; infinity if it is closed."""
 
 
+@dataclass(frozen=True)
+class JoinedRoute:
+    """A route made by keeping a started edge and adding a new path after it."""
+
+    edges: tuple[EdgeLike, ...]
+
+
 class Vehicle(ABC):
     """Parent class of all units: holds the state machine and the movement."""
 
@@ -159,6 +167,46 @@ class Vehicle(ABC):
             )
         self._check_route_start(route)
         self._replace_route(route)
+
+    def next_free_node(self) -> int:
+        """Return the node where a new path can start without losing progress.
+
+        On a half-driven edge this is the end of that edge; otherwise it is
+        the node the unit stands on.
+        """
+        if self.route is None or self._edge_index >= len(self.route.edges):
+            return self.current_node
+        if self._edge_fraction_done > 0.0:
+            return self.route.edges[self._edge_index].v
+        return self.current_node
+
+    def edges_ahead(self) -> list[EdgeLike]:
+        """Return the edges still to drive after ``next_free_node`` (a new list)."""
+        if self.route is None:
+            return []
+        first = self._edge_index + (1 if self._edge_fraction_done > 0.0 else 0)
+        return list(self.route.edges[first:])
+
+    def change_route_ahead(self, route: RouteLike) -> None:
+        """Replace ``edges_ahead`` with ``route``, keeping progress on a started edge.
+
+        Used for re-routing around traffic. ``route`` must start at
+        ``next_free_node``.
+        """
+        if self.status not in (VehicleStatus.EN_ROUTE, VehicleStatus.RETURNING):
+            raise InvalidStateTransitionError(
+                f"unit {self.unit_id} cannot change route while {self.status.value}"
+            )
+        start = self.next_free_node()
+        if route.edges and route.edges[0].u != start:
+            raise ValueError(f"route must start at node {start}")
+        if self.route is None or self._edge_fraction_done == 0.0:
+            self._replace_route(route)
+            return
+        started_edge = self.route.edges[self._edge_index]
+        fraction_done = self._edge_fraction_done
+        self._replace_route(JoinedRoute((started_edge, *route.edges)))
+        self._edge_fraction_done = fraction_done
 
     def advance(self, dt_seconds: float, graph: GraphLike) -> bool:
         """Drive for ``dt_seconds``; return True if the end of the route is reached.
