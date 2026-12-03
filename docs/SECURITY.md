@@ -17,7 +17,7 @@ Status: ⬜ planned · 🟡 partial · ✅ done (with test / tool that proves it
 | 10 | CORS allowlist | `CORS_ORIGINS` from env, no `*` with credentials | M7 | ⬜ |
 | 11 | No internals in error responses | `server/errors.py` generic 500 with request ID only | M7 | ⬜ |
 | 12 | Debug off, Swagger only when `ENV=dev` | app factory | M7 | ⬜ |
-| 13 | Concurrency safety | two locks with a documented ordering rule; no I/O under the units lock; 60-thread race test (`tests/integration/test_race.py`); clock-thread health still to come | M4/M6 | 🟡 |
+| 13 | Concurrency safety | two locks with a documented ordering rule; no I/O or route search under the units lock (engine too, tested); 60-thread race test (`tests/integration/test_race.py`); clock thread reports a crashed tick in `clock.error` and stops (`tests/unit/test_clock.py`) | M4/M6 | ✅ |
 | 14 | Pinned dependencies, no known CVEs | exact `==` pins; `pip-audit` in CI | M0 | ✅ |
 | 15 | Static analysis clean | `bandit -ll` in CI | M0 | ✅ |
 | 16 | Safe file paths | map cache has a fixed name inside `data/` (`sim/loader.py`, tested); log path inside `logs/` still to come | M2/M7 | 🟡 |

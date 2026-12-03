@@ -48,6 +48,13 @@ python -m db.migrate        # create / update the tables in DATABASE_URL
 python -m db.seed           # stations, units and the admin user (needs ADMIN_PASSWORD)
 ```
 
+To run a seeded 24-hour simulation without server or database (prints mean, median
+and p90 response time; the same seed always gives the same numbers):
+
+```bash
+python scripts/run_headless.py --strategy smart --policy ageing --seed 42
+```
+
 The database tests wipe `TEST_DATABASE_URL`, whose name must end in `_test`. To run
 the other tests without PostgreSQL: `python -m pytest -m "not postgres"`.
 
@@ -77,4 +84,5 @@ python -m pre_commit run --all-files
 | M3 Traffic and incidents | ✅ |
 | M4 Dispatch, scheduling, concurrency | ✅ |
 | M5 Database | ✅ |
-| M6–M8 | ⬜ |
+| M6 Clock, engine, headless run | ✅ |
+| M7–M8 | ⬜ |

@@ -170,4 +170,34 @@ Anything else raises `InvalidStateTransitionError` and leaves the unit unchanged
   columns are real time.
 
 
-## Simulation tick order (filled in at M6)
+## Simulation clock and engine (M6)
+
+`sim/clock.py` runs a background thread that calls `SimulationEngine.tick(tick_s)` and then
+waits so that `speed` simulated seconds pass per real second. It uses `threading.Event`
+objects for pause / resume / stop and to wake early on a speed change. If a tick raises, the
+clock logs the error, keeps it in `clock.error` and stops, so a crash is visible.
+
+Each tick covers the interval ending at the new `now` (`sim/engine.py`):
+
+1. Move the clock to `now`; update traffic (rush hour, jams, floods).
+2. Report every incident generated before `now` to the DispatchManager (producer).
+3. Dispatch waiting incidents (consumer) until the queue is empty or the first one cannot be
+   served yet (no suitable idle unit, or no route). It stays first in the queue and is retried
+   next tick. This is head-of-line blocking, accepted for simplicity.
+4. Move every unit not dispatched in this tick. Arrivals start the service time (log-normal);
+   finished units resolve the incident and drive home; units back home become idle.
+5. **Re-route:** if the rest of a unit's route is now more than 20% slower than when it was
+   planned (a jam, a flood, a closed road), search again from the next junction ahead and
+   switch if that is faster. Progress on a half-driven road is kept
+   (`Vehicle.change_route_ahead`). After every check the plan is renewed, so a slowdown that
+   hits every road (rush hour) costs one search, not one per tick.
+6. Publish a new immutable `EngineSnapshot` with one assignment (for the WebSocket in M7).
+
+**Locks:** units are changed only inside `DispatchManager.units_locked()`. Route searches and
+recorder calls (database I/O) happen with no lock held. Arrival times have tick resolution.
+
+**Headless run:** `python scripts/run_headless.py --strategy smart --policy ageing --seed 42`
+simulates 24 hours from midnight on the cached map with the station layout of `sim/fleet.py`
+(the same layout the database seed uses) and prints mean / median / p90 response time. The
+same seed always prints the same numbers. On the real map (seed 42): 110 incidents, smart
+mean 221 s (p90 375 s), naive 227 s (p90 386 s); FCFS p90 386 s vs priority 375 s.
