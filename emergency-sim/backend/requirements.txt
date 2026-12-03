@@ -1,0 +1,17 @@
+# COPY of Ryan's file, taken from his guide so Gowthami's code can run.
+# Ryan owns it: don't commit your copy; use his version once it is on main.
+osmnx>=2.0
+networkx
+numpy
+scipy
+pandas
+scikit-learn
+joblib
+matplotlib
+fastapi
+uvicorn[standard]
+sqlalchemy>=2.0
+psycopg2-binary
+pytest
+httpx
+jupyter

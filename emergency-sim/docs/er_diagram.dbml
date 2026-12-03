@@ -1,0 +1,77 @@
+// Paste into https://dbdiagram.io to get an editable ER diagram.
+// Same 8 tables as backend/app/db/schema.sql (the SQL file is the source of truth).
+
+Table station {
+  station_id serial [pk]
+  name varchar(100) [not null]
+  type varchar(10) [not null, note: 'hospital | fire | police']
+  lat double [not null]
+  lon double [not null]
+  node_id bigint [not null, note: 'nearest road junction']
+}
+
+Table unit_type {
+  type_id serial [pk]
+  name varchar(30) [not null, unique]
+  avg_speed_factor numeric(3,2) [not null, note: '> 0']
+}
+
+Table unit {
+  unit_id serial [pk]
+  type_id int [not null, ref: > unit_type.type_id]
+  home_station_id int [not null, ref: > station.station_id]
+  status varchar(10) [not null, default: 'idle', note: 'idle | en_route | on_scene | returning']
+  current_node bigint
+}
+
+Table incident_type {
+  itype_id serial [pk]
+  name varchar(30) [not null, unique]
+  required_unit_type int [not null, ref: > unit_type.type_id]
+  base_severity smallint [not null, note: '1 to 5']
+}
+
+Table sim_run {
+  run_id serial [pk]
+  strategy varchar(10) [not null, note: 'naive | smart']
+  started_at timestamp [not null, default: `now()`]
+  params jsonb
+}
+
+Table incident {
+  incident_id serial [pk]
+  itype_id int [not null, ref: > incident_type.itype_id]
+  run_id int [not null, ref: > sim_run.run_id]
+  severity smallint [not null, note: '1 to 5']
+  lat double [not null]
+  lon double [not null]
+  node_id bigint [not null]
+  reported_at double [not null, note: 'sim seconds']
+  status varchar(10) [not null, default: 'waiting', note: 'waiting | assigned | on_scene | closed']
+}
+
+Table dispatch {
+  dispatch_id serial [pk]
+  incident_id int [not null, ref: > incident.incident_id]
+  unit_id int [not null, ref: > unit.unit_id]
+  run_id int [not null, ref: > sim_run.run_id, note: 'kept on purpose for fast KPI queries']
+  assigned_at double [not null]
+  arrived_at double [note: 'CHECK arrived_at >= assigned_at']
+  completed_at double
+  predicted_eta_s double
+  actual_eta_s double
+  route_km numeric(6,2)
+
+  indexes {
+    (run_id, assigned_at) [name: 'idx_dispatch_run']
+  }
+}
+
+Table traffic_snapshot {
+  snap_id bigserial [pk]
+  run_id int [ref: > sim_run.run_id]
+  edge_u bigint [not null]
+  edge_v bigint [not null]
+  sim_time double [not null]
+  congestion_factor numeric(4,2) [not null, note: '>= 1']
+}
