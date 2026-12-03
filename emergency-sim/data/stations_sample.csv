@@ -1,0 +1,10 @@
+station_id,name,type,lat,lon,units
+1,Sample Hospital 1,hospital,12.925,77.578,2
+2,Sample Hospital 2,hospital,12.940,77.585,2
+3,Sample Hospital 3,hospital,12.930,77.598,2
+4,Sample Hospital 4,hospital,12.915,77.590,2
+5,Sample Fire Station 1,fire,12.928,77.570,2
+6,Sample Fire Station 2,fire,12.938,77.595,2
+7,Sample Police Station 1,police,12.920,77.580,2
+8,Sample Police Station 2,police,12.935,77.575,2
+9,Sample Police Station 3,police,12.930,77.588,2
