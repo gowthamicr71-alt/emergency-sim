@@ -1,6 +1,8 @@
 # Run `pre-commit install` once; hooks then run on every commit.
 # Every hook calls a pinned tool from requirements-dev.txt via `python -m`, so the
 # versions match CI, and Windows Smart App Control does not block .exe launchers.
+# emergency-sim/ is a teammate's separate prototype: our hooks must not rewrite it.
+exclude: ^emergency-sim/
 repos:
   - repo: local
     hooks:
