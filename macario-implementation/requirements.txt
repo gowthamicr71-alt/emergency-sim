@@ -1,0 +1,20 @@
+# Backend runtime + tests. Pinned to the versions the test suite was run with
+# (Python 3.12.10, Windows 11). networkx is not used by Macario's code; it is listed
+# because Ryan's RoadGraph needs it at integration time.
+fastapi==0.165.1
+starlette==1.10.0
+pydantic==2.14.4
+pydantic_core==2.50.5
+uvicorn[standard]==0.55.0
+websockets==17.4
+anyio==4.16.0
+networkx==3.7
+# Only when ENGINE=ryan: Ryan's sim/ imports numpy (same pin as his requirements.txt).
+numpy==2.4.6
+# Only when ENGINE=ryan: graph_index.py uses scipy's cKDTree (nearest junction on the city graph).
+scipy==1.18.1
+# Only when ENGINE=ryan: Ryan's loader downloads and caches the OpenStreetMap graph with osmnx.
+osmnx==2.1.2
+# tests
+pytest==9.2.0
+httpx==0.29.0

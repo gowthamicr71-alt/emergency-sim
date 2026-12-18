@@ -1,0 +1,10 @@
+# Runtime and test dependencies for Gowthami's part (tested with Python 3.12).
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.5.2
+joblib==1.4.2
+SQLAlchemy==2.0.59
+psycopg2-binary==2.9.13
+pytest==8.4.2
+# Real-engine runs and tests: Ryan's loader reads (and, if the cache is missing, downloads) the city graph with osmnx.
+osmnx==2.1.2
