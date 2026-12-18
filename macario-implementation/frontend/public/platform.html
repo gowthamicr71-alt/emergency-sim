@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en" data-type="software">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b131a" />
+  <meta name="description" content="Explore the Real-Time Emergency Dispatch & Traffic Routing Simulator: incidents, response fleets, changing traffic and dispatch decisions across Bengaluru." />
+  <meta name="page-type" content="software" />
+  <meta name="site-kind" content="software" />
+  <meta property="og:title" content="Every Second Matters. Every Route Counts. — Emergency Response Intelligence" />
+  <meta property="og:description" content="Explore a real-time simulation connecting incidents, emergency fleets and traffic-aware routes across Bengaluru." />
+  <title>Every Second Matters. Every Route Counts. | Emergency Response Intelligence</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%2349d8ea'/%3E%3Cpath d='M17 7h6v10h10v6H23v10h-6V23H7v-6h10z' fill='%230b131a'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/platform.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script defer src="/platform.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="header">
+    <a class="brand" href="/platform.html" aria-label="Response Intelligence home"><span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M13 3h6v10h10v6H19v10h-6V19H3v-6h10z"/></svg></span><span>RESPONSE<span class="brand-separator">/</span>INTELLIGENCE</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-controls="main-nav" aria-expanded="false"><i></i><i></i></button>
+    <nav class="nav" id="main-nav" aria-label="Main navigation"><a href="#platform">Platform</a><a href="#workflow">How it works</a><a href="#method">Method &amp; data</a><a class="nav-action" href="/">Explore the platform <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy"><p class="eyebrow"><span class="signal-dot"></span> REAL-TIME EMERGENCY RESPONSE INTELLIGENCE</p><h1 id="hero-title">Every Second Matters.<br /><span>Every Route Counts.</span></h1><p class="hero-text">An emergency dispatch and traffic routing platform that connects incidents, response fleets and road networks through live simulation and data-driven decisions.</p><div class="actions"><a class="button button-cyan" href="#platform">Explore the Platform <span aria-hidden="true">↘</span></a><a class="button button-quiet" href="#workflow">Discover How It Works <span aria-hidden="true">↓</span></a></div><div class="hero-meta"><span><b>01</b> INCIDENT TO DISPATCH</span><span><b>02</b> ROUTE THROUGH TRAFFIC</span><span><b>03</b> REVIEW EACH RUN</span></div></div>
+      <div class="hero-product" aria-label="Map preview: real OpenStreetMap tiles with a simulated routing graph and illustrative emergency markers">
+        <div class="product-top"><div><span class="live-indicator"></span><span>SIMULATION / BENGALURU</span></div><span class="product-mode">NETWORK VIEW <b>01</b></span></div>
+        <div class="map-shell"><div id="city-map" role="img" aria-label="Map of Bengaluru with a simulated road graph, illustrative station markers, an incident and a response route"></div>
+          <div id="map-fallback" class="map-fallback" aria-hidden="true"><svg viewBox="0 0 820 490" preserveAspectRatio="xMidYMid slice"><rect width="820" height="490" fill="#e7e8df"/><g fill="none" stroke="#fff" stroke-width="9"><path d="M-20 90L210 170 355 100 520 181 852 95M-20 330L170 250 340 350 530 278 850 374M92-20L150 152 103 350 240 520M370-20L320 160 399 300 344 520M623-20L572 165 650 330 610 520"/></g><g fill="none" stroke="#c6cbc2" stroke-width="2"><path d="M-20 120L210 200 355 130 520 211 852 125M-20 360L170 280 340 380 530 308 850 404M112-20L170 152 123 350 260 520M390-20L340 160 419 300 364 520M643-20L592 165 670 330 630 520"/></g><path d="M172 280L210 200L340 230L419 300L530 278L572 165" fill="none" stroke="#19aab6" stroke-width="5" stroke-dasharray="9 7"/><circle cx="172" cy="280" r="13" fill="#111c25" stroke="#fff" stroke-width="4"/><circle cx="572" cy="165" r="13" fill="#ed725d" stroke="#fff" stroke-width="4"/><text x="330" y="80" fill="#66736f" font-size="14" font-family="sans-serif">BENGALURU</text></svg><p>Map preview needs an internet connection</p></div>
+          <div class="map-badge map-incident"><span class="marker-alert">!</span><span><b>INCIDENT 0148</b><small>Priority 1 · illustrative</small></span></div>
+          <div class="map-badge map-unit"><span class="marker-unit">A</span><span><b>UNIT A—04</b><small>En route · simulated</small></span></div>
+          <div class="map-stamp"><span>12.930° N<br />77.584° E</span><i>JAYANAGAR</i></div>
+          <div class="map-legend"><span><i class="legend-road"></i>Study graph</span><span><i class="legend-route"></i>Illustrative route</span><span><i class="legend-station">H</i>Example station</span></div>
+        </div>
+        <div class="product-bottom"><span>BASE MAP <b>© OPENSTREETMAP CONTRIBUTORS</b></span><span>OVERLAY <b>SYNTHETIC STUDY GRAPH</b></span><span>MODE <b>ILLUSTRATIVE</b></span></div>
+      </div>
+      <div class="hero-side-note"><span>DISPATCH / ROUTING / TRAFFIC</span><span>12° 56′ N&nbsp;&nbsp; 77° 35′ E</span></div>
+    </section>
+
+    <section id="platform" class="platform section-light" aria-labelledby="platform-title"><div class="section-kicker"><span>01 / THE PLATFORM</span><span>ONE SIMULATION. A CONNECTED RESPONSE.</span></div><div class="platform-head"><h2 id="platform-title">A city in motion.<br /><span>A response in context.</span></h2><p>See incidents, available units, routes and traffic conditions together. The simulator advances one decision at a time, so each change can be followed on the map and in the run.</p></div><div class="capabilities"><article><span class="cap-no">01</span><h3>Incident tracking</h3><p>Report an event at a location, set its type and severity, then follow its status as a unit is assigned.</p><span class="cap-tag">LOCATION / SEVERITY / STATUS</span></article><article><span class="cap-no">02</span><h3>Emergency fleet</h3><p>See ambulance, fire-engine and patrol-car availability, position and assignment state.</p><span class="cap-tag">UNITS / STATIONS / ASSIGNMENTS</span></article><article><span class="cap-no">03</span><h3>Traffic-aware routes</h3><p>Compare dispatch strategies as travel times respond to changing congestion in the simulation.</p><span class="cap-tag">ROAD GRAPH / CONGESTION / ETA</span></article><article><span class="cap-no">04</span><h3>Signal coordination</h3><p>Inspect modelled signal states and corridor priority where the chosen simulation engine supports it.</p><span class="cap-tag">SIGNAL STATE / CORRIDOR</span></article></div></section>
+
+    <section id="workflow" class="workflow" aria-labelledby="workflow-title"><div class="section-kicker"><span>02 / ONE RESPONSE, STEP BY STEP</span><span>FROM REPORT TO REVIEW</span></div><div class="workflow-heading"><h2 id="workflow-title">Every action leaves<br /><span>a trace.</span></h2><p>A single response connects the input, the decision and the outcome. Follow the sequence as the simulated situation unfolds.</p></div><div class="timeline"><article class="timeline-step"><span class="step-no">01</span><div><h3>Report the incident</h3><p>Place a new event on the map. Its coordinates, type and severity establish what the response needs to address.</p></div><span class="step-state">EVENT / OPEN</span></article><article class="timeline-step"><span class="step-no">02</span><div><h3>Assign a response unit</h3><p>Dispatch chooses an eligible, available vehicle for the incident; the unit moves from idle to en route.</p></div><span class="step-state">FLEET / ASSIGNED</span></article><article class="timeline-step"><span class="step-no">03</span><div><h3>Route through conditions</h3><p>The road network and simulated traffic shape the trip. A changed road cost can trigger a route update in the smart strategy.</p></div><span class="step-state">ROUTE / ADAPTING</span></article><article class="timeline-step"><span class="step-no">04</span><div><h3>Review the completed run</h3><p>Read response-time summaries and compare strategy outcomes. These are simulator results, not real-world service guarantees.</p></div><span class="step-state">RUN / REVIEW</span></article></div><a class="inline-link" href="/">Open the simulator <span aria-hidden="true">↗</span></a></section>
+
+    <section id="method" class="method" aria-labelledby="method-title"><div class="method-inner"><div class="method-label">03 / METHOD &amp; DATA</div><div class="method-copy"><h2 id="method-title">Clear about<br /><span>what is simulated.</span></h2><p>The map combines OpenStreetMap basemap tiles with a local study-graph overlay. This page’s moving vehicle, incident and route are illustrative; stations in the simulator dataset are examples. They do not show live emergency calls, operating vehicles or confirmed real station locations.</p><div class="data-lines"><div><span>BASEMAP</span><b>OpenStreetMap · live tiles · Bengaluru</b></div><div><span>ROAD OVERLAY</span><b>Synthetic study graph · simulation data</b></div><div><span>MARKERS</span><b>Illustrative incident, unit and station</b></div><div><span>RESULTS</span><b>Simulation outputs · not field outcomes</b></div></div></div></div></section>
+
+    <section class="closing" aria-labelledby="closing-title"><div><p class="eyebrow">REAL-TIME EMERGENCY RESPONSE INTELLIGENCE</p><h2 id="closing-title">See the route.<br /><span>Follow the response.</span></h2><p>Explore the simulator dashboard and its live simulation controls.</p></div><a class="button button-cyan" href="/">Explore the Platform <span aria-hidden="true">↗</span></a></section>
+  </main>
+  <footer class="footer"><a class="brand" href="/platform.html"><span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M13 3h6v10h10v6H19v10h-6V19H3v-6h10z"/></svg></span><span>RESPONSE<span class="brand-separator">/</span>INTELLIGENCE</span></a><span class="footer-note">REAL-TIME EMERGENCY DISPATCH &amp; TRAFFIC ROUTING SIMULATOR</span><a class="footer-up" href="#main">Back to top ↑</a></footer>
+</body>
+</html>

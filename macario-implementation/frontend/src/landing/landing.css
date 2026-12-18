@@ -1,0 +1,170 @@
+/* Landing page styles. This file is imported only by the landing route ("/"), which Vite puts in its
+   own lazy chunk, and every link between the landing page and the simulator is a full page load.
+   So this CSS (including Tailwind's preflight reset) is never present on /simulator or /results.
+   Tailwind only scans the landing folder for class names. */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "tailwindcss/utilities.css" layer(utilities) source(none);
+@source "./";
+
+@theme {
+  --font-sans: "Inter Tight", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --bg: #060606;
+  --card: #111111;
+  --fg: #ffffff;
+  --muted: #727272;
+  --dim: #222222;
+  --hairline: rgba(255, 255, 255, 0.12);
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html,
+body {
+  background-color: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+}
+
+/* Smooth Lenis baseline */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Animated film grain overlay across the entire viewport */
+@keyframes grain-shift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  20% {
+    transform: translate3d(-2%, 1.5%, 0);
+  }
+  40% {
+    transform: translate3d(1.5%, -2%, 0);
+  }
+  60% {
+    transform: translate3d(-1.5%, -1%, 0);
+  }
+  80% {
+    transform: translate3d(2%, 1%, 0);
+  }
+}
+
+.film-grain {
+  position: fixed;
+  inset: -6%;
+  z-index: 90;
+  pointer-events: none;
+  opacity: 0.055;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.7'/%3E%3C/svg%3E");
+  background-size: 200px 200px;
+  animation: grain-shift 1.2s steps(4) infinite;
+  will-change: transform;
+}
+
+/* Mono label utility */
+.mono-label {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  line-height: 1.25;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* Sliding left-to-right link underline */
+.link-underline {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.link-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.55s var(--ease-expo);
+}
+
+.link-underline:hover::after,
+.link-underline:focus-visible::after {
+  transform: scaleX(1);
+}
+
+/* Line mask for clip-path text reveals */
+.line-mask {
+  overflow: hidden;
+  display: block;
+}
+
+.char-unit {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+/* Pulsing target dot */
+@keyframes pulse-ring {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.55), 0 0 18px rgba(255, 255, 255, 0.85);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(255, 255, 255, 0), 0 0 26px rgba(255, 255, 255, 0.45);
+  }
+}
+
+.target-dot {
+  animation: pulse-ring 1.8s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+/* Hide default cursor on pointer-fine desktop when custom cursor is mounted */
+@media (pointer: fine) {
+  .has-custom-cursor,
+  .has-custom-cursor a,
+  .has-custom-cursor button {
+    cursor: none;
+  }
+}
+
+/* Focus styles */
+:focus-visible {
+  outline: 1px solid #ffffff;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .film-grain {
+    animation: none !important;
+  }
+  .target-dot {
+    animation: none !important;
+  }
+  .link-underline::after {
+    transition-duration: 0.01ms !important;
+  }
+}
