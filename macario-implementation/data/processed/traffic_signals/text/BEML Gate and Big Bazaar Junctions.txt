@@ -1,0 +1,77 @@
+BEML GATE JUNCTION (SURANJANDAS ROAD JN), INDIRANAGAR POLICE STATION - FIXED
+
+                      S.D.ROAD X THIPPASANDRA ROAD                                                              TIMINGS DATA                                          CYCLE
+                                                                                                                                                                       TIME
+                                                                                                                                         PHASE
+                                                                                                                                                                        103
+                            ROAD FROM                                            1                                  2         3                 4      5               140
+                                                                                                                                                                        103
+                                              A                MALLESHPALYA     RL                                            L                                         113
+                                                                                                                                                                        086
+                                              B                THIPPASANDRA      P                                 RLS        P                 P      EXCLUSIVE        076
+                                                                                                                                                          PEDESTRIAN
+                                              C                HAL                                                      R            S              S
+
+                      DATA
+
+                                              D                O M ROAD          L                                                              LS
+
+                                    07:00                           08:00        30                                 20        10                35     08
+                                    08:00                           10:00
+                      TIMINGS 10:00                                 17:00        45                                 25        10                50     10
+                                    17:00                           21:00
+                                     21:00                          23:00        20                                 30        20                25     08
+                      SUNDAY 07:30                                  22:00
+                                                                                 20                                 35        20                30     08
+
+                                                                                 20                                 20        15                25     06
+
+                                                                                 15                                 20        10                25     06
+
+                                                    FROM       A                                                                                       FRO AM PALYA
+                                                 MALLESHPALYA                                    BEML COMPOUND                                              AGAVAR
+                                                                                                                                                                  CN
+BEML COMPOUND
+                                                                                                                                                                                                                           TROLLER
+FROM O M ROAD                                                                                                                                                                                                                    CON
+                   D
+                                                                                                                                                                                               HAL OFFICERS
+                                                                                                                                                                                                   ENCLAVE
+
+                                                                                    C FROM HAL                               B
+                                                                                                                                   FROM
+
+                                                                                                                        KRISHNARAJPURAM
+
+                            FROM                               B
+                                THIPPASANDRA
+                                                                                                                                                                                                                                      FROM ULSOOR
+                                                                                                                                                                                                                                      A
+
+                                                                                                                TIMINGS DATA                                                        CYCLE
+                                                                                                                                                                                     TIME
+                                                                                                                                     PHASE
+                                                                                                                                                                      4
+                                              ROAD FROM                                                         1          2                    3
+
+                                                 A                  ULSOOR           R                              S             S                    EXCLUSIVE
+                                                                                                                                                          PEDESTRIAN
+                      DATA                       B                  K.R.PURAM                                           LS                      L
+
+                                                 C                NAGAVARAPALYA                                 L                               RL
+
+                                              07:00                 08:00                                       20      60                      20     10             110
+
+                                              08:00                 11:00                                       20      70                      30     10             130
+
+                      TIMINGS 11:00                                 17:00                                       20      60                      20     10             110
+
+                                              17:00                      20:00                                  30      70                      20     10             130
+
+                                              20:00                      22:00                                  20      60                      20     05             105
+
+                      SUNDAY 07:30                                       22:00                                  20      60                      20     10             110
+
+BIG BAZAAR JUNCTION (PHARMED FACTORY JN), INDIRANAGAR POLICE STATION - FIXED
+                                                                      66
+

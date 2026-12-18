@@ -1,0 +1,85 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.602846,
+          12.918578
+        ]
+      },
+      "properties": {
+        "method": "kmeans",
+        "cluster_id": 1,
+        "n_incidents": 1526,
+        "data_source": "ryan-engine"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.57269,
+          12.94279
+        ]
+      },
+      "properties": {
+        "method": "kmeans",
+        "cluster_id": 2,
+        "n_incidents": 1298,
+        "data_source": "ryan-engine"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.607015,
+          12.948562
+        ]
+      },
+      "properties": {
+        "method": "kmeans",
+        "cluster_id": 3,
+        "n_incidents": 1023,
+        "data_source": "ryan-engine"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.572639,
+          12.912364
+        ]
+      },
+      "properties": {
+        "method": "kmeans",
+        "cluster_id": 4,
+        "n_incidents": 1289,
+        "data_source": "ryan-engine"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.588474,
+          12.929109
+        ]
+      },
+      "properties": {
+        "method": "dbscan",
+        "cluster_id": 1,
+        "n_incidents": 5136,
+        "data_source": "ryan-engine"
+      }
+    }
+  ]
+}

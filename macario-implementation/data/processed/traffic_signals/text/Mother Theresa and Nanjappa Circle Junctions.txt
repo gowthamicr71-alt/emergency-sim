@@ -1,0 +1,66 @@
+            MOTHER THERESA JUNCTION, ASHOK NAGAR POLICE STATION - FIXED
+
+            CAMPBELL RD X VICTORIA RD JN                            TIMINGS DATA                                                                                          CYCLE
+                                                                                                                                                                           TIME
+                                                                                       PHASE
+                                                                                                                                                                           120
+                  ROAD FROM                                             1          2                                           3                                           080
+
+                  A                         D'SOUZA CIRCLE              LS         P                                           EXCLUSIVE
+                                                                                                                                  PEDESTRIAN
+DATA              B                         VIVEKNAGAR                             L
+
+                  C                         OLD POLICE                          R         S
+                                              STATION
+               07:00                                                    70         40                                          10
+TIMINGS 21:00                                  21:00
+                                               23:00                    40         30                                          10
+
+                        TWDS
+                     SHULE CIRCLE
+
+                                                      C                                                                                        FROM                                 HOCKEY
+                                                                PS                                                                                SHANTINAGAR JN                    STADIUM
+
+                                                          OLD                                                                                                   BUS STOP            C
+                                                   FROM                                                                                                                        FROM RICHMOND
+                                                                                   BUS STOP                                                 A
+                                                                                                                                                                                        ROAD
+    FROM B
+VIVEKNAGAR                                                                                                                                                                 FOOD
+                                                                                                                                                                          WORLD
+                                                                                       SHANTINAGAR
+                  A           FROM D'SOUZA                                                   ROAD
+                           CIRCLE
+                                                                                   FROM BERLIE                                 TWDS CMP
+                                                                                       STREET                                     JUNCTION
+                                                                                                                            B
+
+                                                                        TIMINGS DATA
+
+            SHANTINAGAR MAIN RD X LANG FORD                                     PHASE                                                                                     CYCLE
+                                    RD JN                                                                                                                                  TIME
+
+                  ROAD FROM                                         1       2          3                                                    4                              095
+                                                                                                                                                                           115
+                  A                         SHANTINAGAR JN R L S                       L                                       EXCLUSIVE                                   095
+                                                                                                                                  PEDESTRIAN                               115
+            DATA  B                         BERLIE STREET                   RL                                                                                             085
+                                                                                                                                                                           085
+                  C                         RICHMOND ROAD                          RL S
+
+                  07:00                     09:00                   35      25         25                                      10
+
+                  09:00                     12:00                   45      30         30                                      10
+
+            TIMINGS 12:00                   14:00                   35      25         25                                      10
+
+                  14:00                     20:00                   45      30         30                                      10
+
+                  20:00                     22:00                   30      20         25                                      10
+
+            SUNDAY 07:30                    22:00                   30      20         25                                      10
+
+            NANJAPPA CIRCLE JUNCTION, ASHOK NAGAR POLICE STATION - FIXED
+                                                                     17
+

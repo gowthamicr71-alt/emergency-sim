@@ -1,0 +1,67 @@
+                         HAINS JUNCTION, SHIVAJI NAGAR POLICE STATION - VAC
+
+      CONTONMENT X SHIVAJINAGAR RD                    TIMINGS DATA                                                                                                          CYCLE
+                                                                                                                                                                             TIME
+                                                                                PHASE
+                                                                                                                                                                             123
+                   ROAD FROM                       1                      2       3                                                                      4   5               183
+                                                                                                                                                                             122
+                      A   HAJ CAMP                 RS                         S                                                                                              183
+                                                   L                                RL                                                                                       121
+                      B   SHIVAJINAGAR                                                                                                                       EXCLUSIVE       122
+                                                                                                                                                                PEDESTRIAN
+DATA
+
+                      C   HAINES ROAD                                                      RL S
+
+                      D   COLES PARK                                      LS
+
+                   07:00              08:00     15                        40      20                                                                     40  08
+
+                   08:00              12:00     20                        60      25                                                                     70  08
+
+TIMINGS 12:00                         16:00     15                        40      20                                                                     40  07
+
+                   16:00              20:00     20                        60      25                                                                     70  08
+
+                   20:00              23:00     15                        40      20                                                                     40  06
+
+SUNDAY 07:00                          22:30     15                        40      20                                                                     40  07
+
+                                      FROM HAJ
+                                         CAMP
+
+                                      A
+                                                                                                                                               HAJ CAMP
+
+SHIV FR                                                                       FROM HAINES
+     AJIN OM
+                                                                                 CIRCLE A
+       AG B
+                                                          FROM HAINES                                                                                                                                     B
+            AR                                                  ROAD
+          MPLE RD                                                                                                                                                                                          FROM
+    IN TE                                             C                                                                                                                                              CANTONMENT
+ JA
+
+                          D                                                                                                                                                       URG
+                          FROM COLES                                                                                                                                        NA R N O D A I D D
+                             PARK
+
+NANDI DURGA RD X MILLERS RD                              TIMINGS DATA                                                                                                          CYCLE
+                                                                                                                                                                                 TIME
+                                                                            PHASE
+                                                                                                                                                                4
+                   ROAD FROM                          1                       2            3
+
+                   A      HAINS CIRCLE          R                      S          S                                                                          EXCLUSIVE
+                                                                                                                                                                PEDESTRIAN
+DATA               B      CONTONMENT                                          LS           L
+
+                   C      NANDI DURGA RD              L                                    RL
+
+TIMINGS 07:00                         22:00           20                      20           15                                                                10                                 065
+
+                          HAJ CAMP JUNCTION, SHIVAJI NAGAR POLICE STATION -
+                                                                       118
+

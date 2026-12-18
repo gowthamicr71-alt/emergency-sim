@@ -1,0 +1,3520 @@
+{
+  "pdf_count": 124,
+  "pdf_timing_status_counts": {
+    "needs_review": 21,
+    "parsed_partial": 69,
+    "parsed_ok": 30,
+    "manual_visual": 4
+  },
+  "junction_count": 245,
+  "junction_timing_status_counts": {
+    "needs_review": 43,
+    "parsed_partial": 137,
+    "parsed_ok": 60,
+    "manual_visual": 5
+  },
+  "unresolved_junction_count": 245,
+  "pdfs": [
+    {
+      "file": "14th Cross Peenya and Bagalgunte Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "needs_review",
+      "accepted_rows": 0,
+      "mismatched_rows": 7,
+      "candidate_rows": 7,
+      "header_candidates": [
+        "TH CROSS PEENYA JUNCTION",
+        "BAGALGUNTE JUNCTION"
+      ]
+    },
+    {
+      "file": "29th BTM Road and Arakere Gate Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 1,
+      "mismatched_rows": 9,
+      "candidate_rows": 10,
+      "header_candidates": [
+        "TH BTM ROAD JUNCTION",
+        "ARAKERE GATE JUNCTION"
+      ]
+    },
+    {
+      "file": "Adigas and Anjeneya Temple Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "needs_review",
+      "accepted_rows": 0,
+      "mismatched_rows": 9,
+      "candidate_rows": 9,
+      "header_candidates": [
+        "ADIGAS JUNCTION (ULSOOR RD. - DICKENSON RD.)",
+        "ANJENEYA TEMPLE JUNCTION"
+      ]
+    },
+    {
+      "file": "Adugodi and Aishwarya Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 1,
+      "mismatched_rows": 5,
+      "candidate_rows": 6,
+      "header_candidates": [
+        "ADUGODI JUNCTION",
+        "AISHWARYA JUNCTION ("
+      ]
+    },
+    {
+      "file": "Anepalya and Arts and Craft Circle Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_ok",
+      "accepted_rows": 11,
+      "mismatched_rows": 0,
+      "candidate_rows": 11,
+      "header_candidates": [
+        "ANEPALYA JUNCTION",
+        "B CIRCLEROAD",
+        "ARTS & CRAFT CIRCLE JUNCTION"
+      ]
+    },
+    {
+      "file": "Arvind Super Bazaar and Attimobbe Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 4,
+      "mismatched_rows": 7,
+      "candidate_rows": 11,
+      "header_candidates": [
+        "ARVIND SUPER BAZAAR JUNCTION",
+        "ATTIMOBBE JUNCTION"
+      ]
+    },
+    {
+      "file": "Automart and Ayyappa Temple Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_ok",
+      "accepted_rows": 10,
+      "mismatched_rows": 0,
+      "candidate_rows": 10,
+      "header_candidates": [
+        "AUTOMART JUNCTION",
+        "AYYAPPA TEMPLE JUNCTION"
+      ]
+    },
+    {
+      "file": "Baglur Cross and Hunsemarenahalli Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 3,
+      "mismatched_rows": 8,
+      "candidate_rows": 11,
+      "header_candidates": [
+        "BAGALUR CROSS JUNCTION",
+        "HUNSEMARENAHALLI JUNCTION"
+      ]
+    },
+    {
+      "file": "Banashankari Bus Stand and Devegowda Petrol Bu.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 5,
+      "mismatched_rows": 6,
+      "candidate_rows": 11,
+      "header_candidates": [
+        "BANASHANKARI BUS STAND JUNCTION",
+        "DEVEGOWDA PETROL BUNK JUNCTION (RANI CHANNAMMA CIRCLE)"
+      ]
+    },
+    {
+      "file": "Bangalore Body Builders and Medical College Ci.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 6,
+      "mismatched_rows": 4,
+      "candidate_rows": 10,
+      "header_candidates": [
+        "BANGALORE BODY BUILDERS JUNCTION",
+        "FROM SIRSI CIRCLE JUNCTION",
+        "MEDICAL COLLEGE CIRCLE JUNCTION"
+      ]
+    },
+    {
+      "file": "Basavamantapa Circle and Cholur Palya Junction.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 11,
+      "mismatched_rows": 1,
+      "candidate_rows": 12,
+      "header_candidates": [
+        "BASAVAMANTAPA CIRCLE JUNCTION",
+        "CHOLUR PALYA JUNCTION"
+      ]
+    },
+    {
+      "file": "BDA Junction and Koramangala Water Tank Junction.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 6,
+      "mismatched_rows": 4,
+      "candidate_rows": 10,
+      "header_candidates": [
+        "BDA JUNCTION"
+      ]
+    },
+    {
+      "file": "BEML Gate and Big Bazaar Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 6,
+      "mismatched_rows": 3,
+      "candidate_rows": 9,
+      "header_candidates": [
+        "BEML GATE JUNCTION (SURANJANDAS ROAD JN)",
+        "BIG BAZAAR JUNCTION (PHARMED FACTORY JN)"
+      ]
+    },
+    {
+      "file": "Bharathi Nursing Home and Chamarajpet 5th Main.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_ok",
+      "accepted_rows": 12,
+      "mismatched_rows": 0,
+      "candidate_rows": 12,
+      "header_candidates": [
+        "BHARATHI NURSING HOME JUNCTION (K.R. ROAD)",
+        "CIRCLE CIRCLE",
+        "TH MAIN JUNCTION"
+      ]
+    },
+    {
+      "file": "Bhashyam Circle and Mekhri Circle Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_ok",
+      "accepted_rows": 9,
+      "mismatched_rows": 0,
+      "candidate_rows": 9,
+      "header_candidates": [
+        "BHASHYAM CIRCLE JUNCTION",
+        "FROM CIRCLE FROM A",
+        "MEKHRI CIRCLE JUNCTION"
+      ]
+    },
+    {
+      "file": "Bhashyam Circle Rajajinagar and ESI Hospital.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 6,
+      "mismatched_rows": 6,
+      "candidate_rows": 12,
+      "header_candidates": [
+        "BHASHYAM CIRCLE-RAJAJINAGAR JUNCTION",
+        "RAJAJINAGAR D CIRCLE",
+        "ESI HOSPITAL - RAJAJINAGAR JUNCTION"
+      ]
+    },
+    {
+      "file": "Bilekahalli and BTM 16th Main Outer Ring Road.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 2,
+      "mismatched_rows": 12,
+      "candidate_rows": 14,
+      "header_candidates": [
+        "BILEKAHALLI JUNCTION",
+        "TH MAIN - ORR JUNCTION"
+      ]
+    },
+    {
+      "file": "Blood Bank and Devanga Hostel Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 7,
+      "mismatched_rows": 6,
+      "candidate_rows": 13,
+      "header_candidates": [
+        "BLOOD BANK CIRCLE JUNCTION",
+        "C RICHMOND CIRCLE",
+        "DEVANGA HOSTEL JUNCTION"
+      ]
+    },
+    {
+      "file": "BMTC and K H Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 6,
+      "mismatched_rows": 3,
+      "candidate_rows": 9,
+      "header_candidates": [
+        "BMTC JUNCTION (K.H. ROAD)",
+        "K.H.CIRCLE FROM",
+        "K.H.CIRCLE",
+        "A K.H.CIRCLE S",
+        "K.H. JUNCTION"
+      ]
+    },
+    {
+      "file": "Bommanahalli and G B Palya Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 1,
+      "mismatched_rows": 6,
+      "candidate_rows": 7,
+      "header_candidates": [
+        "BOMMANAHALLI JUNCTION",
+        "G.B.PALYA JUNCTION"
+      ]
+    },
+    {
+      "file": "Briyand Circle and Dr TCM Royan Road Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 5,
+      "mismatched_rows": 3,
+      "candidate_rows": 8,
+      "header_candidates": [
+        "BRIYAND CIRCLE JUNCTION",
+        "FROM SIRSI CIRCLE C",
+        "DR. TCM ROYAN ROAD JUNCTION-NEAR AMBEDKAR STATUE"
+      ]
+    },
+    {
+      "file": "Butchery and Cambell Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 6,
+      "mismatched_rows": 5,
+      "candidate_rows": 11,
+      "header_candidates": [
+        "BUTCHERY JUNCTION",
+        "CAMPBELL ROAD JUNCTION"
+      ]
+    },
+    {
+      "file": "Byappanahalli and CMH Road -Indiranagar 80 Fee.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 8,
+      "mismatched_rows": 1,
+      "candidate_rows": 9,
+      "header_candidates": [
+        "BYAPPANAHALLI JUNCTION (SURANJANDAS & OM ROAD)",
+        "FT. ROAD JUNCTION ("
+      ]
+    },
+    {
+      "file": "Canara Bank and Delmia Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_ok",
+      "accepted_rows": 3,
+      "mismatched_rows": 0,
+      "candidate_rows": 3,
+      "header_candidates": [
+        "CANARA BANK JUNCTION (JAYANAGAR",
+        "TH CROSS &",
+        "DELMIA - JAYANAGAR JUNCTION"
+      ]
+    },
+    {
+      "file": "Cash Pharmacy and CMP Gate Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_ok",
+      "accepted_rows": 3,
+      "mismatched_rows": 0,
+      "candidate_rows": 3,
+      "header_candidates": [
+        "CASH PHARMACY JUNCTION",
+        "CMP GATE JUNCTION"
+      ]
+    },
+    {
+      "file": "CB Roads Airport and Domlur Water Tank Juncti.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_ok",
+      "accepted_rows": 9,
+      "mismatched_rows": 0,
+      "candidate_rows": 9,
+      "header_candidates": [
+        "CB ROAD AIRPORT JUNCTION",
+        "HOSP COMMAND IT O AL JUNCTION",
+        "DOMLUR WATER TANK JUNCTION"
+      ]
+    },
+    {
+      "file": "Chaundaraya Circle Udaya TV and Krishna Flou.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_ok",
+      "accepted_rows": 9,
+      "mismatched_rows": 0,
+      "candidate_rows": 9,
+      "header_candidates": [
+        "CHAUNDARAYA CIRCLE",
+        "KRISHNA FLOOR MILL JUNCTION"
+      ]
+    },
+    {
+      "file": "CMH Roads Double Road Junction.pdf",
+      "text_status": "no_text",
+      "timing_status": "manual_visual",
+      "accepted_rows": 0,
+      "mismatched_rows": 0,
+      "candidate_rows": 0,
+      "header_candidates": []
+    },
+    {
+      "file": "Coffee Board and Gopal Gowda Circle Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 3,
+      "mismatched_rows": 4,
+      "candidate_rows": 7,
+      "header_candidates": [
+        "COFFEE BOARD JUNCTION",
+        "COMMISSIONER CIRCLE",
+        "GOPAL GOWDA CIRCLE JUNCTION"
+      ]
+    },
+    {
+      "file": "Dairy Circle and Gurappanapalya Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 3,
+      "mismatched_rows": 1,
+      "candidate_rows": 4,
+      "header_candidates": [
+        "DAIRY CIRCLE JUNCTION",
+        "GURAPPANAPALYA JUNCTION"
+      ]
+    },
+    {
+      "file": "Devasandra and Gulabi Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 5,
+      "mismatched_rows": 7,
+      "candidate_rows": 12,
+      "header_candidates": [
+        "DEVASANDRA JUNCTION",
+        "GULABI JUNCTION"
+      ]
+    },
+    {
+      "file": "Doddaballapura Cross and Nandi Cross Rani Cro.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 1,
+      "mismatched_rows": 6,
+      "candidate_rows": 7,
+      "header_candidates": [
+        "DODDABALLAPURA CROSS (VIJIPURA CROSS & BYPASS-DODDABALLAPURA) JUNCTION",
+        "NANDI CROSS (RANI CROSS) JUNCTION"
+      ]
+    },
+    {
+      "file": "Doddanekund Junction.pdf",
+      "text_status": "no_text",
+      "timing_status": "manual_visual",
+      "accepted_rows": 0,
+      "mismatched_rows": 0,
+      "candidate_rows": 0,
+      "header_candidates": []
+    },
+    {
+      "file": "DSouza Circle and Johnson Market Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 5,
+      "mismatched_rows": 2,
+      "candidate_rows": 7,
+      "header_candidates": [
+        "D'SOUZA CIRCLE JUNCTION",
+        "AG GAR INDIA CIRCLE",
+        "JOHNSON MARKET JUNCTION"
+      ]
+    },
+    {
+      "file": "Electronic City Gate 2and Naganathapura Juncti.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 1,
+      "mismatched_rows": 4,
+      "candidate_rows": 5,
+      "header_candidates": [
+        "NAGANATHAPURA JUNCTION"
+      ]
+    },
+    {
+      "file": "Elite and K G Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "needs_review",
+      "accepted_rows": 0,
+      "mismatched_rows": 3,
+      "candidate_rows": 3,
+      "header_candidates": [
+        "ELITE JUNCTION",
+        "FROM KG JUNCTION A UPPARPET POLICE STATION",
+        "RAO CIRCLE RAO CIRCLE",
+        "K.G. JUNCTION"
+      ]
+    },
+    {
+      "file": "Fire Force and Ring Road Near Kengunte Junctio.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 6,
+      "mismatched_rows": 6,
+      "candidate_rows": 12,
+      "header_candidates": [
+        "FIRE FORCE JUNCTION (WCR",
+        "ND CROSS JN) RAJAJINAGAR - KAMAKSHIPALYA POLICE STATION",
+        "ND CROSS",
+        "TH CROSS",
+        "TH CROSS WEST OF FROM",
+        "RING ROAD NEAR KENGUNTE JUNCTION"
+      ]
+    },
+    {
+      "file": "FTI and Mahalaxmi Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 4,
+      "mismatched_rows": 1,
+      "candidate_rows": 5,
+      "header_candidates": [
+        "FTI JUNCTION (KANTEERAVA STUDIO)",
+        "MAHALAXMI ENTRANCE JUNCTION"
+      ]
+    },
+    {
+      "file": "Geeta Circle and Jayanagar 27th Cross Junction.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_ok",
+      "accepted_rows": 9,
+      "mismatched_rows": 0,
+      "candidate_rows": 9,
+      "header_candidates": [
+        "GEETA CIRCLE JUNCTION",
+        "PUTTANNA CIRCLE",
+        "C ARBINDO CIRCLE",
+        "TH CROSS JUNCTION (JAYANAGAR"
+      ]
+    },
+    {
+      "file": "Gokuldas Images and Gurugunta Palya Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "manual_visual",
+      "accepted_rows": 0,
+      "mismatched_rows": 0,
+      "candidate_rows": 0,
+      "header_candidates": [
+        "GOKULDAS IMAGES JUNCTION",
+        "DATA B JALAHALLI CROSS",
+        "GURUGUNTA PALYA JUNCTION"
+      ]
+    },
+    {
+      "file": "Hains and Haj Camp Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 1,
+      "mismatched_rows": 6,
+      "candidate_rows": 7,
+      "header_candidates": [
+        "HAINS JUNCTION",
+        "HAJ CAMP JUNCTION"
+      ]
+    },
+    {
+      "file": "Havanur Circle and Jaimunirao Circle Magadi M.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_ok",
+      "accepted_rows": 12,
+      "mismatched_rows": 0,
+      "candidate_rows": 12,
+      "header_candidates": [
+        "HAVANUR CIRCLE (BASAVESHWARANAGAR) JUNCTION",
+        "JAIMUNIRAO CIRCLE-MAGADI MAIN ROAD JUNCTION"
+      ]
+    },
+    {
+      "file": "Hebbal Fly Over and Kodigehalli Gate Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_ok",
+      "accepted_rows": 14,
+      "mismatched_rows": 0,
+      "candidate_rows": 14,
+      "header_candidates": [
+        "HEBBAL FLY OVER JUNCTION",
+        "KODIGEHALLI GATE JUNCTION"
+      ]
+    },
+    {
+      "file": "Hesaragatta Cross and Jalahalli Cross Junction.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 2,
+      "mismatched_rows": 4,
+      "candidate_rows": 6,
+      "header_candidates": [
+        "HESARAGATTA CROSS JUNCTION",
+        "JALAHALLI CROSS (SM CIRCLE) JUNCTION"
+      ]
+    },
+    {
+      "file": "Hoodi and ESI Ramamurthy Nagar Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 6,
+      "mismatched_rows": 1,
+      "candidate_rows": 7,
+      "header_candidates": [
+        "HOODI JUNCTION",
+        "RAMAMURTHY NAGAR JUNCTION"
+      ]
+    },
+    {
+      "file": "Hope Farm and Kundenahalli Gate Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 6,
+      "mismatched_rows": 5,
+      "candidate_rows": 11,
+      "header_candidates": [
+        "HOPE FARM JUNCTION",
+        "KUNDENAHALLI GATE JUNCTION"
+      ]
+    },
+    {
+      "file": "Hosakerehalli and Ittamadu unctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 7,
+      "mismatched_rows": 1,
+      "candidate_rows": 8,
+      "header_candidates": [
+        "HOSAKEREHALLI JUNCTION",
+        "ITTAMADU JUNCTION"
+      ]
+    },
+    {
+      "file": "HOSMAT and Kensington Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 6,
+      "mismatched_rows": 6,
+      "candidate_rows": 12,
+      "header_candidates": [
+        "HOSMAT JUNCTION",
+        "B TRINITY CIRCLE P",
+        "FROMCIRCLE FRO MM AHAL",
+        "KENSINGTON JUNCTION"
+      ]
+    },
+    {
+      "file": "Hoysala Circle and KIMCO Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 3,
+      "mismatched_rows": 4,
+      "candidate_rows": 7,
+      "header_candidates": [
+        "HOYSALA CIRCLE KENGERI UPANAGAR JUNCTION",
+        "KIMCO JUNCTION (MYSORE ROAD)"
+      ]
+    },
+    {
+      "file": "HSR 14th Main and Iblur Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 2,
+      "mismatched_rows": 5,
+      "candidate_rows": 7,
+      "header_candidates": [
+        "TH MAIN JUNCTION",
+        "SARJAPURA RD X ORR JUNCTION TIMINGS DATA CYCLE",
+        "IBLUR JUNCTION (SARJAPUR ROAD)"
+      ]
+    },
+    {
+      "file": "Hudson Circle and N R Square Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "needs_review",
+      "accepted_rows": 0,
+      "mismatched_rows": 6,
+      "candidate_rows": 6,
+      "header_candidates": [
+        "HUDSON CIRCLE JUNCTION",
+        "N.R. SQUARE JUNCTION"
+      ]
+    },
+    {
+      "file": "Hulimavu and J D Mara Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "needs_review",
+      "accepted_rows": 0,
+      "mismatched_rows": 12,
+      "candidate_rows": 12,
+      "header_candidates": [
+        "HULIMAVU JUNCTION",
+        "J.D. MARA JUNCTION"
+      ]
+    },
+    {
+      "file": "ISRO Airport Road and Kadubeesanahalli Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 5,
+      "mismatched_rows": 6,
+      "candidate_rows": 11,
+      "header_candidates": [
+        "ISRO JUNCTION - AIRPORT ROAD",
+        "KADUBEESANAHALLI JUNCTION"
+      ]
+    },
+    {
+      "file": "J P Nagar 15th Cross and J P Nagar 9th Cross -.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 6,
+      "mismatched_rows": 3,
+      "candidate_rows": 9,
+      "header_candidates": [
+        "TH CROSS JUNCTION (JP NAGAR",
+        "D CROSS",
+        "TH CROSS &",
+        "TH MAIN JUNCTION"
+      ]
+    },
+    {
+      "file": "Jaipuria Junction.pdf",
+      "text_status": "no_text",
+      "timing_status": "manual_visual",
+      "accepted_rows": 0,
+      "mismatched_rows": 0,
+      "candidate_rows": 0,
+      "header_candidates": []
+    },
+    {
+      "file": "Jayadeva Hospital and Marenahalli 18th Main Ro.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_ok",
+      "accepted_rows": 8,
+      "mismatched_rows": 0,
+      "candidate_rows": 8,
+      "header_candidates": [
+        "TH MAIN PETROL BUNK JUNCTION"
+      ]
+    },
+    {
+      "file": "JBS Nursing Home and JSS Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 6,
+      "mismatched_rows": 6,
+      "candidate_rows": 12,
+      "header_candidates": [
+        "JBS NURSING HOME JUNCTION",
+        "JSS CIRCLE JBS FROM K.R.RD",
+        "C JUNCTION",
+        "JSS JUNCTION"
+      ]
+    },
+    {
+      "file": "K R Market and Minerva Circle Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_ok",
+      "accepted_rows": 8,
+      "mismatched_rows": 0,
+      "candidate_rows": 8,
+      "header_candidates": [
+        "K.R. MARKET JUNCTION",
+        "MINERVA CIRCLE JUNCTION"
+      ]
+    },
+    {
+      "file": "K R Road and K R Road 14th Main Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 6,
+      "mismatched_rows": 5,
+      "candidate_rows": 11,
+      "header_candidates": [
+        "K.R. ROAD JUNCTION (NEAR JSS)"
+      ]
+    },
+    {
+      "file": "Kalyan Nagar ORR and Kammanahalli Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "needs_review",
+      "accepted_rows": 0,
+      "mismatched_rows": 8,
+      "candidate_rows": 8,
+      "header_candidates": [
+        "KALYAN NAGAR ORR JUNCTION",
+        "KAMMANAHALLI JUNCTION"
+      ]
+    },
+    {
+      "file": "Kamakya Nursing Home and Katriguppe Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "needs_review",
+      "accepted_rows": 0,
+      "mismatched_rows": 7,
+      "candidate_rows": 7,
+      "header_candidates": [
+        "KAMAKYA JUNCTION",
+        "KATRIGUPPE JUNCTION"
+      ]
+    },
+    {
+      "file": "Kankapura and Konanakunte Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "needs_review",
+      "accepted_rows": 0,
+      "mismatched_rows": 9,
+      "candidate_rows": 9,
+      "header_candidates": [
+        "KANAKAPURA - RING ROAD JUNCTION",
+        "KONANAKUNTE JUNCTION (KANAKAPURA ROAD)"
+      ]
+    },
+    {
+      "file": "KHB and Marenahalli Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "needs_review",
+      "accepted_rows": 0,
+      "mismatched_rows": 10,
+      "candidate_rows": 10,
+      "header_candidates": [
+        "KHB JUNCTION",
+        "MARENAHALLI JUNCTION (VIJAYANAGAR)"
+      ]
+    },
+    {
+      "file": "Kogilu Cross and Yelahanka Circle Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 3,
+      "mismatched_rows": 8,
+      "candidate_rows": 11,
+      "header_candidates": [
+        "KOGILU CROSS JUNCTION",
+        "C KOGILU CROSS R S",
+        "YELAHANKA CIRCLE JUNCTION"
+      ]
+    },
+    {
+      "file": "Kudulu Gate and Madiwala Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 1,
+      "mismatched_rows": 9,
+      "candidate_rows": 10,
+      "header_candidates": [
+        "KUDULU GATE JUNCTION",
+        "MADIWALA CHECK POST JUNCTION"
+      ]
+    },
+    {
+      "file": "Kuvempu Circle and M S Ramaiah Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 7,
+      "mismatched_rows": 6,
+      "candidate_rows": 13,
+      "header_candidates": [
+        "KUVEMPU CIRCLE-BEL JUNCTION",
+        "FROM BEL CIRCLE"
+      ]
+    },
+    {
+      "file": "Kuvempu Circle and Manipal Hospital Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 6,
+      "mismatched_rows": 6,
+      "candidate_rows": 12,
+      "header_candidates": [
+        "KUVEMPU CIRCLE JUNCTION - HAL MAIN GATE",
+        "MANIPAL HOSPITAL JUNCTION"
+      ]
+    },
+    {
+      "file": "Lalbagh Main Gate and NIMHANS Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_ok",
+      "accepted_rows": 3,
+      "mismatched_rows": 0,
+      "candidate_rows": 3,
+      "header_candidates": [
+        "LALBAGH MAIN GATE JUNCTION",
+        "END CIRCLE",
+        "A CIRCLE FROM NIMHANS",
+        "NIMHANS JUNCTION"
+      ]
+    },
+    {
+      "file": "Lalbagh West Gate and National College Junctio.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 1,
+      "mismatched_rows": 9,
+      "candidate_rows": 10,
+      "header_candidates": [
+        "LALBAGH WEST GATE JUNCTION",
+        "NATIONAL COLLEGE JUNCTION"
+      ]
+    },
+    {
+      "file": "Leprosy Hospital Circle and M C Circle Junctio.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 2,
+      "mismatched_rows": 6,
+      "candidate_rows": 8,
+      "header_candidates": [
+        "LEPROSY HOSPITAL CIRCLE (HUNSEMARA) JUNCTION",
+        "M.C.CIRCLE"
+      ]
+    },
+    {
+      "file": "Link Road Malleshwaram and LRDE Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 6,
+      "mismatched_rows": 2,
+      "candidate_rows": 8,
+      "header_candidates": [
+        "LINK ROAD-MALLESHWARAM JUNCTION",
+        "BASAVESHWARA CIRCLE ROAD TIME",
+        "LRDE JUNCTION"
+      ]
+    },
+    {
+      "file": "Lower Agaram India garage and Mayo Hall Junc.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 6,
+      "mismatched_rows": 3,
+      "candidate_rows": 9,
+      "header_candidates": [
+        "LOWER AGARAM JUNCTION (INDIA GARAGE)",
+        "CRAFTS JUNCTION",
+        "C JUNCTION",
+        "MAYO HALL JUNCTION"
+      ]
+    },
+    {
+      "file": "Malleshwaram 18th Cross Circle and Malleshwara.pdf",
+      "text_status": "text",
+      "timing_status": "needs_review",
+      "accepted_rows": 0,
+      "mismatched_rows": 11,
+      "candidate_rows": 11,
+      "header_candidates": [
+        "TH CROSS JUNCTION (SAMPIGE ROAD)",
+        "D TWDS CIRCLE",
+        "DTWDS CIRCLE",
+        "TH CROSS",
+        "TH CROSS JUNCTION"
+      ]
+    },
+    {
+      "file": "Marathalli Bridge and Yamlur Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 3,
+      "mismatched_rows": 2,
+      "candidate_rows": 5,
+      "header_candidates": [
+        "MARATHALLI BRIDGE JUNCTION",
+        "YAMALUR JUNCTION"
+      ]
+    },
+    {
+      "file": "Mariappa Circle and Nagavara Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 4,
+      "mismatched_rows": 6,
+      "candidate_rows": 10,
+      "header_candidates": [
+        "MARIAPPA CIRCLE (CMR CIRCLE) JUNCTION",
+        "NAGAVARA JUNCTION (ORR)"
+      ]
+    },
+    {
+      "file": "Modi Bridge and Navrang Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "needs_review",
+      "accepted_rows": 0,
+      "mismatched_rows": 10,
+      "candidate_rows": 10,
+      "header_candidates": [
+        "MODI BRIDGE JUNCTION",
+        "NAVRANG THEATRE JUNCTION"
+      ]
+    },
+    {
+      "file": "Modi Hospital and National School Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 2,
+      "mismatched_rows": 6,
+      "candidate_rows": 8,
+      "header_candidates": [
+        "MODI HOSPITAL JUNCTION",
+        "NATIONAL SCHOOL JUNCTION"
+      ]
+    },
+    {
+      "file": "Mosque Circle and Pottery Circle Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_ok",
+      "accepted_rows": 5,
+      "mismatched_rows": 0,
+      "candidate_rows": 5,
+      "header_candidates": [
+        "MOSQUE CIRCLE (MOSQUE RD - MM RD)JUNCTION",
+        "TOWN TOWN CIRCLE",
+        "POTTERY CIRCLE JUNCTION"
+      ]
+    },
+    {
+      "file": "Mother Theresa and Nanjappa Circle Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "needs_review",
+      "accepted_rows": 0,
+      "mismatched_rows": 6,
+      "candidate_rows": 6,
+      "header_candidates": [
+        "MOTHER THERESA JUNCTION",
+        "SHULE CIRCLE",
+        "STREET JUNCTION",
+        "NANJAPPA CIRCLE JUNCTION"
+      ]
+    },
+    {
+      "file": "Mysore Road and Mysore Road Ring Road Junction.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 6,
+      "mismatched_rows": 6,
+      "candidate_rows": 12,
+      "header_candidates": [
+        "MYSORE ROAD - RING ROAD JUNCTION"
+      ]
+    },
+    {
+      "file": "Nanjappa Circle and Chandrika Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 3,
+      "mismatched_rows": 2,
+      "candidate_rows": 5,
+      "header_candidates": [
+        "NANJAPPA CIRCLE (VIDYARANYAPURA) JUNCTION",
+        "CHANDRIKA JUNCTION"
+      ]
+    },
+    {
+      "file": "Navarang and Rajajinagar Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "needs_review",
+      "accepted_rows": 0,
+      "mismatched_rows": 11,
+      "candidate_rows": 11,
+      "header_candidates": [
+        "NAVARANG BAR JUNCTION",
+        "TH CROSS",
+        "RAJAJINAGAR ENTRANCE JUNCTION"
+      ]
+    },
+    {
+      "file": "NGV Rear Gate and Sony World Koramangala Junctio.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_ok",
+      "accepted_rows": 14,
+      "mismatched_rows": 0,
+      "candidate_rows": 14,
+      "header_candidates": [
+        "NGV REAR GATE JUNCTION"
+      ]
+    },
+    {
+      "file": "NTTF Circle and Peenya 2nd Stage Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 5,
+      "mismatched_rows": 3,
+      "candidate_rows": 8,
+      "header_candidates": [
+        "NTTF CIRCLE JUNCTION",
+        "D FROM TVS CROSS A",
+        "ND STAGE JUNCTION"
+      ]
+    },
+    {
+      "file": "Old Madras Roads Double Road and Old Madras.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_ok",
+      "accepted_rows": 6,
+      "mismatched_rows": 0,
+      "candidate_rows": 6,
+      "header_candidates": [
+        "OLD MADRAS ROAD & DOUBLE ROAD JUNCTION (PS JUNCTION)",
+        "FT RD.JUNCTION"
+      ]
+    },
+    {
+      "file": "Old Madras Roads Indiranagar 100 Feet Road an.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_ok",
+      "accepted_rows": 8,
+      "mismatched_rows": 0,
+      "candidate_rows": 8,
+      "header_candidates": [
+        "FT. ROAD JUNCTION",
+        "OLD MADRAS ROAD & SUDDAGUNTE PALYA JUNCTION"
+      ]
+    },
+    {
+      "file": "Palmgroove and Richmond Circle Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 8,
+      "mismatched_rows": 2,
+      "candidate_rows": 10,
+      "header_candidates": [
+        "PALMGROOVE JUNCTION",
+        "A CIRCLE",
+        "D'SOUZA CIRCLE",
+        "RICHMOND CIRCLE JUNCTION"
+      ]
+    },
+    {
+      "file": "Platform Road and Shivananda Circle Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_ok",
+      "accepted_rows": 6,
+      "mismatched_rows": 0,
+      "candidate_rows": 6,
+      "header_candidates": [
+        "PLATFORM ROAD JUNCTION",
+        "SHIVANANDA CIRCLE JUNCTION"
+      ]
+    },
+    {
+      "file": "Police Corner and Poornima Theatre Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_ok",
+      "accepted_rows": 7,
+      "mismatched_rows": 0,
+      "candidate_rows": 7,
+      "header_candidates": [
+        "POLICE CORNER JUNCTION",
+        "DATA K.R.CIRCLE",
+        "POORNIMA THEATRE JUNCTION"
+      ]
+    },
+    {
+      "file": "Prasanna and Dr Rajkumar Roads 10th Cross Jun.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 3,
+      "mismatched_rows": 6,
+      "candidate_rows": 9,
+      "header_candidates": [
+        "PRASANNA JUNCTION",
+        "TH CROSS JUNCTION"
+      ]
+    },
+    {
+      "file": "Puttamma Choultry and Shankar Mutt Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 6,
+      "mismatched_rows": 1,
+      "candidate_rows": 7,
+      "header_candidates": [
+        "PUTTAMMA CHOULTRY JUNCTION-NAGARABHAVI ROAD",
+        "SHANKAR MUTT CIRCLE (VIJAYANAGAR) JUNCTION"
+      ]
+    },
+    {
+      "file": "Puttanna and Rajalaxmi Kalyanan Mantapa Juncti.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_ok",
+      "accepted_rows": 7,
+      "mismatched_rows": 0,
+      "candidate_rows": 7,
+      "header_candidates": [
+        "PUTTANNA JUNCTION",
+        "SHOPPING COMPLEX CIRCLE B",
+        "FROM JP NAGARI CIRCLE"
+      ]
+    },
+    {
+      "file": "R T Nagar Police Station and Taralabalu Juncti.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_ok",
+      "accepted_rows": 11,
+      "mismatched_rows": 0,
+      "candidate_rows": 11,
+      "header_candidates": [
+        "R.T. NAGAR POLICE STATION JUNCTION",
+        "TARALABALU JUNCTION"
+      ]
+    },
+    {
+      "file": "R V Teachers College and Vani Vilas Roads Shan.pdf",
+      "text_status": "text",
+      "timing_status": "needs_review",
+      "accepted_rows": 0,
+      "mismatched_rows": 8,
+      "candidate_rows": 8,
+      "header_candidates": [
+        "R.V. TEACHER COLLEGE JUNCTION",
+        "VANI VILAS ROAD & SHANKARMUTT ROAD JUNCTION"
+      ]
+    },
+    {
+      "file": "Rajajinagar 1st Block and Rajajinagar 19th Mai.pdf",
+      "text_status": "text",
+      "timing_status": "needs_review",
+      "accepted_rows": 0,
+      "mismatched_rows": 8,
+      "candidate_rows": 8,
+      "header_candidates": [
+        "ST BLOCK JUNCTION",
+        "TH MAIN JUNCTION"
+      ]
+    },
+    {
+      "file": "Rajarajeshwari and Satellite Bus Stand Junctio.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_ok",
+      "accepted_rows": 9,
+      "mismatched_rows": 0,
+      "candidate_rows": 9,
+      "header_candidates": [
+        "RAJARAJESHWARI JUNCTION",
+        "SATELLITE BUS STAND JUNCTION"
+      ]
+    },
+    {
+      "file": "Ramaiah Circle and Tamari Kannan Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 5,
+      "mismatched_rows": 7,
+      "candidate_rows": 12,
+      "header_candidates": [
+        "RAMAIAH CIRCLE-ULSOOR POLICE STATION JUNCTION",
+        "TAMARI KANNAN JUNCTION"
+      ]
+    },
+    {
+      "file": "Ring Road Ullal and Srigandakavalu Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_ok",
+      "accepted_rows": 10,
+      "mismatched_rows": 0,
+      "candidate_rows": 10,
+      "header_candidates": [
+        "RING ROAD -ULLAL JUNCTION",
+        "SRIGANDAKAVALU JUNCTION"
+      ]
+    },
+    {
+      "file": "RRR Okalipuram Circle and 18th Main Jayanaga.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 4,
+      "mismatched_rows": 6,
+      "candidate_rows": 10,
+      "header_candidates": [
+        "TH BLOCK JUNCTION"
+      ]
+    },
+    {
+      "file": "Sadashivanagar and Tata Institute Circle Junct.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 4,
+      "mismatched_rows": 4,
+      "candidate_rows": 8,
+      "header_candidates": [
+        "SADASHIVANAGAR JUNCTION",
+        "MEKRI CIRCLE X TATA INSTITUTE ROAD TIMINGS DATA CYCLE",
+        "MAR CIRCLE D",
+        "B CIRCLE",
+        "TATA INSTITUTE CIRCLE JUNCTION"
+      ]
+    },
+    {
+      "file": "Sagar Appollo and Swagat Main Road Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_ok",
+      "accepted_rows": 9,
+      "mismatched_rows": 0,
+      "candidate_rows": 9,
+      "header_candidates": [
+        "SAGAR APPOLLO JUNCTION",
+        "SWAGAT MAIN ROAD JUNCTION"
+      ]
+    },
+    {
+      "file": "Sagar Theatre and SBM Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_ok",
+      "accepted_rows": 9,
+      "mismatched_rows": 0,
+      "candidate_rows": 9,
+      "header_candidates": [
+        "SAGAR THEATRE JUNCTION",
+        "SUBBANNA CIRCLE A",
+        "FROM SBM FROM K.R. CIRCLE",
+        "SBM JUNCTION"
+      ]
+    },
+    {
+      "file": "Sarjapur Road Checkpost and Silk Board Junctio.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_ok",
+      "accepted_rows": 10,
+      "mismatched_rows": 0,
+      "candidate_rows": 10,
+      "header_candidates": [
+        "SARJAPUR ROAD-CHECKPOST JUNCTION",
+        "SILK BOARD JUNCTION"
+      ]
+    },
+    {
+      "file": "Shivaji Talkies and Town Hall Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "needs_review",
+      "accepted_rows": 0,
+      "mismatched_rows": 4,
+      "candidate_rows": 4,
+      "header_candidates": [
+        "SHIVAJI TALKIES JUNCTION",
+        "TOWN HALL JUNCTION"
+      ]
+    },
+    {
+      "file": "Shivanahalli and Vijayanagar Bus Stand Junctio.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 3,
+      "mismatched_rows": 6,
+      "candidate_rows": 9,
+      "header_candidates": [
+        "SHIVANAHALLI JUNCTION",
+        "VIJAYANAGAR BUS STAND JUNCTION"
+      ]
+    },
+    {
+      "file": "Siddalingaiah and Devanahalli Cross Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 3,
+      "mismatched_rows": 1,
+      "candidate_rows": 4,
+      "header_candidates": [
+        "SIDDALINGAIAH JUNCTION",
+        "WDS K.R.CIRCLEC FROM BIAL",
+        "FROM HUDSON CIRCLE",
+        "DEVANAHALLI CROSS (BYPASS CROSS) JUNCTION"
+      ]
+    },
+    {
+      "file": "Siddapura and Urvashi Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_ok",
+      "accepted_rows": 6,
+      "mismatched_rows": 0,
+      "candidate_rows": 6,
+      "header_candidates": [
+        "SIDDAPURA JUNCTION",
+        "C CIRCLE",
+        "URVASHI JUNCTION"
+      ]
+    },
+    {
+      "file": "Sirsi Circle and Chikkajala Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 3,
+      "mismatched_rows": 3,
+      "candidate_rows": 6,
+      "header_candidates": [
+        "SIRSI CIRCLE JUNCTION",
+        "CHIKKAJALA JUNCTION"
+      ]
+    },
+    {
+      "file": "Sony World and Arbindo Circle Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "needs_review",
+      "accepted_rows": 0,
+      "mismatched_rows": 11,
+      "candidate_rows": 11,
+      "header_candidates": [
+        "SONY WORLD JUNCTION (I",
+        "ARBINDO CIRCLE JUNCTION"
+      ]
+    },
+    {
+      "file": "Srinivagilu and UCO Bank Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "needs_review",
+      "accepted_rows": 0,
+      "mismatched_rows": 11,
+      "candidate_rows": 11,
+      "header_candidates": [
+        "SRINIVAGILU JUNCTION (EJIPURA)",
+        "UCO BANK JUNCTION (FORUM)"
+      ]
+    },
+    {
+      "file": "Subbanna and Upparpeth Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 2,
+      "mismatched_rows": 3,
+      "candidate_rows": 5,
+      "header_candidates": [
+        "SUBBANNA JUNCTION",
+        "ANAND RAO CIRCLE K.G.CIRCLE",
+        "A K.G.CIRCLE S P",
+        "UPPARPETH JUNCTION"
+      ]
+    },
+    {
+      "file": "Subedhar Chatram Road and B M Shri CMH and 100.pdf",
+      "text_status": "text",
+      "timing_status": "needs_review",
+      "accepted_rows": 0,
+      "mismatched_rows": 8,
+      "candidate_rows": 8,
+      "header_candidates": [
+        "SUBEDHAR CHATRAM ROAD JUNCTION - NEAR SHESHADRIPURAM PS",
+        "RAO CIRCLE"
+      ]
+    },
+    {
+      "file": "Thomas Bakery and Tyagi Henagalavarayan Juncti.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_ok",
+      "accepted_rows": 13,
+      "mismatched_rows": 0,
+      "candidate_rows": 13,
+      "header_candidates": [
+        "THOMAS BAKERY JUNCTION",
+        "TYAGI HENAGALAVARAYAN JUNCTION (DICKENSON RD.)"
+      ]
+    },
+    {
+      "file": "TIMKIN and Veerasandra Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 1,
+      "mismatched_rows": 4,
+      "candidate_rows": 5,
+      "header_candidates": [
+        "TIMKIN JUNCTION",
+        "VEERASANDRA JUNCTION"
+      ]
+    },
+    {
+      "file": "Trinity Circle and Webbs Circle Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "needs_review",
+      "accepted_rows": 0,
+      "mismatched_rows": 10,
+      "candidate_rows": 10,
+      "header_candidates": [
+        "TRINITY CIRCLE JUNCTION",
+        "FROM R CIRCLE AMAIAH A",
+        "WEBBS CIRCLE JUNCTION"
+      ]
+    },
+    {
+      "file": "Ullasappa and Vishweshwaraiah Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 6,
+      "mismatched_rows": 4,
+      "candidate_rows": 10,
+      "header_candidates": [
+        "ULLASAPPA JUNCTION",
+        "VISHWESHWARAIAH JUNCTION (UTTAM SAGAR)"
+      ]
+    },
+    {
+      "file": "Ulsoor Gate and Anand Rao Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 2,
+      "mismatched_rows": 2,
+      "candidate_rows": 4,
+      "header_candidates": [
+        "ULSOOR GATE JUNCTION",
+        "C HUDSON CIRCLE",
+        "ANAND RAO JUNCTION"
+      ]
+    },
+    {
+      "file": "Veeranna Palya and Bhadrappa Layout Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 7,
+      "mismatched_rows": 6,
+      "candidate_rows": 13,
+      "header_candidates": [
+        "VEERANNA PALYA JUNCTION (BEL",
+        "SERVICE ROAD CIRCLE",
+        "BHADRAPPA LAYOUT JUNCTION"
+      ]
+    },
+    {
+      "file": "Vidyapeeta Circle and Yediyur Circle Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 4,
+      "mismatched_rows": 6,
+      "candidate_rows": 10,
+      "header_candidates": [
+        "VIDTAPETTA CIRCLE JUNCTION",
+        "THYAGARAJANAGAR CIRCLE",
+        "YEDIYUR CIRCLE JUNCTION"
+      ]
+    },
+    {
+      "file": "Vijipura Cross and Devanahalli Cross Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "needs_review",
+      "accepted_rows": 0,
+      "mismatched_rows": 3,
+      "candidate_rows": 3,
+      "header_candidates": [
+        "VIJIPURA CROSS-DEVANAHALLI CROSS JUNCTION",
+        "RANI CROSS",
+        "BHEL JUNCTION"
+      ]
+    },
+    {
+      "file": "Vinayaka and Coles Park Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 6,
+      "mismatched_rows": 5,
+      "candidate_rows": 11,
+      "header_candidates": [
+        "VINAYAKA JUNCTION",
+        "TH CROSS",
+        "COLES PARK JUNCTION"
+      ]
+    },
+    {
+      "file": "Wilson Garden and Amritahalli Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_ok",
+      "accepted_rows": 14,
+      "mismatched_rows": 0,
+      "candidate_rows": 14,
+      "header_candidates": [
+        "TH CROSS JUNCTION",
+        "DAIRY CIRCLE X WILSON GARDEN RD TIMINGS DATA CYCLE",
+        "AMRITAHALLI JUNCTION (BYATARAYANAPURA AIRPORT ROAD)"
+      ]
+    },
+    {
+      "file": "Wipro and Hennur Road Davis Road Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 2,
+      "mismatched_rows": 6,
+      "candidate_rows": 8,
+      "header_candidates": [
+        "WIPRO JUNCTION",
+        "HENNUR ROAD-DAVIS ROAD JUNCTION"
+      ]
+    },
+    {
+      "file": "Yellahanka Bypass and BEL Circle Junctions.pdf",
+      "text_status": "text",
+      "timing_status": "parsed_partial",
+      "accepted_rows": 5,
+      "mismatched_rows": 3,
+      "candidate_rows": 8,
+      "header_candidates": [
+        "YELAHANKA BYPASS JUNCTION",
+        "SERVICE ROAD CIRCLE A",
+        "BEL CIRCLE JUNCTION"
+      ]
+    }
+  ],
+  "junctions": [
+    {
+      "junction": "14th Cross Peenya",
+      "file": "14th Cross Peenya and Bagalgunte Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "TH CROSS PEENYA JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Bagalgunte",
+      "file": "14th Cross Peenya and Bagalgunte Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "BAGALGUNTE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "29th BTM Road",
+      "file": "29th BTM Road and Arakere Gate Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "TH BTM ROAD JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Arakere Gate",
+      "file": "29th BTM Road and Arakere Gate Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "ARAKERE GATE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Adigas",
+      "file": "Adigas and Anjeneya Temple Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "ADIGAS JUNCTION (ULSOOR RD. - DICKENSON RD.)",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Anjeneya Temple",
+      "file": "Adigas and Anjeneya Temple Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "ANJENEYA TEMPLE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Adugodi",
+      "file": "Adugodi and Aishwarya Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "ADUGODI JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Aishwarya",
+      "file": "Adugodi and Aishwarya Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "AISHWARYA JUNCTION (",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Anepalya",
+      "file": "Anepalya and Arts and Craft Circle Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "ANEPALYA JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Arts",
+      "file": "Anepalya and Arts and Craft Circle Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "ARTS & CRAFT CIRCLE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Craft Circle",
+      "file": "Anepalya and Arts and Craft Circle Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "B CIRCLEROAD",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Arvind Super Bazaar",
+      "file": "Arvind Super Bazaar and Attimobbe Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "ARVIND SUPER BAZAAR JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Attimobbe",
+      "file": "Arvind Super Bazaar and Attimobbe Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "ATTIMOBBE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Automart",
+      "file": "Automart and Ayyappa Temple Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "AUTOMART JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Ayyappa Temple",
+      "file": "Automart and Ayyappa Temple Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "AYYAPPA TEMPLE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Baglur Cross",
+      "file": "Baglur Cross and Hunsemarenahalli Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "BAGALUR CROSS JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Hunsemarenahalli",
+      "file": "Baglur Cross and Hunsemarenahalli Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "HUNSEMARENAHALLI JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Banashankari Bus Stand",
+      "file": "Banashankari Bus Stand and Devegowda Petrol Bu.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "BANASHANKARI BUS STAND JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Devegowda Petrol Bu",
+      "file": "Banashankari Bus Stand and Devegowda Petrol Bu.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "BANASHANKARI BUS STAND JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Bangalore Body Builders",
+      "file": "Bangalore Body Builders and Medical College Ci.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "BANGALORE BODY BUILDERS JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Medical College Ci",
+      "file": "Bangalore Body Builders and Medical College Ci.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "FROM SIRSI CIRCLE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Basavamantapa Circle",
+      "file": "Basavamantapa Circle and Cholur Palya Junction.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "BASAVAMANTAPA CIRCLE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Cholur Palya",
+      "file": "Basavamantapa Circle and Cholur Palya Junction.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "CHOLUR PALYA JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "BDA Junction",
+      "file": "BDA Junction and Koramangala Water Tank Junction.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "BDA JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Koramangala Water Tank",
+      "file": "BDA Junction and Koramangala Water Tank Junction.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": null,
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "BEML Gate",
+      "file": "BEML Gate and Big Bazaar Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "BEML GATE JUNCTION (SURANJANDAS ROAD JN)",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Big Bazaar",
+      "file": "BEML Gate and Big Bazaar Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "BIG BAZAAR JUNCTION (PHARMED FACTORY JN)",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Bharathi Nursing Home",
+      "file": "Bharathi Nursing Home and Chamarajpet 5th Main.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "BHARATHI NURSING HOME JUNCTION (K.R. ROAD)",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Chamarajpet 5th Main",
+      "file": "Bharathi Nursing Home and Chamarajpet 5th Main.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "TH MAIN JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Bhashyam Circle",
+      "file": "Bhashyam Circle and Mekhri Circle Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "BHASHYAM CIRCLE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Mekhri Circle",
+      "file": "Bhashyam Circle and Mekhri Circle Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "BHASHYAM CIRCLE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Bhashyam Circle Rajajinagar",
+      "file": "Bhashyam Circle Rajajinagar and ESI Hospital.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "BHASHYAM CIRCLE-RAJAJINAGAR JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "ESI Hospital",
+      "file": "Bhashyam Circle Rajajinagar and ESI Hospital.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "ESI HOSPITAL - RAJAJINAGAR JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Bilekahalli",
+      "file": "Bilekahalli and BTM 16th Main Outer Ring Road.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "BILEKAHALLI JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "BTM 16th Main Outer Ring Road",
+      "file": "Bilekahalli and BTM 16th Main Outer Ring Road.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": null,
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Blood Bank",
+      "file": "Blood Bank and Devanga Hostel Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "BLOOD BANK CIRCLE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Devanga Hostel",
+      "file": "Blood Bank and Devanga Hostel Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "DEVANGA HOSTEL JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "BMTC",
+      "file": "BMTC and K H Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "BMTC JUNCTION (K.H. ROAD)",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "K H",
+      "file": "BMTC and K H Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "BMTC JUNCTION (K.H. ROAD)",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Bommanahalli",
+      "file": "Bommanahalli and G B Palya Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "BOMMANAHALLI JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "G B Palya",
+      "file": "Bommanahalli and G B Palya Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "G.B.PALYA JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Briyand Circle",
+      "file": "Briyand Circle and Dr TCM Royan Road Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "BRIYAND CIRCLE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Dr TCM Royan Road",
+      "file": "Briyand Circle and Dr TCM Royan Road Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "DR. TCM ROYAN ROAD JUNCTION-NEAR AMBEDKAR STATUE",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Butchery",
+      "file": "Butchery and Cambell Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "BUTCHERY JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Cambell",
+      "file": "Butchery and Cambell Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": null,
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Byappanahalli",
+      "file": "Byappanahalli and CMH Road -Indiranagar 80 Fee.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "BYAPPANAHALLI JUNCTION (SURANJANDAS & OM ROAD)",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "CMH Road -Indiranagar 80 Fee",
+      "file": "Byappanahalli and CMH Road -Indiranagar 80 Fee.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": null,
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Canara Bank",
+      "file": "Canara Bank and Delmia Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "CANARA BANK JUNCTION (JAYANAGAR",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Delmia",
+      "file": "Canara Bank and Delmia Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "DELMIA - JAYANAGAR JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Cash Pharmacy",
+      "file": "Cash Pharmacy and CMP Gate Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "CASH PHARMACY JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "CMP Gate",
+      "file": "Cash Pharmacy and CMP Gate Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "CMP GATE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "CB Roads Airport",
+      "file": "CB Roads Airport and Domlur Water Tank Juncti.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "CB ROAD AIRPORT JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Domlur Water Tank Juncti",
+      "file": "CB Roads Airport and Domlur Water Tank Juncti.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "CB ROAD AIRPORT JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Chaundaraya Circle Udaya TV",
+      "file": "Chaundaraya Circle Udaya TV and Krishna Flou.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": null,
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Krishna Flou",
+      "file": "Chaundaraya Circle Udaya TV and Krishna Flou.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": null,
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "CMH Roads Double Road",
+      "file": "CMH Roads Double Road Junction.pdf",
+      "timing_status": "manual_visual",
+      "header_match": null,
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Coffee Board",
+      "file": "Coffee Board and Gopal Gowda Circle Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "COFFEE BOARD JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Gopal Gowda Circle",
+      "file": "Coffee Board and Gopal Gowda Circle Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "COMMISSIONER CIRCLE",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Dairy Circle",
+      "file": "Dairy Circle and Gurappanapalya Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "DAIRY CIRCLE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Gurappanapalya",
+      "file": "Dairy Circle and Gurappanapalya Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "GURAPPANAPALYA JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Devasandra",
+      "file": "Devasandra and Gulabi Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "DEVASANDRA JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Gulabi",
+      "file": "Devasandra and Gulabi Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "GULABI JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Doddaballapura Cross",
+      "file": "Doddaballapura Cross and Nandi Cross Rani Cro.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "DODDABALLAPURA CROSS (VIJIPURA CROSS & BYPASS-DODDABALLAPURA) JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Nandi Cross Rani Cro",
+      "file": "Doddaballapura Cross and Nandi Cross Rani Cro.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "DODDABALLAPURA CROSS (VIJIPURA CROSS & BYPASS-DODDABALLAPURA) JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Doddanekund",
+      "file": "Doddanekund Junction.pdf",
+      "timing_status": "manual_visual",
+      "header_match": null,
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "DSouza Circle",
+      "file": "DSouza Circle and Johnson Market Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "D'SOUZA CIRCLE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Johnson Market",
+      "file": "DSouza Circle and Johnson Market Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "JOHNSON MARKET JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Electronic City Gate 2and Naganathapura Juncti",
+      "file": "Electronic City Gate 2and Naganathapura Juncti.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "NAGANATHAPURA JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Elite",
+      "file": "Elite and K G Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "ELITE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "K G",
+      "file": "Elite and K G Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "FROM KG JUNCTION A UPPARPET POLICE STATION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Fire Force",
+      "file": "Fire Force and Ring Road Near Kengunte Junctio.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "FIRE FORCE JUNCTION (WCR",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Ring Road Near Kengunte Junctio",
+      "file": "Fire Force and Ring Road Near Kengunte Junctio.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "FIRE FORCE JUNCTION (WCR",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "FTI",
+      "file": "FTI and Mahalaxmi Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "FTI JUNCTION (KANTEERAVA STUDIO)",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Mahalaxmi",
+      "file": "FTI and Mahalaxmi Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "MAHALAXMI ENTRANCE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Geeta Circle",
+      "file": "Geeta Circle and Jayanagar 27th Cross Junction.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "GEETA CIRCLE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Jayanagar 27th Cross",
+      "file": "Geeta Circle and Jayanagar 27th Cross Junction.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "TH CROSS JUNCTION (JAYANAGAR",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Gokuldas Images",
+      "file": "Gokuldas Images and Gurugunta Palya Junctions.pdf",
+      "timing_status": "manual_visual",
+      "header_match": "GOKULDAS IMAGES JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Gurugunta Palya",
+      "file": "Gokuldas Images and Gurugunta Palya Junctions.pdf",
+      "timing_status": "manual_visual",
+      "header_match": "GURUGUNTA PALYA JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Hains",
+      "file": "Hains and Haj Camp Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "HAINS JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Haj Camp",
+      "file": "Hains and Haj Camp Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "HAJ CAMP JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Havanur Circle",
+      "file": "Havanur Circle and Jaimunirao Circle Magadi M.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "HAVANUR CIRCLE (BASAVESHWARANAGAR) JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Jaimunirao Circle Magadi M",
+      "file": "Havanur Circle and Jaimunirao Circle Magadi M.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "JAIMUNIRAO CIRCLE-MAGADI MAIN ROAD JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Hebbal Fly Over",
+      "file": "Hebbal Fly Over and Kodigehalli Gate Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "HEBBAL FLY OVER JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Kodigehalli Gate",
+      "file": "Hebbal Fly Over and Kodigehalli Gate Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "KODIGEHALLI GATE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Hesaragatta Cross",
+      "file": "Hesaragatta Cross and Jalahalli Cross Junction.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "HESARAGATTA CROSS JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Jalahalli Cross",
+      "file": "Hesaragatta Cross and Jalahalli Cross Junction.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "HESARAGATTA CROSS JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Hoodi",
+      "file": "Hoodi and ESI Ramamurthy Nagar Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "HOODI JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "ESI Ramamurthy Nagar",
+      "file": "Hoodi and ESI Ramamurthy Nagar Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "RAMAMURTHY NAGAR JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Hope Farm",
+      "file": "Hope Farm and Kundenahalli Gate Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "HOPE FARM JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Kundenahalli Gate",
+      "file": "Hope Farm and Kundenahalli Gate Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "KUNDENAHALLI GATE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Hosakerehalli",
+      "file": "Hosakerehalli and Ittamadu unctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "HOSAKEREHALLI JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Ittamadu unctions",
+      "file": "Hosakerehalli and Ittamadu unctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": null,
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "HOSMAT",
+      "file": "HOSMAT and Kensington Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "HOSMAT JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Kensington",
+      "file": "HOSMAT and Kensington Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "KENSINGTON JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Hoysala Circle",
+      "file": "Hoysala Circle and KIMCO Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "HOYSALA CIRCLE KENGERI UPANAGAR JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "KIMCO",
+      "file": "Hoysala Circle and KIMCO Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "KIMCO JUNCTION (MYSORE ROAD)",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "HSR 14th Main",
+      "file": "HSR 14th Main and Iblur Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "TH MAIN JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Iblur",
+      "file": "HSR 14th Main and Iblur Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "IBLUR JUNCTION (SARJAPUR ROAD)",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Hudson Circle",
+      "file": "Hudson Circle and N R Square Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "HUDSON CIRCLE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "N R Square",
+      "file": "Hudson Circle and N R Square Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "N.R. SQUARE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Hulimavu",
+      "file": "Hulimavu and J D Mara Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "HULIMAVU JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "J D Mara",
+      "file": "Hulimavu and J D Mara Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "J.D. MARA JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "ISRO Airport Road",
+      "file": "ISRO Airport Road and Kadubeesanahalli Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "ISRO JUNCTION - AIRPORT ROAD",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Kadubeesanahalli",
+      "file": "ISRO Airport Road and Kadubeesanahalli Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "KADUBEESANAHALLI JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "J P Nagar 15th Cross",
+      "file": "J P Nagar 15th Cross and J P Nagar 9th Cross -.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "TH CROSS JUNCTION (JP NAGAR",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "J P Nagar 9th Cross -",
+      "file": "J P Nagar 15th Cross and J P Nagar 9th Cross -.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": null,
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Jaipuria",
+      "file": "Jaipuria Junction.pdf",
+      "timing_status": "manual_visual",
+      "header_match": null,
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Jayadeva Hospital",
+      "file": "Jayadeva Hospital and Marenahalli 18th Main Ro.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": null,
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Marenahalli 18th Main Ro",
+      "file": "Jayadeva Hospital and Marenahalli 18th Main Ro.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "TH MAIN PETROL BUNK JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "JBS Nursing Home",
+      "file": "JBS Nursing Home and JSS Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "JBS NURSING HOME JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "JSS",
+      "file": "JBS Nursing Home and JSS Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "JSS CIRCLE JBS FROM K.R.RD",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "K R Market",
+      "file": "K R Market and Minerva Circle Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "K.R. MARKET JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Minerva Circle",
+      "file": "K R Market and Minerva Circle Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "MINERVA CIRCLE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "K R Road",
+      "file": "K R Road and K R Road 14th Main Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "K.R. ROAD JUNCTION (NEAR JSS)",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "K R Road 14th Main",
+      "file": "K R Road and K R Road 14th Main Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": null,
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Kalyan Nagar ORR",
+      "file": "Kalyan Nagar ORR and Kammanahalli Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "KALYAN NAGAR ORR JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Kammanahalli",
+      "file": "Kalyan Nagar ORR and Kammanahalli Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "KAMMANAHALLI JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Kamakya Nursing Home",
+      "file": "Kamakya Nursing Home and Katriguppe Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": null,
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Katriguppe",
+      "file": "Kamakya Nursing Home and Katriguppe Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "KATRIGUPPE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Kankapura",
+      "file": "Kankapura and Konanakunte Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": null,
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Konanakunte",
+      "file": "Kankapura and Konanakunte Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "KONANAKUNTE JUNCTION (KANAKAPURA ROAD)",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "KHB",
+      "file": "KHB and Marenahalli Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "KHB JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Marenahalli",
+      "file": "KHB and Marenahalli Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "MARENAHALLI JUNCTION (VIJAYANAGAR)",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Kogilu Cross",
+      "file": "Kogilu Cross and Yelahanka Circle Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "KOGILU CROSS JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Yelahanka Circle",
+      "file": "Kogilu Cross and Yelahanka Circle Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "YELAHANKA CIRCLE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Kudulu Gate",
+      "file": "Kudulu Gate and Madiwala Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "KUDULU GATE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Madiwala",
+      "file": "Kudulu Gate and Madiwala Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "MADIWALA CHECK POST JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Kuvempu Circle",
+      "file": "Kuvempu Circle and M S Ramaiah Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "KUVEMPU CIRCLE-BEL JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "M S Ramaiah",
+      "file": "Kuvempu Circle and M S Ramaiah Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": null,
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Kuvempu Circle",
+      "file": "Kuvempu Circle and Manipal Hospital Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "KUVEMPU CIRCLE JUNCTION - HAL MAIN GATE",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Manipal Hospital",
+      "file": "Kuvempu Circle and Manipal Hospital Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "MANIPAL HOSPITAL JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Lalbagh Main Gate",
+      "file": "Lalbagh Main Gate and NIMHANS Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "LALBAGH MAIN GATE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "NIMHANS",
+      "file": "Lalbagh Main Gate and NIMHANS Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "A CIRCLE FROM NIMHANS",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Lalbagh West Gate",
+      "file": "Lalbagh West Gate and National College Junctio.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "LALBAGH WEST GATE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "National College Junctio",
+      "file": "Lalbagh West Gate and National College Junctio.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "LALBAGH WEST GATE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Leprosy Hospital Circle",
+      "file": "Leprosy Hospital Circle and M C Circle Junctio.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "LEPROSY HOSPITAL CIRCLE (HUNSEMARA) JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "M C Circle Junctio",
+      "file": "Leprosy Hospital Circle and M C Circle Junctio.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "LEPROSY HOSPITAL CIRCLE (HUNSEMARA) JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Link Road Malleshwaram",
+      "file": "Link Road Malleshwaram and LRDE Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "LINK ROAD-MALLESHWARAM JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "LRDE",
+      "file": "Link Road Malleshwaram and LRDE Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "LRDE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Lower Agaram India garage",
+      "file": "Lower Agaram India garage and Mayo Hall Junc.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "LOWER AGARAM JUNCTION (INDIA GARAGE)",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Mayo Hall Junc",
+      "file": "Lower Agaram India garage and Mayo Hall Junc.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "LOWER AGARAM JUNCTION (INDIA GARAGE)",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Malleshwaram 18th Cross Circle",
+      "file": "Malleshwaram 18th Cross Circle and Malleshwara.pdf",
+      "timing_status": "needs_review",
+      "header_match": "D TWDS CIRCLE",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Malleshwara",
+      "file": "Malleshwaram 18th Cross Circle and Malleshwara.pdf",
+      "timing_status": "needs_review",
+      "header_match": null,
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Marathalli Bridge",
+      "file": "Marathalli Bridge and Yamlur Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "MARATHALLI BRIDGE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Yamlur",
+      "file": "Marathalli Bridge and Yamlur Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": null,
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Mariappa Circle",
+      "file": "Mariappa Circle and Nagavara Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "MARIAPPA CIRCLE (CMR CIRCLE) JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Nagavara",
+      "file": "Mariappa Circle and Nagavara Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "NAGAVARA JUNCTION (ORR)",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Modi Bridge",
+      "file": "Modi Bridge and Navrang Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "MODI BRIDGE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Navrang",
+      "file": "Modi Bridge and Navrang Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "NAVRANG THEATRE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Modi Hospital",
+      "file": "Modi Hospital and National School Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "MODI HOSPITAL JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "National School",
+      "file": "Modi Hospital and National School Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "NATIONAL SCHOOL JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Mosque Circle",
+      "file": "Mosque Circle and Pottery Circle Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "MOSQUE CIRCLE (MOSQUE RD - MM RD)JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Pottery Circle",
+      "file": "Mosque Circle and Pottery Circle Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "MOSQUE CIRCLE (MOSQUE RD - MM RD)JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Mother Theresa",
+      "file": "Mother Theresa and Nanjappa Circle Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "MOTHER THERESA JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Nanjappa Circle",
+      "file": "Mother Theresa and Nanjappa Circle Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "SHULE CIRCLE",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Mysore Road",
+      "file": "Mysore Road and Mysore Road Ring Road Junction.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "MYSORE ROAD - RING ROAD JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Mysore Road Ring Road",
+      "file": "Mysore Road and Mysore Road Ring Road Junction.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "MYSORE ROAD - RING ROAD JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Nanjappa Circle",
+      "file": "Nanjappa Circle and Chandrika Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "NANJAPPA CIRCLE (VIDYARANYAPURA) JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Chandrika",
+      "file": "Nanjappa Circle and Chandrika Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "CHANDRIKA JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Navarang",
+      "file": "Navarang and Rajajinagar Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "NAVARANG BAR JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Rajajinagar",
+      "file": "Navarang and Rajajinagar Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "RAJAJINAGAR ENTRANCE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "NGV Rear Gate",
+      "file": "NGV Rear Gate and Sony World Koramangala Junctio.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "NGV REAR GATE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Sony World Koramangala Junctio",
+      "file": "NGV Rear Gate and Sony World Koramangala Junctio.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "NGV REAR GATE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "NTTF Circle",
+      "file": "NTTF Circle and Peenya 2nd Stage Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "NTTF CIRCLE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Peenya 2nd Stage",
+      "file": "NTTF Circle and Peenya 2nd Stage Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "ND STAGE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Old Madras Roads Double Road",
+      "file": "Old Madras Roads Double Road and Old Madras.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "OLD MADRAS ROAD & DOUBLE ROAD JUNCTION (PS JUNCTION)",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Old Madras",
+      "file": "Old Madras Roads Double Road and Old Madras.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "OLD MADRAS ROAD & DOUBLE ROAD JUNCTION (PS JUNCTION)",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Old Madras Roads Indiranagar 100 Feet Road an",
+      "file": "Old Madras Roads Indiranagar 100 Feet Road an.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": null,
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Palmgroove",
+      "file": "Palmgroove and Richmond Circle Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "PALMGROOVE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Richmond Circle",
+      "file": "Palmgroove and Richmond Circle Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "A CIRCLE",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Platform Road",
+      "file": "Platform Road and Shivananda Circle Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "PLATFORM ROAD JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Shivananda Circle",
+      "file": "Platform Road and Shivananda Circle Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "SHIVANANDA CIRCLE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Police Corner",
+      "file": "Police Corner and Poornima Theatre Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "POLICE CORNER JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Poornima Theatre",
+      "file": "Police Corner and Poornima Theatre Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "POORNIMA THEATRE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Prasanna",
+      "file": "Prasanna and Dr Rajkumar Roads 10th Cross Jun.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "PRASANNA JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Dr Rajkumar Roads 10th Cross Jun",
+      "file": "Prasanna and Dr Rajkumar Roads 10th Cross Jun.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "PRASANNA JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Puttamma Choultry",
+      "file": "Puttamma Choultry and Shankar Mutt Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "PUTTAMMA CHOULTRY JUNCTION-NAGARABHAVI ROAD",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Shankar Mutt",
+      "file": "Puttamma Choultry and Shankar Mutt Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "SHANKAR MUTT CIRCLE (VIJAYANAGAR) JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Puttanna",
+      "file": "Puttanna and Rajalaxmi Kalyanan Mantapa Juncti.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "PUTTANNA JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Rajalaxmi Kalyanan Mantapa Juncti",
+      "file": "Puttanna and Rajalaxmi Kalyanan Mantapa Juncti.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "PUTTANNA JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "R T Nagar Police Station",
+      "file": "R T Nagar Police Station and Taralabalu Juncti.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "R.T. NAGAR POLICE STATION JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Taralabalu Juncti",
+      "file": "R T Nagar Police Station and Taralabalu Juncti.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "R.T. NAGAR POLICE STATION JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "R V Teachers College",
+      "file": "R V Teachers College and Vani Vilas Roads Shan.pdf",
+      "timing_status": "needs_review",
+      "header_match": "R.V. TEACHER COLLEGE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Vani Vilas Roads Shan",
+      "file": "R V Teachers College and Vani Vilas Roads Shan.pdf",
+      "timing_status": "needs_review",
+      "header_match": "VANI VILAS ROAD & SHANKARMUTT ROAD JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Rajajinagar 1st Block",
+      "file": "Rajajinagar 1st Block and Rajajinagar 19th Mai.pdf",
+      "timing_status": "needs_review",
+      "header_match": "ST BLOCK JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Rajajinagar 19th Mai",
+      "file": "Rajajinagar 1st Block and Rajajinagar 19th Mai.pdf",
+      "timing_status": "needs_review",
+      "header_match": "TH MAIN JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Rajarajeshwari",
+      "file": "Rajarajeshwari and Satellite Bus Stand Junctio.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "RAJARAJESHWARI JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Satellite Bus Stand Junctio",
+      "file": "Rajarajeshwari and Satellite Bus Stand Junctio.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "RAJARAJESHWARI JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Ramaiah Circle",
+      "file": "Ramaiah Circle and Tamari Kannan Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "RAMAIAH CIRCLE-ULSOOR POLICE STATION JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Tamari Kannan",
+      "file": "Ramaiah Circle and Tamari Kannan Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "TAMARI KANNAN JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Ring Road Ullal",
+      "file": "Ring Road Ullal and Srigandakavalu Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "RING ROAD -ULLAL JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Srigandakavalu",
+      "file": "Ring Road Ullal and Srigandakavalu Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "SRIGANDAKAVALU JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "RRR Okalipuram Circle",
+      "file": "RRR Okalipuram Circle and 18th Main Jayanaga.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": null,
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "18th Main Jayanaga",
+      "file": "RRR Okalipuram Circle and 18th Main Jayanaga.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": null,
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Sadashivanagar",
+      "file": "Sadashivanagar and Tata Institute Circle Junct.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "SADASHIVANAGAR JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Tata Institute Circle Junct",
+      "file": "Sadashivanagar and Tata Institute Circle Junct.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "SADASHIVANAGAR JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Sagar Appollo",
+      "file": "Sagar Appollo and Swagat Main Road Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "SAGAR APPOLLO JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Swagat Main Road",
+      "file": "Sagar Appollo and Swagat Main Road Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "SWAGAT MAIN ROAD JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Sagar Theatre",
+      "file": "Sagar Theatre and SBM Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "SAGAR THEATRE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "SBM",
+      "file": "Sagar Theatre and SBM Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "FROM SBM FROM K.R. CIRCLE",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Sarjapur Road Checkpost",
+      "file": "Sarjapur Road Checkpost and Silk Board Junctio.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "SARJAPUR ROAD-CHECKPOST JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Silk Board Junctio",
+      "file": "Sarjapur Road Checkpost and Silk Board Junctio.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "SARJAPUR ROAD-CHECKPOST JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Shivaji Talkies",
+      "file": "Shivaji Talkies and Town Hall Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "SHIVAJI TALKIES JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Town Hall",
+      "file": "Shivaji Talkies and Town Hall Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "TOWN HALL JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Shivanahalli",
+      "file": "Shivanahalli and Vijayanagar Bus Stand Junctio.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "SHIVANAHALLI JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Vijayanagar Bus Stand Junctio",
+      "file": "Shivanahalli and Vijayanagar Bus Stand Junctio.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "SHIVANAHALLI JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Siddalingaiah",
+      "file": "Siddalingaiah and Devanahalli Cross Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "SIDDALINGAIAH JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Devanahalli Cross",
+      "file": "Siddalingaiah and Devanahalli Cross Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "DEVANAHALLI CROSS (BYPASS CROSS) JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Siddapura",
+      "file": "Siddapura and Urvashi Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "SIDDAPURA JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Urvashi",
+      "file": "Siddapura and Urvashi Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "URVASHI JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Sirsi Circle",
+      "file": "Sirsi Circle and Chikkajala Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "SIRSI CIRCLE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Chikkajala",
+      "file": "Sirsi Circle and Chikkajala Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "CHIKKAJALA JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Sony World",
+      "file": "Sony World and Arbindo Circle Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "SONY WORLD JUNCTION (I",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Arbindo Circle",
+      "file": "Sony World and Arbindo Circle Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "ARBINDO CIRCLE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Srinivagilu",
+      "file": "Srinivagilu and UCO Bank Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "SRINIVAGILU JUNCTION (EJIPURA)",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "UCO Bank",
+      "file": "Srinivagilu and UCO Bank Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "UCO BANK JUNCTION (FORUM)",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Subbanna",
+      "file": "Subbanna and Upparpeth Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "SUBBANNA JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Upparpeth",
+      "file": "Subbanna and Upparpeth Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "UPPARPETH JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Subedhar Chatram Road",
+      "file": "Subedhar Chatram Road and B M Shri CMH and 100.pdf",
+      "timing_status": "needs_review",
+      "header_match": "SUBEDHAR CHATRAM ROAD JUNCTION - NEAR SHESHADRIPURAM PS",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "B M Shri CMH",
+      "file": "Subedhar Chatram Road and B M Shri CMH and 100.pdf",
+      "timing_status": "needs_review",
+      "header_match": null,
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "100",
+      "file": "Subedhar Chatram Road and B M Shri CMH and 100.pdf",
+      "timing_status": "needs_review",
+      "header_match": null,
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Thomas Bakery",
+      "file": "Thomas Bakery and Tyagi Henagalavarayan Juncti.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "THOMAS BAKERY JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Tyagi Henagalavarayan Juncti",
+      "file": "Thomas Bakery and Tyagi Henagalavarayan Juncti.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "THOMAS BAKERY JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "TIMKIN",
+      "file": "TIMKIN and Veerasandra Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "TIMKIN JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Veerasandra",
+      "file": "TIMKIN and Veerasandra Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "VEERASANDRA JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Trinity Circle",
+      "file": "Trinity Circle and Webbs Circle Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "TRINITY CIRCLE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Webbs Circle",
+      "file": "Trinity Circle and Webbs Circle Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "TRINITY CIRCLE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Ullasappa",
+      "file": "Ullasappa and Vishweshwaraiah Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "ULLASAPPA JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Vishweshwaraiah",
+      "file": "Ullasappa and Vishweshwaraiah Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "VISHWESHWARAIAH JUNCTION (UTTAM SAGAR)",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Ulsoor Gate",
+      "file": "Ulsoor Gate and Anand Rao Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "ULSOOR GATE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Anand Rao",
+      "file": "Ulsoor Gate and Anand Rao Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "ANAND RAO JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Veeranna Palya",
+      "file": "Veeranna Palya and Bhadrappa Layout Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "VEERANNA PALYA JUNCTION (BEL",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Bhadrappa Layout",
+      "file": "Veeranna Palya and Bhadrappa Layout Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "BHADRAPPA LAYOUT JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Vidyapeeta Circle",
+      "file": "Vidyapeeta Circle and Yediyur Circle Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "VIDTAPETTA CIRCLE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Yediyur Circle",
+      "file": "Vidyapeeta Circle and Yediyur Circle Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "VIDTAPETTA CIRCLE JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Vijipura Cross",
+      "file": "Vijipura Cross and Devanahalli Cross Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "VIJIPURA CROSS-DEVANAHALLI CROSS JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Devanahalli Cross",
+      "file": "Vijipura Cross and Devanahalli Cross Junctions.pdf",
+      "timing_status": "needs_review",
+      "header_match": "VIJIPURA CROSS-DEVANAHALLI CROSS JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Vinayaka",
+      "file": "Vinayaka and Coles Park Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "VINAYAKA JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Coles Park",
+      "file": "Vinayaka and Coles Park Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "COLES PARK JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Wilson Garden",
+      "file": "Wilson Garden and Amritahalli Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "DAIRY CIRCLE X WILSON GARDEN RD TIMINGS DATA CYCLE",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Amritahalli",
+      "file": "Wilson Garden and Amritahalli Junctions.pdf",
+      "timing_status": "parsed_ok",
+      "header_match": "AMRITAHALLI JUNCTION (BYATARAYANAPURA AIRPORT ROAD)",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Wipro",
+      "file": "Wipro and Hennur Road Davis Road Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "WIPRO JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Hennur Road Davis Road",
+      "file": "Wipro and Hennur Road Davis Road Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "HENNUR ROAD-DAVIS ROAD JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "Yellahanka Bypass",
+      "file": "Yellahanka Bypass and BEL Circle Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "YELAHANKA BYPASS JUNCTION",
+      "geo_status": "unresolved",
+      "coordinates": null
+    },
+    {
+      "junction": "BEL Circle",
+      "file": "Yellahanka Bypass and BEL Circle Junctions.pdf",
+      "timing_status": "parsed_partial",
+      "header_match": "SERVICE ROAD CIRCLE A",
+      "geo_status": "unresolved",
+      "coordinates": null
+    }
+  ],
+  "policy": "No source PDF contains coordinates. Junction locations are unresolved. Nominatim has not been used; it needs the owner's approval first."
+}

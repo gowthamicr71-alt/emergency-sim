@@ -1,0 +1,68 @@
+      SRINIVAGILU JUNCTION (EJIPURA), ADUGODI TRAFFIC POLICE STATION - FIXED
+
+KML 100'INNER RING RD X                                       TIMINGS DATA                                                                                                                         CYCLE
+      EJIPURA MAIN RD                                                                                                                                                                               TIME
+                                                                                    PHASE
+       ROAD FROM                                                                                                                                                                                     160
+                                                      1                                                             2          3      4                             5               6                210
+                                                                                                                                                                                                     160
+                   A      SONY WORLD                  RL S                                                          LS                                              L                                180
+                                                                                                                                                                                                     140
+                   B      AIR VIEW PT                                                                               L SR L S          L                                             EXCLUSIVE        160
+                                                                                                                                                                                       PEDESTRIAN
+DATA               C                                                                                                              RL S
+
+                          SRINIVAGILU                 L
+
+                   D      EJIPURA                                                                                           L                                   RL S
+
+                   07:00  08:00                       30                                                            50      30        20                            20              10
+
+                   08:00  11:00                       30                                                            80      30        30                            30              10
+
+TIMINGS 11:00             16:00                       30                                                            50      30        20                            20              10
+
+                   16:00  21:00                       30                                                            40      40        30                            30              10
+
+                   21:00  23:00                       30                                                            30      30        20                            20              10
+
+SUNDAY 08:00              22:00                       30                                                            50      30        20                            20              10
+
+                                        CFROM S.T.BED
+
+FROM AIR VIEW                                                                        A                                                                UCO BANK                                     FORUM MALL
+       POINT                                                                                             FROM SONY
+                B                                                                                            WORLD                         A                                                                 B
+                                                                                                                                       FROM                                                                         FROM ADUGODI
+                                                                                                                                   MADIWALA
+                                                                                                                                  CHECK POST
+
+                          FROM EJIPURA  DC                                                                                                                          FROM
+                                                                                                                                                                       KORAMANGALA
+
+  HOSUR-LASKAR RD X                                                                                                     TIMINGS DATA                                                               CYCLE
+KORAMANGALA 80' ROAD                                                                                                                                                                                TIME
+                                                                                                                                       PHASE
+                                                                                                                                                                                                    145
+                   ROAD FROM                              1                                                             2         3                             4                   5               250
+                                                                                                                                                                                                     210
+                   A      MADIWALA                    R       S                                                             S     EXCLUSIVE                                                         260
+                                                                                                                                     PEDESTRIAN                                                     140
+DATA               B      ADUGODI                                                                                       LS                                      L
+                                                                                                                                                                            EXCLUSIVE
+                   C                                                                                                                                                           PEDESTRIAN
+                          KORAMANGALA                     L                                                                                                     RL
+
+                   07:00  08:00                           40                                                            40        10                            40                  15
+
+                   08:00  11:00                           70                                                            80        15                            70                  15
+
+TIMINGS 11:00             16:30                           60                                                            60        15                            60                  15
+
+                   16:30  21:00                           70                                                            80        25                            70                  15
+
+                   21:00  23:00                           40                                                            40        10                            35                  15
+
+                          UCO BANK JUNCTION (FORUM), ADUGODI POLICE STATION - VAC
+                                                                               6
+

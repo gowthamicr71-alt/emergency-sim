@@ -1,0 +1,66 @@
+OLD MADRAS ROAD & DOUBLE ROAD JUNCTION (PS JUNCTION), INDIRANAGAR POLICE STATION - FIXED
+
+                                                                                          TIMINGS DATA                                                                                                                             CYCLE
+                                                                                                                                                                                                                                     TIME
+                                                                                                              PHASE
+                                                                                                                                                                                                                      4
+                                                                ROAD FROM             1          2                   3
+
+                                                                A  ULSOOR         R       S          S                                                                                                                EXCLUSIVE
+                                                                                                                                                                                                                         PEDESTRIAN
+DATA                                                            B  K.R.PURAM                     LS                  L
+
+                 C                                                 CMH ROAD           L                       RL
+
+               07:00                                                    08:30         20         30                  15                                                                                               10             075
+               08:30                                                    11:00
+TIMINGS 11:00                                                           16:00         25         50                  25                                                                                               10             110
+              16:00                                                     21:00
+               21:00                                                    23:00         20         40                  20                                                                                               08             088
+SUNDAY 07:00                                                            22:30
+                                                                                      20         60                  20                                                                                               08             108
+
+                                                                                      15         30                  15                                                                                               06             066
+
+                                                                                      20         40                  20                                                                                               08             088
+
+           A                                                                                                                                    A                                                                                                FROM K.R.PURAM
+FROM ULSOOR                                                                                                                                  FROM ULSOOR                                                                                   B
+
+      SERVICE ROAD                                    FROM CMH                                        FROM K.R.PURAM                                                                             FROM 80 FT ROAD
+            INDIRANAGAR                                  ROAD                                           B
+                   BDA
+               COMPLEX                                                            IOC
+                                                   C                           PETROL
+
+                                                                                BUNK
+
+                                                                                                                                                                                              C
+
+                                                                                  TIMINGS DATA                                                                                                                                   CYCLE
+                                                                                                                                                                                                                                  TIME
+                                                                                                       PHASE
+                                                                                                                                                                                                                  4
+                                                      ROAD FROM                   1          2                3
+
+                                                      A            ULSOOR      R      S          S                                                                                               EXCLUSIVE
+                                                                                                                                                                                                    PEDESTRIAN
+DATA                                                  B            K.R.PURAM                 LS               L
+
+                  C                                                80 FT ROAD     L                  RL
+
+               07:00                                                    08:00     20         45               20                                                                                                  10                 095
+               08:00                                                    11:30
+              11:30                                                     16:30     40         80               40                                                                                                  10                 170
+TIMINGS                                                                 20:30
+              16:30                                                     22:00     30         60               40                                                                                                  08                 138
+               20:30                                                    23:00
+               22:00                                                              40         80               60                                                                                                  10                 190
+
+                                                                                  30         60               45                                                                                                  10                 145
+
+                                                                                  20         45               20                                                                                                  06                 091
+
+OLD MADRAS ROAD & INDIRANAGAR 80FT RD.JUNCTION, INDIRANAGAR POLICE STATION - FIXED
+                                                                              69
+

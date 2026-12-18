@@ -1,0 +1,74 @@
+            BOMMANAHALLI JUNCTION, MADIWALA POLICE STATION - FIXED
+
+                                                                                   TIMINGS DATA                                                                        CYCLE
+                                                                                                                                                                         TIME
+                                                                                                       PHASE
+                                                                                                                                                         4
+                                                ROAD FROM                       1                               2            3
+
+                                                A      MADIWALA             R        S                               S                               EXCLUSIVE
+                                                                                                                                                        PEDESTRIAN
+      DATA                                      B      ELECTRONIC CITY                                          LS           L
+
+                                                C      BOMMANAHALLI             L                                        RL
+
+                                                07:00                08:00      40                              50           30                          15             135
+                                                                     11:30      55 (40)                         60                                                  170 (145)
+                                                08:00                15:30      40                              50           40 (30)                     15
+                                                11:30                17:00      45                              55                                                      125
+TIMINGS                                         15:30                21:00      50 (40)                         70 (60)      25                          10             145
+                                                                     23:30      30                              50                                                  175 (145)
+ WEEKDAYS /                                                                                                                  30                          15             110
+ (SATURDAY
+  & SUNDAY)
+
+                                                17:00                                                                        40 (30)                     15
+
+                                                21:00                                                                        20                          10
+
+                                                       SERVICE ROAD
+
+                                                                                                                                                                         BAN FROM
+                                                                                                                                                                    DEPALYA
+
+   FROM A C
+MADIWALA
+
+                                                                                              B                                        SERVICE ROAD                                SERVICE ROAD
+                                                                                               FROM
+                                                                                           ELECTRONIC CITY                   FROM                                                                    FROM ELECTRONIC CITY
+                                                                                                                         BOMMANAHALLI A                                                                      B
+                                                                            SERVICE ROAD
+SERVICE ROAD                                                                                                                                                                       CONTROLLER  SERVICE ROAD
+
+                                   CFROM BEGUR
+
+                                                                                                                         SERVICE ROAD
+
+                                                                               TIMINGS DATA
+
+                                                                                                                         PHASE                                                                  CYCLE
+                                                                                                                                                                                                 TIME
+            ROAD FROM                                                       1                               2            3                           4              5
+                                                                                                                                                                                                  125
+            A                                      BOMMANAHALLI R L S                                       L SR P                                   L              EXCLUSIVE                  145 (125)
+                                                                                                                                                                       PEDESTRIAN
+DATA        B                                   ELECTRONIC CITY                                             LS RP                                                                                  115
+                                                                                                                                                                                               145 (130)
+            C                                      BANDEPALYA                                                            P                           RL
+                                                                                                                                                                                                   110
+            07:00                                      08:00                20                              50           20                          20             15
+                                                       11:00
+            08:00                                      16:00                30 (20)                         70 (60)      20                          15             10
+            11:00                                      21:00
+TIMINGS     16:00                                      23:00                20                              50           20                          15             10
+
+WEEKDAYS /                                                                  25 (20)                         70 (60)      20                          15             15
+(SATURDAY
+ & SUNDAY)
+
+            21:00                                                           20                              50           20                          10             10
+
+                                                G.B.PALYA JUNCTION, MADIWALA POLICE STATION - FIXED
+                                                                                                  85
+

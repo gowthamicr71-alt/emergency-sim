@@ -1,0 +1,71 @@
+R.T. NAGAR POLICE STATION JUNCTION, R.T. NAGAR POLICE STATION - FIXED
+
+                                                                           TIMINGS DATA                                                                       CYCLE
+                                                                                                                                                               TIME
+                                                                                                  PHASE
+                                                                                                                                                 5
+                                       ROAD FROM                       1                         2                 3          4
+
+                                       A      MADADALLI R L SFROM                                                  LS         L
+                                                           GANGENAHALLI
+DATA                                   B      ANANDNAGAR                                         RL S              LS
+                                                                                                                                                               EXCLUSIVE
+                                       C GANGENAHALLI                                                                                                             PEDESTRIANLRL S
+
+                                       07:00     08:00                 25                        25                40         20                 08                           118
+
+                                       08:00     11:00                 35                        30                50         30                 08                           153
+
+TIMINGS
+
+                                       11:00     17:00                 25                        25                40         25                 08                           123
+
+                                       17:00         22:00             35                        30                50         30                 08                           153
+
+SUNDAY 07:00                                     22:00                 25                        25                40         20                 08                           118
+
+                                                     C
+
+                                                            GROUND                                            A
+
+                                                                             B FROM                        FROM
+                                                                                                     SHIVAJINAGAR
+                                                                                     ANANDNAGAR
+FROM MADDADALLI                                             AUTO STAND                                                                                                                    FROM
+                                                                                                                                                                                     K.B.SANDRA
+             A
+                                                                                                                                                                              B SULTANPALYA
+                       POLICE STATION
+
+                                                                                                                                     FROM
+                                                                                                                                  TARALABALU
+
+                                                                                                                                  C
+
+                                                                           TIMINGS DATA                                                                    CYCLE
+                                                                                                                                                            TIME
+                                                                                                  PHASE
+                                                                                                                                              4
+                                              ROAD FROM                    1                         2                 3
+
+                                              A         SHIVAJI NAGAR                            R       S                 S      EXCLUSIVE
+                                                                                                                                     PEDESTRIAN
+         DATA                                 B         SULTANPALYA        L                                           LS
+
+                                              C         TARALABALU         RL                        L
+
+                                              07:00         08:00          15                        15                30         08                 68
+
+                                              08:00         11:00          20                        20                40         08                 88
+
+      TIMINGS 11:00                                         16:00          15                        15                30         07                 67
+
+                                              16:00         20:30          20                        20                40         08                 88
+
+                                              20:30         22:00          15                        15                30         06                 66
+
+      SUNDAY 07:00                                          22:00          15                        15                30         08                 68
+
+                                              TARALABALU JUNCTION, R.T. NAGAR POLICE STATION - FIXED
+                                                                                               114
+

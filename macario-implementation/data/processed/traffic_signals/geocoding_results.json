@@ -1,0 +1,4669 @@
+{
+  "counts": {
+    "accepted": 24,
+    "ambiguous": 46,
+    "unresolved": 165,
+    "not_queried": 7
+  },
+  "junctions": [
+    {
+      "junction_name": "100",
+      "query": "100, Bengaluru, Karnataka, India",
+      "status": "not_queried",
+      "detail": "name too short to query",
+      "pdf_files": [
+        "Subedhar Chatram Road and B M Shri CMH and 100.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "14th Cross Peenya",
+      "query": "14th Cross Peenya, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "14th Cross Peenya and Bagalgunte Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "18th Main Jayanaga",
+      "query": "18th Main Jayanaga, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "RRR Okalipuram Circle and 18th Main Jayanaga.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "29th BTM Road",
+      "query": "29th BTM Road, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "29th BTM Road and Arakere Gate Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Adigas",
+      "query": "Adigas, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Adigas and Anjeneya Temple Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Adugodi",
+      "query": "Adugodi, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "4 candidates pass; manual review",
+      "pdf_files": [
+        "Adugodi and Aishwarya Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Pothalappa Garden, Hosur Road, Eramma Layout, Adugodi, A Adugodi, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560030, India",
+          "lat": 12.9492024,
+          "lon": 77.6062051,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "way",
+          "osm_id": 1247641628,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 18.2
+        },
+        {
+          "display_name": "Adugodi, Hosur Road, Eramma Layout, Adugodi, A Adugodi, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560030, India",
+          "lat": 12.9447266,
+          "lon": 77.6073119,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 4294201108,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 15.2
+        },
+        {
+          "display_name": "Adugodi, New MICO Link Road, Eramma Layout, Adugodi, A Adugodi, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560030, India",
+          "lat": 12.9439562,
+          "lon": 77.607351,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 2396417669,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 15.8
+        },
+        {
+          "display_name": "Adugodi (Towards St. Johns), New MICO Link Road, Eramma Layout, Adugodi, A Adugodi, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560030, India",
+          "lat": 12.9440865,
+          "lon": 77.6074256,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 10741949231,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 14.2
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Aishwarya",
+      "query": "Aishwarya, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Adugodi and Aishwarya Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Amritahalli",
+      "query": "Amritahalli, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Wilson Garden and Amritahalli Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Anand Rao",
+      "query": "Anand Rao, Bengaluru, Karnataka, India",
+      "status": "accepted",
+      "detail": "one highway candidate with name match within 100 m of the road graph",
+      "pdf_files": [
+        "Ulsoor Gate and Anand Rao Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Ananda Rao - Sleeper bus Hampi - Go Tour, Dr MH Ambareesh Road, Gandhinagar, Sampangirama Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560009, India",
+          "lat": 12.9811159,
+          "lon": 77.5768709,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 7205667885,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 50.4
+        }
+      ],
+      "accepted": {
+        "display_name": "Ananda Rao - Sleeper bus Hampi - Go Tour, Dr MH Ambareesh Road, Gandhinagar, Sampangirama Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560009, India",
+        "lat": 12.9811159,
+        "lon": 77.5768709,
+        "class": "highway",
+        "type": "bus_stop",
+        "osm_type": "node",
+        "osm_id": 7205667885,
+        "importance": 7.094453345536e-05,
+        "road_node_distance_m": 50.4
+      }
+    },
+    {
+      "junction_name": "Anepalya",
+      "query": "Anepalya, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "2 candidates pass; manual review",
+      "pdf_files": [
+        "Anepalya and Arts and Craft Circle Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Anepalya, Bannerghatta Road, JK Pura, Vinayakanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560027, India",
+          "lat": 12.9523885,
+          "lon": 77.6045397,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 247991562,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 76.6
+        },
+        {
+          "display_name": "Anepalya, Hosur Road, Gajendra Nagara, Vinayakanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560027, India",
+          "lat": 12.9522859,
+          "lon": 77.6053317,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 2396417962,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 41.4
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Anjeneya Temple",
+      "query": "Anjeneya Temple, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Adigas and Anjeneya Temple Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Arakere Gate",
+      "query": "Arakere Gate, Bengaluru, Karnataka, India",
+      "status": "accepted",
+      "detail": "one highway candidate with name match within 100 m of the road graph",
+      "pdf_files": [
+        "29th BTM Road and Arakere Gate Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Arakere Gate, Bannerghatta Road, Vijaya Bank Layout, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560076, India",
+          "lat": 12.8906648,
+          "lon": 77.5982694,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 6152900007,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 16.0
+        }
+      ],
+      "accepted": {
+        "display_name": "Arakere Gate, Bannerghatta Road, Vijaya Bank Layout, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560076, India",
+        "lat": 12.8906648,
+        "lon": 77.5982694,
+        "class": "highway",
+        "type": "bus_stop",
+        "osm_type": "node",
+        "osm_id": 6152900007,
+        "importance": 7.094453345536e-05,
+        "road_node_distance_m": 16.0
+      }
+    },
+    {
+      "junction_name": "Arbindo Circle",
+      "query": "Arbindo Circle, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Sony World and Arbindo Circle Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Arts",
+      "query": "Arts, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Anepalya and Arts and Craft Circle Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Arvind Super Bazaar",
+      "query": "Arvind Super Bazaar, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Arvind Super Bazaar and Attimobbe Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Attimobbe",
+      "query": "Attimobbe, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Arvind Super Bazaar and Attimobbe Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Automart",
+      "query": "Automart, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Automart and Ayyappa Temple Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Ayyappa Temple",
+      "query": "Ayyappa Temple, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Automart and Ayyappa Temple Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "B M Shri CMH",
+      "query": "B M Shri CMH, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Subedhar Chatram Road and B M Shri CMH and 100.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "BDA Junction",
+      "query": "BDA Junction, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "BDA Junction and Koramangala Water Tank Junction.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "BEL Circle",
+      "query": "BEL Circle, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Yellahanka Bypass and BEL Circle Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "BEML Gate",
+      "query": "BEML Gate, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "4 candidates pass; manual review",
+      "pdf_files": [
+        "BEML Gate and Big Bazaar Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "BEML Gate, Suranjandas Road, Jagadish Nagar, Vimanapura, Jagadish Nagar, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560075, India",
+          "lat": 12.9710443,
+          "lon": 77.6589565,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 12328483220,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 14.5
+        },
+        {
+          "display_name": "BEML Gate, Thippasandra Main Road, Puttappa Layout, New Thippasandra, Bengaluru Central City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560075, India",
+          "lat": 12.9716148,
+          "lon": 77.6579587,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 12328467542,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 10.0
+        },
+        {
+          "display_name": "BEML Gate, Suranjandas Road, New Thippasandra, Bengaluru Central City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560075, India",
+          "lat": 12.9716813,
+          "lon": 77.6583704,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 4703733899,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 29.9
+        },
+        {
+          "display_name": "BEML Gate, GM Palya Main Road, Jagadish Nagar, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560075, India",
+          "lat": 12.9713269,
+          "lon": 77.65883,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 4448126589,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 20.0
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "BMTC",
+      "query": "BMTC, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "BMTC and K H Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "BTM 16th Main Outer Ring Road",
+      "query": "BTM 16th Main Outer Ring Road, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Bilekahalli and BTM 16th Main Outer Ring Road.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Bagalgunte",
+      "query": "Bagalgunte, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "2 candidates pass; manual review",
+      "pdf_files": [
+        "14th Cross Peenya and Bagalgunte Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Bagalgunte Main Road, MEI Layout, Bagalagunte, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560073, India",
+          "lat": 13.0567217,
+          "lon": 77.5044948,
+          "class": "highway",
+          "type": "tertiary",
+          "osm_type": "way",
+          "osm_id": 235486975,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 6.3
+        },
+        {
+          "display_name": "Bagalgunte Main Road, Bagalagunte, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560057, India",
+          "lat": 13.056621,
+          "lon": 77.5073095,
+          "class": "highway",
+          "type": "tertiary",
+          "osm_type": "way",
+          "osm_id": 1148196142,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 5.5
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Baglur Cross",
+      "query": "Baglur Cross, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Baglur Cross and Hunsemarenahalli Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Banashankari Bus Stand",
+      "query": "Banashankari Bus Stand, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Banashankari Bus Stand and Devegowda Petrol Bu.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Bangalore Body Builders",
+      "query": "Bangalore Body Builders, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Bangalore Body Builders and Medical College Ci.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Basavamantapa Circle",
+      "query": "Basavamantapa Circle, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Basavamantapa Circle and Cholur Palya Junction.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Bhadrappa Layout",
+      "query": "Bhadrappa Layout, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "3 candidates pass; manual review",
+      "pdf_files": [
+        "Veeranna Palya and Bhadrappa Layout Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Bhadrappa Layout, Sanjaynagar Main Road, Nagashettyhalli, Bhoopasandra, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560094, India",
+          "lat": 13.0472172,
+          "lon": 77.5758689,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 2450172694,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 7.5
+        },
+        {
+          "display_name": "Bhadrappa Layout, Bhadrappa Layout Flyover, Nagashettyhalli, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560094, India",
+          "lat": 13.0470848,
+          "lon": 77.5735469,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 11229706417,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 15.6
+        },
+        {
+          "display_name": "Bhadrappa Layout, Outer Ring Road, Tatanagar, Nagashettyhalli, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560094, India",
+          "lat": 13.0470966,
+          "lon": 77.5734584,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 9912846634,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 13.1
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Bharathi Nursing Home",
+      "query": "Bharathi Nursing Home, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Bharathi Nursing Home and Chamarajpet 5th Main.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Bhashyam Circle",
+      "query": "Bhashyam Circle, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Bhashyam Circle and Mekhri Circle Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Bhashyam Circle Rajajinagar",
+      "query": "Bhashyam Circle Rajajinagar, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Bhashyam Circle Rajajinagar and ESI Hospital.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Big Bazaar",
+      "query": "Big Bazaar, Bengaluru, Karnataka, India",
+      "status": "accepted",
+      "detail": "one highway candidate with name match within 100 m of the road graph",
+      "pdf_files": [
+        "BEML Gate and Big Bazaar Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Big Bazaar, Whitefield Road, Hoodi, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560048, India",
+          "lat": 12.9883342,
+          "lon": 77.731464,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 9937521029,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 28.9
+        }
+      ],
+      "accepted": {
+        "display_name": "Big Bazaar, Whitefield Road, Hoodi, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560048, India",
+        "lat": 12.9883342,
+        "lon": 77.731464,
+        "class": "highway",
+        "type": "bus_stop",
+        "osm_type": "node",
+        "osm_id": 9937521029,
+        "importance": 7.094453345536e-05,
+        "road_node_distance_m": 28.9
+      }
+    },
+    {
+      "junction_name": "Bilekahalli",
+      "query": "Bilekahalli, Bengaluru, Karnataka, India",
+      "status": "accepted",
+      "detail": "one highway candidate with name match within 100 m of the road graph",
+      "pdf_files": [
+        "Bilekahalli and BTM 16th Main Outer Ring Road.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Bilekahalli, Bannerghatta Road, Bilekahalli, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560076, India",
+          "lat": 12.9007941,
+          "lon": 77.6011827,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 2639216659,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 15.3
+        }
+      ],
+      "accepted": {
+        "display_name": "Bilekahalli, Bannerghatta Road, Bilekahalli, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560076, India",
+        "lat": 12.9007941,
+        "lon": 77.6011827,
+        "class": "highway",
+        "type": "bus_stop",
+        "osm_type": "node",
+        "osm_id": 2639216659,
+        "importance": 7.094453345536e-05,
+        "road_node_distance_m": 15.3
+      }
+    },
+    {
+      "junction_name": "Blood Bank",
+      "query": "Blood Bank, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Blood Bank and Devanga Hostel Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Bommanahalli",
+      "query": "Bommanahalli, Bengaluru, Karnataka, India",
+      "status": "accepted",
+      "detail": "one highway candidate with name match within 100 m of the road graph",
+      "pdf_files": [
+        "Bommanahalli and G B Palya Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Bommanahalli, Electronic City Flyover, Sector 7, HSR Layout, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560068, India",
+          "lat": 12.9096149,
+          "lon": 77.6272476,
+          "class": "highway",
+          "type": "motorway_junction",
+          "osm_type": "node",
+          "osm_id": 1472212755,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 0.0
+        }
+      ],
+      "accepted": {
+        "display_name": "Bommanahalli, Electronic City Flyover, Sector 7, HSR Layout, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560068, India",
+        "lat": 12.9096149,
+        "lon": 77.6272476,
+        "class": "highway",
+        "type": "motorway_junction",
+        "osm_type": "node",
+        "osm_id": 1472212755,
+        "importance": 7.094453345536e-05,
+        "road_node_distance_m": 0.0
+      }
+    },
+    {
+      "junction_name": "Briyand Circle",
+      "query": "Briyand Circle, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Briyand Circle and Dr TCM Royan Road Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Butchery",
+      "query": "Butchery, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Butchery and Cambell Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Byappanahalli",
+      "query": "Byappanahalli, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "2 candidates pass; manual review",
+      "pdf_files": [
+        "Byappanahalli and CMH Road -Indiranagar 80 Fee.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Byappanahalli, Swamy Vivekananda Road, Rahat Bagh, C V Raman Nagar, Nagavarapalya, Bengaluru Central City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560093, India",
+          "lat": 12.9896869,
+          "lon": 77.6541742,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 9967971495,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 74.8
+        },
+        {
+          "display_name": "Byappanahalli, Swamy Vivekananda Road, Benniganahalli, Baiyyappanahalli, Krishnaiahnapalya, Bengaluru Central City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560033, India",
+          "lat": 12.9898189,
+          "lon": 77.6540261,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 6422456385,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 84.8
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "CB Roads Airport",
+      "query": "CB Roads Airport, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "CB Roads Airport and Domlur Water Tank Juncti.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "CMH Road -Indiranagar 80 Fee",
+      "query": "CMH Road -Indiranagar 80 Fee, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Byappanahalli and CMH Road -Indiranagar 80 Fee.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "CMH Roads Double Road",
+      "query": "CMH Roads Double Road, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "CMH Roads Double Road Junction.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "CMP Gate",
+      "query": "CMP Gate, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Cash Pharmacy and CMP Gate Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Cambell",
+      "query": "Cambell, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Butchery and Cambell Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Canara Bank",
+      "query": "Canara Bank, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Canara Bank and Delmia Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Cash Pharmacy",
+      "query": "Cash Pharmacy, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Cash Pharmacy and CMP Gate Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Chamarajpet 5th Main",
+      "query": "Chamarajpet 5th Main, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Bharathi Nursing Home and Chamarajpet 5th Main.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Chandrika",
+      "query": "Chandrika, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "2 candidates pass; manual review",
+      "pdf_files": [
+        "Nanjappa Circle and Chandrika Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Chandrika Soap Factory, 80 Feet Main Road, Kariyannanapalya, HRBR Layout 1st Block, Lingarajpura, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560084, India",
+          "lat": 13.0144946,
+          "lon": 77.6270198,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 353187806,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 15.6
+        },
+        {
+          "display_name": "Chandrika Hotel, Cunningham Road, Kaverappa Layout, Vasanth Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560052, India",
+          "lat": 12.9894774,
+          "lon": 77.5928821,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 11097276371,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 21.0
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Chaundaraya Circle Udaya TV",
+      "query": "Chaundaraya Circle Udaya TV, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Chaundaraya Circle Udaya TV and Krishna Flou.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Chikkajala",
+      "query": "Chikkajala, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Sirsi Circle and Chikkajala Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Cholur Palya",
+      "query": "Cholur Palya, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Basavamantapa Circle and Cholur Palya Junction.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Coffee Board",
+      "query": "Coffee Board, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Coffee Board and Gopal Gowda Circle Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Coles Park",
+      "query": "Coles Park, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "3 candidates pass; manual review",
+      "pdf_files": [
+        "Vinayaka and Coles Park Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Coles Park, Saunders Road, Cleveland Town, Pulakeshi Nagar, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560005, India",
+          "lat": 12.9932421,
+          "lon": 77.6098881,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 1469196565,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 55.8
+        },
+        {
+          "display_name": "Coles Park, Haines Road, Cleveland Town, Pulakeshi Nagar, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560005, India",
+          "lat": 12.9951999,
+          "lon": 77.6082784,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 11096914864,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 43.8
+        },
+        {
+          "display_name": "Coles Park, Netaji Road, Pottery Town, S.K Garden, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560005, India",
+          "lat": 12.9958497,
+          "lon": 77.6067797,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 2468837734,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 25.9
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Craft Circle",
+      "query": "Craft Circle, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Anepalya and Arts and Craft Circle Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "DSouza Circle",
+      "query": "DSouza Circle, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "DSouza Circle and Johnson Market Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Dairy Circle",
+      "query": "Dairy Circle, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "4 candidates pass; manual review",
+      "pdf_files": [
+        "Dairy Circle and Gurappanapalya Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Dairy Circle, Yelahanka New Town Main Road, Mathru Layout, Yelahanka New Town, Yelahanka Satellite Town, Bengaluru North City Corporation, Bengaluru, Yelahanka taluku, Bengaluru Urban, Karnataka, 560064, India",
+          "lat": 13.0995253,
+          "lon": 77.576873,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 2448089254,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 18.8
+        },
+        {
+          "display_name": "Dairy Circle, Bannerghatta Road, S.G Palya, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560029, India",
+          "lat": 12.9391403,
+          "lon": 77.6020358,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 3407345221,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 11.8
+        },
+        {
+          "display_name": "Dairy Circle, Yelahanka Road, Yelahanka Satellite Town, Bengaluru North City Corporation, Bengaluru, Yelahanka taluku, Bengaluru Urban, Karnataka, 560065, India",
+          "lat": 13.0992974,
+          "lon": 77.576988,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 2448089258,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 18.2
+        },
+        {
+          "display_name": "Dairy circle (towards lakkasandra), Bannerghatta Road, BHEL Ward, Bengaluru Central City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560041, India",
+          "lat": 12.9356855,
+          "lon": 77.6012737,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 8559578718,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 8.5
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Delmia",
+      "query": "Delmia, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Canara Bank and Delmia Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Devanahalli Cross",
+      "query": "Devanahalli Cross, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Siddalingaiah and Devanahalli Cross Junctions.pdf",
+        "Vijipura Cross and Devanahalli Cross Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Devanga Hostel",
+      "query": "Devanga Hostel, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Blood Bank and Devanga Hostel Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Devasandra",
+      "query": "Devasandra, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "2 candidates pass; manual review",
+      "pdf_files": [
+        "Devasandra and Gulabi Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Devasandra, New BEL Road, Geddalahalli, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560054, India",
+          "lat": 13.0365718,
+          "lon": 77.5663875,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 12291502205,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 35.6
+        },
+        {
+          "display_name": "Devasandra, Devasandra Main Road, Chikka Devasandra, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560036, India",
+          "lat": 13.0061898,
+          "lon": 77.7002059,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 2473280543,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 4.4
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Devegowda Petrol Bu",
+      "query": "Devegowda Petrol Bu, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Banashankari Bus Stand and Devegowda Petrol Bu.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Doddaballapura Cross",
+      "query": "Doddaballapura Cross, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Doddaballapura Cross and Nandi Cross Rani Cro.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Doddanekund",
+      "query": "Doddanekund, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Doddanekund Junction.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Domlur Water Tank Juncti",
+      "query": "Domlur Water Tank Juncti, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "CB Roads Airport and Domlur Water Tank Juncti.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Dr Rajkumar Roads 10th Cross Jun",
+      "query": "Dr Rajkumar Roads 10th Cross Jun, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Prasanna and Dr Rajkumar Roads 10th Cross Jun.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Dr TCM Royan Road",
+      "query": "Dr TCM Royan Road, Bengaluru, Karnataka, India",
+      "status": "accepted",
+      "detail": "one highway candidate with name match within 100 m of the road graph",
+      "pdf_files": [
+        "Briyand Circle and Dr TCM Royan Road Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "TCM Royan Road, Cottonpete, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560053, India",
+          "lat": 12.9747504,
+          "lon": 77.5705347,
+          "class": "highway",
+          "type": "secondary",
+          "osm_type": "way",
+          "osm_id": 1109960115,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 11.1
+        }
+      ],
+      "accepted": {
+        "display_name": "TCM Royan Road, Cottonpete, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560053, India",
+        "lat": 12.9747504,
+        "lon": 77.5705347,
+        "class": "highway",
+        "type": "secondary",
+        "osm_type": "way",
+        "osm_id": 1109960115,
+        "importance": 0.0534042778667887,
+        "road_node_distance_m": 11.1
+      }
+    },
+    {
+      "junction_name": "ESI Hospital",
+      "query": "ESI Hospital, Bengaluru, Karnataka, India",
+      "status": "accepted",
+      "detail": "one highway candidate with name match within 100 m of the road graph",
+      "pdf_files": [
+        "Bhashyam Circle Rajajinagar and ESI Hospital.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "ESI Hospital (towards Vijayanagara), Chord Road, Rajajinagar 3rd Block, Rajajinagar, Rajajinagara, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560010, India",
+          "lat": 12.9896917,
+          "lon": 77.5506448,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 10129524878,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 25.7
+        }
+      ],
+      "accepted": {
+        "display_name": "ESI Hospital (towards Vijayanagara), Chord Road, Rajajinagar 3rd Block, Rajajinagar, Rajajinagara, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560010, India",
+        "lat": 12.9896917,
+        "lon": 77.5506448,
+        "class": "highway",
+        "type": "bus_stop",
+        "osm_type": "node",
+        "osm_id": 10129524878,
+        "importance": 7.094453345536e-05,
+        "road_node_distance_m": 25.7
+      }
+    },
+    {
+      "junction_name": "ESI Ramamurthy Nagar",
+      "query": "ESI Ramamurthy Nagar, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Hoodi and ESI Ramamurthy Nagar Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Electronic City Gate 2and Naganathapura Juncti",
+      "query": "Electronic City Gate 2and Naganathapura Juncti, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Electronic City Gate 2and Naganathapura Juncti.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Elite",
+      "query": "Elite, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Elite and K G Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "FTI",
+      "query": "FTI, Bengaluru, Karnataka, India",
+      "status": "not_queried",
+      "detail": "name too short to query",
+      "pdf_files": [
+        "FTI and Mahalaxmi Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Fire Force",
+      "query": "Fire Force, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Fire Force and Ring Road Near Kengunte Junctio.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "G B Palya",
+      "query": "G B Palya, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Bommanahalli and G B Palya Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Geeta Circle",
+      "query": "Geeta Circle, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Geeta Circle and Jayanagar 27th Cross Junction.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Gokuldas Images",
+      "query": "Gokuldas Images, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Gokuldas Images and Gurugunta Palya Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Gopal Gowda Circle",
+      "query": "Gopal Gowda Circle, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Coffee Board and Gopal Gowda Circle Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Gulabi",
+      "query": "Gulabi, Bengaluru, Karnataka, India",
+      "status": "accepted",
+      "detail": "one highway candidate with name match within 100 m of the road graph",
+      "pdf_files": [
+        "Devasandra and Gulabi Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Gulabi Road, Arkavathy Layout 6th Block, K Narayanapura, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560077, India",
+          "lat": 13.0599763,
+          "lon": 77.6398919,
+          "class": "highway",
+          "type": "residential",
+          "osm_type": "way",
+          "osm_id": 1161785407,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 51.7
+        }
+      ],
+      "accepted": {
+        "display_name": "Gulabi Road, Arkavathy Layout 6th Block, K Narayanapura, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560077, India",
+        "lat": 13.0599763,
+        "lon": 77.6398919,
+        "class": "highway",
+        "type": "residential",
+        "osm_type": "way",
+        "osm_id": 1161785407,
+        "importance": 0.0534042778667887,
+        "road_node_distance_m": 51.7
+      }
+    },
+    {
+      "junction_name": "Gurappanapalya",
+      "query": "Gurappanapalya, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "3 candidates pass; manual review",
+      "pdf_files": [
+        "Dairy Circle and Gurappanapalya Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Gurappanapalya, Bannerghatta Road, Abdul Kalam Nagar, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560029, India",
+          "lat": 12.9238132,
+          "lon": 77.6004538,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 11013414433,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 38.4
+        },
+        {
+          "display_name": "Gurappanapalya, Bannerghatta Road, J.P Nagar, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560029, India",
+          "lat": 12.9193937,
+          "lon": 77.6001852,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 2406851449,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 63.4
+        },
+        {
+          "display_name": "Gurappanapalya, Bannerghatta Road, Jayanagar East, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560041, India",
+          "lat": 12.919549,
+          "lon": 77.5999265,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 10743423209,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 62.0
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Gurugunta Palya",
+      "query": "Gurugunta Palya, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Gokuldas Images and Gurugunta Palya Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "HOSMAT",
+      "query": "HOSMAT, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "2 candidates pass; manual review",
+      "pdf_files": [
+        "HOSMAT and Kensington Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Hosmat Hospital, Richmond Road, Corporation Quarters, Victoria Layout, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560007, India",
+          "lat": 12.9694471,
+          "lon": 77.6161243,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 3476877517,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 73.9
+        },
+        {
+          "display_name": "Hosmat Hospital, Magrath Road, Corporation Quarters, Ashok Nagar, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560025, India",
+          "lat": 12.9699263,
+          "lon": 77.6117085,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 9870882719,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 43.2
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "HSR 14th Main",
+      "query": "HSR 14th Main, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "HSR 14th Main and Iblur Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Hains",
+      "query": "Hains, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "2 candidates pass; manual review",
+      "pdf_files": [
+        "Hains and Haj Camp Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Hains Road, S.K Garden, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560051, India",
+          "lat": 12.9926002,
+          "lon": 77.6071913,
+          "class": "highway",
+          "type": "primary",
+          "osm_type": "way",
+          "osm_id": 324405059,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 9.3
+        },
+        {
+          "display_name": "Hains Road, S.K Garden, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India",
+          "lat": 12.9910225,
+          "lon": 77.607137,
+          "class": "highway",
+          "type": "tertiary",
+          "osm_type": "way",
+          "osm_id": 1069545369,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 7.4
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Haj Camp",
+      "query": "Haj Camp, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Hains and Haj Camp Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Havanur Circle",
+      "query": "Havanur Circle, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Havanur Circle and Jaimunirao Circle Magadi M.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Hebbal Fly Over",
+      "query": "Hebbal Fly Over, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Hebbal Fly Over and Kodigehalli Gate Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Hennur Road Davis Road",
+      "query": "Hennur Road Davis Road, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Wipro and Hennur Road Davis Road Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Hesaragatta Cross",
+      "query": "Hesaragatta Cross, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Hesaragatta Cross and Jalahalli Cross Junction.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Hoodi",
+      "query": "Hoodi, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Hoodi and ESI Ramamurthy Nagar Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Hope Farm",
+      "query": "Hope Farm, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "2 candidates pass; manual review",
+      "pdf_files": [
+        "Hope Farm and Kundenahalli Gate Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Hope Farm, Whitefield Road, Prashanth Extension, Pattanduru Agrahara, S.M Krishna Ward, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560067, India",
+          "lat": 12.9838863,
+          "lon": 77.7516712,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 1368829031,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 40.8
+        },
+        {
+          "display_name": "Hope Farm (Towards Chikka Thirupathi), Channasandra Main Road, Prashanth Extension, S.M Krishna Ward, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560067, India",
+          "lat": 12.9835493,
+          "lon": 77.7536745,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 1368829019,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 85.9
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Hosakerehalli",
+      "query": "Hosakerehalli, Bengaluru, Karnataka, India",
+      "status": "accepted",
+      "detail": "one highway candidate with name match within 100 m of the road graph",
+      "pdf_files": [
+        "Hosakerehalli and Ittamadu unctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Hosakerehalli, Hoskerehalli Main Road, Hosakerehalli, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560085, India",
+          "lat": 12.9304642,
+          "lon": 77.5396411,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 1836983057,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 25.1
+        }
+      ],
+      "accepted": {
+        "display_name": "Hosakerehalli, Hoskerehalli Main Road, Hosakerehalli, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560085, India",
+        "lat": 12.9304642,
+        "lon": 77.5396411,
+        "class": "highway",
+        "type": "bus_stop",
+        "osm_type": "node",
+        "osm_id": 1836983057,
+        "importance": 7.094453345536e-05,
+        "road_node_distance_m": 25.1
+      }
+    },
+    {
+      "junction_name": "Hoysala Circle",
+      "query": "Hoysala Circle, Bengaluru, Karnataka, India",
+      "status": "accepted",
+      "detail": "one highway candidate with name match within 100 m of the road graph",
+      "pdf_files": [
+        "Hoysala Circle and KIMCO Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Hoysala Circle, 80 Feet Road, Kengal Hanumanthaiah West, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560060, India",
+          "lat": 12.9246881,
+          "lon": 77.4852147,
+          "class": "highway",
+          "type": "traffic_signals",
+          "osm_type": "node",
+          "osm_id": 4813269388,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 0.0
+        }
+      ],
+      "accepted": {
+        "display_name": "Hoysala Circle, 80 Feet Road, Kengal Hanumanthaiah West, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560060, India",
+        "lat": 12.9246881,
+        "lon": 77.4852147,
+        "class": "highway",
+        "type": "traffic_signals",
+        "osm_type": "node",
+        "osm_id": 4813269388,
+        "importance": 7.094453345536e-05,
+        "road_node_distance_m": 0.0
+      }
+    },
+    {
+      "junction_name": "Hudson Circle",
+      "query": "Hudson Circle, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "3 candidates pass; manual review",
+      "pdf_files": [
+        "Hudson Circle and N R Square Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Hudson Circle, Cubbonpet, Sampangirama Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560002, India",
+          "lat": 12.9670916,
+          "lon": 77.5881772,
+          "class": "highway",
+          "type": "primary",
+          "osm_type": "way",
+          "osm_id": 148016866,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 37.3
+        },
+        {
+          "display_name": "Corporation Circle, Hudson Circle, Cubbonpet, Sampangirama Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560002, India",
+          "lat": 12.966842,
+          "lon": 77.588118,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 7292436090,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 19.1
+        },
+        {
+          "display_name": "Hudson Circle, Rajaram Mohan Roy Road, Sampangirama Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India",
+          "lat": 12.9679518,
+          "lon": 77.5911788,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 597363270,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 23.2
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Hulimavu",
+      "query": "Hulimavu, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Hulimavu and J D Mara Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Hunsemarenahalli",
+      "query": "Hunsemarenahalli, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Baglur Cross and Hunsemarenahalli Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "ISRO Airport Road",
+      "query": "ISRO Airport Road, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "ISRO Airport Road and Kadubeesanahalli Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Iblur",
+      "query": "Iblur, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "HSR 14th Main and Iblur Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Ittamadu unctions",
+      "query": "Ittamadu unctions, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Hosakerehalli and Ittamadu unctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "J D Mara",
+      "query": "J D Mara, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Hulimavu and J D Mara Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "J P Nagar 15th Cross",
+      "query": "J P Nagar 15th Cross, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "J P Nagar 15th Cross and J P Nagar 9th Cross -.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "J P Nagar 9th Cross",
+      "query": "J P Nagar 9th Cross, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "J P Nagar 15th Cross and J P Nagar 9th Cross -.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "JBS Nursing Home",
+      "query": "JBS Nursing Home, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "JBS Nursing Home and JSS Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "JSS",
+      "query": "JSS, Bengaluru, Karnataka, India",
+      "status": "not_queried",
+      "detail": "name too short to query",
+      "pdf_files": [
+        "JBS Nursing Home and JSS Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Jaimunirao Circle Magadi M",
+      "query": "Jaimunirao Circle Magadi M, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Havanur Circle and Jaimunirao Circle Magadi M.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Jaipuria",
+      "query": "Jaipuria, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Jaipuria Junction.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Jalahalli Cross",
+      "query": "Jalahalli Cross, Bengaluru, Karnataka, India",
+      "status": "accepted",
+      "detail": "owner-approved after manual review: cluster of OSM traffic-signal nodes",
+      "pdf_files": [
+        "Hesaragatta Cross and Jalahalli Cross Junction.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Jalahalli Cross, Dasarahalli, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560058, India",
+          "lat": 13.0400432,
+          "lon": 77.5184589,
+          "class": "highway",
+          "type": "traffic_signals",
+          "osm_type": "node",
+          "osm_id": 701736119,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 0.0
+        },
+        {
+          "display_name": "Jalahalli Cross, Tumkur Road, Peenya Industrial Area, Peenya, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560058, India",
+          "lat": 13.0397865,
+          "lon": 77.5184458,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 3833691730,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 8.4
+        },
+        {
+          "display_name": "Jalahalli Cross, Chokkasandra, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560057, India",
+          "lat": 13.0398882,
+          "lon": 77.5183596,
+          "class": "highway",
+          "type": "traffic_signals",
+          "osm_type": "node",
+          "osm_id": 308072451,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 0.0
+        },
+        {
+          "display_name": "Jalahalli Cross, Peenya Inner Ring Road, Chokkasandra, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560057, India",
+          "lat": 13.0398186,
+          "lon": 77.5183133,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 2431141046,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 9.2
+        },
+        {
+          "display_name": "Jalahalli Cross, Tumkur Road, Dasarahalli, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560058, India",
+          "lat": 13.0400737,
+          "lon": 77.5184224,
+          "class": "highway",
+          "type": "traffic_signals",
+          "osm_type": "node",
+          "osm_id": 426823702,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 0.0
+        }
+      ],
+      "accepted": {
+        "display_name": "Jalahalli Cross, Dasarahalli, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560058, India",
+        "lat": 13.0400017,
+        "lon": 77.5184136,
+        "osm_type": "node",
+        "osm_id": [
+          701736119,
+          308072451,
+          426823702
+        ],
+        "road_node_distance_m": 0.0
+      }
+    },
+    {
+      "junction_name": "Jayadeva Hospital",
+      "query": "Jayadeva Hospital, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Jayadeva Hospital and Marenahalli 18th Main Ro.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Jayanagar 27th Cross",
+      "query": "Jayanagar 27th Cross, Bengaluru, Karnataka, India",
+      "status": "accepted",
+      "detail": "one highway candidate with name match within 100 m of the road graph",
+      "pdf_files": [
+        "Geeta Circle and Jayanagar 27th Cross Junction.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Jayanagar 6th Block, 27th Cross Road, Jayanagar 6th Block, Devagiri Temple Ward, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560070, India",
+          "lat": 12.9307772,
+          "lon": 77.5779987,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 12917084117,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 9.3
+        }
+      ],
+      "accepted": {
+        "display_name": "Jayanagar 6th Block, 27th Cross Road, Jayanagar 6th Block, Devagiri Temple Ward, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560070, India",
+        "lat": 12.9307772,
+        "lon": 77.5779987,
+        "class": "highway",
+        "type": "bus_stop",
+        "osm_type": "node",
+        "osm_id": 12917084117,
+        "importance": 7.094453345536e-05,
+        "road_node_distance_m": 9.3
+      }
+    },
+    {
+      "junction_name": "Johnson Market",
+      "query": "Johnson Market, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "2 candidates pass; manual review",
+      "pdf_files": [
+        "DSouza Circle and Johnson Market Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Johnson Market, Hosur Road, Vinayakanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560025, India",
+          "lat": 12.96577,
+          "lon": 77.6069328,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 3406880176,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 35.0
+        },
+        {
+          "display_name": "Johnson Market, Hosur Road, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560025, India",
+          "lat": 12.9633607,
+          "lon": 77.6066752,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 1617749837,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 48.0
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "K G",
+      "query": "K G, Bengaluru, Karnataka, India",
+      "status": "not_queried",
+      "detail": "name too short to query",
+      "pdf_files": [
+        "Elite and K G Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "K H",
+      "query": "K H, Bengaluru, Karnataka, India",
+      "status": "not_queried",
+      "detail": "name too short to query",
+      "pdf_files": [
+        "BMTC and K H Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "K R Market",
+      "query": "K R Market, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "K R Market and Minerva Circle Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "K R Road",
+      "query": "K R Road, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "K R Road and K R Road 14th Main Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "K R Road 14th Main",
+      "query": "K R Road 14th Main, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "K R Road and K R Road 14th Main Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "KHB",
+      "query": "KHB, Bengaluru, Karnataka, India",
+      "status": "not_queried",
+      "detail": "name too short to query",
+      "pdf_files": [
+        "KHB and Marenahalli Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "KIMCO",
+      "query": "KIMCO, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Hoysala Circle and KIMCO Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Kadubeesanahalli",
+      "query": "Kadubeesanahalli, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "ISRO Airport Road and Kadubeesanahalli Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Kalyan Nagar ORR",
+      "query": "Kalyan Nagar ORR, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Kalyan Nagar ORR and Kammanahalli Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Kamakya Nursing Home",
+      "query": "Kamakya Nursing Home, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Kamakya Nursing Home and Katriguppe Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Kammanahalli",
+      "query": "Kammanahalli, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Kalyan Nagar ORR and Kammanahalli Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Kankapura",
+      "query": "Kankapura, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Kankapura and Konanakunte Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Katriguppe",
+      "query": "Katriguppe, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "2 candidates pass; manual review",
+      "pdf_files": [
+        "Kamakya Nursing Home and Katriguppe Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Katriguppe, Kathriguppe Main Road, Katriguppe, Banashankari, Kathriguppe, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560085, India",
+          "lat": 12.9255212,
+          "lon": 77.5499596,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 2402137984,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 8.3
+        },
+        {
+          "display_name": "Katriguppe, Outer Ring Road, Bhuvaneshwari Nagar, Kamakya Layout, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560085, India",
+          "lat": 12.9255015,
+          "lon": 77.549609,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 2515008626,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 6.7
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Kensington",
+      "query": "Kensington, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "2 candidates pass; manual review",
+      "pdf_files": [
+        "HOSMAT and Kensington Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Kensington Road, Kothandram Layout, K Kamaraj Ward, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560042, India",
+          "lat": 12.9846156,
+          "lon": 77.6223961,
+          "class": "highway",
+          "type": "secondary",
+          "osm_type": "way",
+          "osm_id": 1182461451,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 34.4
+        },
+        {
+          "display_name": "Kensington Road Cross, Jayaraj Nagar, Hoysala Nagara Central, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560008, India",
+          "lat": 12.9822734,
+          "lon": 77.6238393,
+          "class": "highway",
+          "type": "residential",
+          "osm_type": "way",
+          "osm_id": 674028950,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 39.2
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Kodigehalli Gate",
+      "query": "Kodigehalli Gate, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "3 candidates pass; manual review",
+      "pdf_files": [
+        "Hebbal Fly Over and Kodigehalli Gate Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Kodigehalli Gate, Bellary Road, Byatarayanapura, Rajiv Gandhi Nagar, Bengaluru North City Corporation, Bengaluru, Yelahanka taluku, Bengaluru Urban, Karnataka, 560092, India",
+          "lat": 13.0576735,
+          "lon": 77.5931668,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 3739207821,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 32.5
+        },
+        {
+          "display_name": "Kodigehalli Gate, Bellary Road, Yashoda Nagar, Rajiv Gandhi Nagar, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560064, India",
+          "lat": 13.0571432,
+          "lon": 77.593182,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 11869393633,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 26.2
+        },
+        {
+          "display_name": "Kodigehalli Gate, Bellary Road, Amruthnagar, Byatarayanapura, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560024, India",
+          "lat": 13.0569897,
+          "lon": 77.5936645,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 3739173908,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 12.3
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Kogilu Cross",
+      "query": "Kogilu Cross, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "3 candidates pass; manual review",
+      "pdf_files": [
+        "Kogilu Cross and Yelahanka Circle Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Kogilu Cross, Service Road, Venkatala, Akash Ward, Bengaluru North City Corporation, Bengaluru, Yelahanka taluku, Bengaluru Urban, Karnataka, 560064, India",
+          "lat": 13.1040872,
+          "lon": 77.6009436,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 3738821164,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 49.0
+        },
+        {
+          "display_name": "Kogilu Cross, Kogilu Main Road, Maruthi Nagara, Akash Ward, Bengaluru North City Corporation, Bengaluru, Yelahanka taluku, Bengaluru Urban, Karnataka, 560064, India",
+          "lat": 13.103589,
+          "lon": 77.6012045,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 11872036742,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 8.6
+        },
+        {
+          "display_name": "Kogilu Cross, Bellary Road, Venkatala, Akash Ward, Bengaluru North City Corporation, Bengaluru, Yelahanka taluku, Bengaluru Urban, Karnataka, 560064, India",
+          "lat": 13.1045782,
+          "lon": 77.6004842,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 3739218590,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 86.6
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Konanakunte",
+      "query": "Konanakunte, Bengaluru, Karnataka, India",
+      "status": "accepted",
+      "detail": "one highway candidate with name match within 100 m of the road graph",
+      "pdf_files": [
+        "Kankapura and Konanakunte Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Konanakunte, Amruth Nagar Main Road, PNB Layout, Konanakunte, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560062, India",
+          "lat": 12.8854267,
+          "lon": 77.5669172,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 5631196661,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 7.8
+        }
+      ],
+      "accepted": {
+        "display_name": "Konanakunte, Amruth Nagar Main Road, PNB Layout, Konanakunte, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560062, India",
+        "lat": 12.8854267,
+        "lon": 77.5669172,
+        "class": "highway",
+        "type": "bus_stop",
+        "osm_type": "node",
+        "osm_id": 5631196661,
+        "importance": 7.094453345536e-05,
+        "road_node_distance_m": 7.8
+      }
+    },
+    {
+      "junction_name": "Koramangala Water Tank",
+      "query": "Koramangala Water Tank, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "4 candidates pass; manual review",
+      "pdf_files": [
+        "BDA Junction and Koramangala Water Tank Junction.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Koramangala Water Tank, Sarjapura Road, SBI Colony, Kormangala East, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560034, India",
+          "lat": 12.926867,
+          "lon": 77.6227936,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 7277381429,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 51.7
+        },
+        {
+          "display_name": "Koramangala Water Tank, Sarjapura Road, Sidhartha Colony, Kormangala West, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560034, India",
+          "lat": 12.9275643,
+          "lon": 77.6205992,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 6021739947,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 31.0
+        },
+        {
+          "display_name": "Koramangala Water Tank, Mahayogi Vemana Road, Maistripalaya, Kormangala East, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560034, India",
+          "lat": 12.9278192,
+          "lon": 77.6211732,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 2405375993,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 32.4
+        },
+        {
+          "display_name": "Koramangala Water Tank, Mahayogi Vemana Road, Kormangala West, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560034, India",
+          "lat": 12.9291313,
+          "lon": 77.6214852,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 1070361737,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 19.9
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Krishna Flou",
+      "query": "Krishna Flou, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Chaundaraya Circle Udaya TV and Krishna Flou.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Kudulu Gate",
+      "query": "Kudulu Gate, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Kudulu Gate and Madiwala Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Kundenahalli Gate",
+      "query": "Kundenahalli Gate, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Hope Farm and Kundenahalli Gate Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Kuvempu Circle",
+      "query": "Kuvempu Circle, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "2 candidates pass; manual review",
+      "pdf_files": [
+        "Kuvempu Circle and M S Ramaiah Junctions.pdf",
+        "Kuvempu Circle and Manipal Hospital Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Kuvempu Circle, Kuvempu Underpass, Doddabommasandra, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560013, India",
+          "lat": 13.0446478,
+          "lon": 77.5624386,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 2450171927,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 21.9
+        },
+        {
+          "display_name": "Kuvempu Circle, Jawaharlal Nehru Road, Channasandra, Rajarajeshwari Nagar, Bangarappa Nagara, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560098, India",
+          "lat": 12.9098411,
+          "lon": 77.5210794,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 3207937729,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 17.2
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "LRDE",
+      "query": "LRDE, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Link Road Malleshwaram and LRDE Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Lalbagh Main Gate",
+      "query": "Lalbagh Main Gate, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "3 candidates pass; manual review",
+      "pdf_files": [
+        "Lalbagh Main Gate and NIMHANS Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Lalbagh Main Gate, Lalbagh Fort Road, Shanti Nagar, Hombegowda Nagara, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560027, India",
+          "lat": 12.9541476,
+          "lon": 77.5856828,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 6461616259,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 30.6
+        },
+        {
+          "display_name": "Lalbagh Main Gate, Krumbiegal Road, Mavalli, Ashoka Pillar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560004, India",
+          "lat": 12.9541486,
+          "lon": 77.5846776,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 6460998309,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 43.3
+        },
+        {
+          "display_name": "Lalbagh Main Gate, Lalbagh Fort Road, Mavalli, Ashoka Pillar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560004, India",
+          "lat": 12.9537155,
+          "lon": 77.5858442,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 2396890413,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 76.5
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Lalbagh West Gate",
+      "query": "Lalbagh West Gate, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Lalbagh West Gate and National College Junctio.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Leprosy Hospital Circle",
+      "query": "Leprosy Hospital Circle, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Leprosy Hospital Circle and M C Circle Junctio.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Link Road Malleshwaram",
+      "query": "Link Road Malleshwaram, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Link Road Malleshwaram and LRDE Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Lower Agaram India garage",
+      "query": "Lower Agaram India garage, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Lower Agaram India garage and Mayo Hall Junc.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "M C Circle Junctio",
+      "query": "M C Circle Junctio, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Leprosy Hospital Circle and M C Circle Junctio.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "M S Ramaiah",
+      "query": "M S Ramaiah, Bengaluru, Karnataka, India",
+      "status": "accepted",
+      "detail": "one highway candidate with name match within 100 m of the road graph",
+      "pdf_files": [
+        "Kuvempu Circle and M S Ramaiah Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Old M S Ramaiah Hospital Road, Geddalahalli, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560094, India",
+          "lat": 13.0267799,
+          "lon": 77.578904,
+          "class": "highway",
+          "type": "residential",
+          "osm_type": "way",
+          "osm_id": 166254796,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 1.7
+        }
+      ],
+      "accepted": {
+        "display_name": "Old M S Ramaiah Hospital Road, Geddalahalli, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560094, India",
+        "lat": 13.0267799,
+        "lon": 77.578904,
+        "class": "highway",
+        "type": "residential",
+        "osm_type": "way",
+        "osm_id": 166254796,
+        "importance": 0.0534042778667887,
+        "road_node_distance_m": 1.7
+      }
+    },
+    {
+      "junction_name": "Madiwala",
+      "query": "Madiwala, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "2 candidates pass; manual review",
+      "pdf_files": [
+        "Kudulu Gate and Madiwala Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Madiwala, Hosur Road, Dollar Scheme Colony, Madiwala, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560034, India",
+          "lat": 12.9201929,
+          "lon": 77.6205855,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 2472146600,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 45.7
+        },
+        {
+          "display_name": "Madiwala, Hosur Road, Sidhartha Colony, Kormangala West, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560034, India",
+          "lat": 12.9205403,
+          "lon": 77.6207639,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 10043935992,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 58.3
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Mahalaxmi",
+      "query": "Mahalaxmi, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "FTI and Mahalaxmi Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Malleshwara",
+      "query": "Malleshwara, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Malleshwaram 18th Cross Circle and Malleshwara.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Malleshwaram 18th Cross Circle",
+      "query": "Malleshwaram 18th Cross Circle, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Malleshwaram 18th Cross Circle and Malleshwara.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Manipal Hospital",
+      "query": "Manipal Hospital, Bengaluru, Karnataka, India",
+      "status": "accepted",
+      "detail": "one highway candidate with name match within 100 m of the road graph",
+      "pdf_files": [
+        "Kuvempu Circle and Manipal Hospital Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Manipal Hospital, HAL Old Airport Road, Corporation Colony, Kodihalli, Konena Agrahara, Bengaluru Central City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560017, India",
+          "lat": 12.9596781,
+          "lon": 77.6492376,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 2401266124,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 14.8
+        }
+      ],
+      "accepted": {
+        "display_name": "Manipal Hospital, HAL Old Airport Road, Corporation Colony, Kodihalli, Konena Agrahara, Bengaluru Central City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560017, India",
+        "lat": 12.9596781,
+        "lon": 77.6492376,
+        "class": "highway",
+        "type": "bus_stop",
+        "osm_type": "node",
+        "osm_id": 2401266124,
+        "importance": 7.094453345536e-05,
+        "road_node_distance_m": 14.8
+      }
+    },
+    {
+      "junction_name": "Marathalli Bridge",
+      "query": "Marathalli Bridge, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "3 candidates pass; manual review",
+      "pdf_files": [
+        "Marathalli Bridge and Yamlur Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Marathalli Bridge Service Road, Gandhi Nagar, Munekolala, Munnenkolalu, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560037, India",
+          "lat": 12.9563664,
+          "lon": 77.7069965,
+          "class": "highway",
+          "type": "tertiary",
+          "osm_type": "way",
+          "osm_id": 70971856,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 7.7
+        },
+        {
+          "display_name": "Marathalli Bridge Service Road, Silver Springs Layout, AECS Layout, Priyadarshini Ward, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560037, India",
+          "lat": 12.9566496,
+          "lon": 77.7070717,
+          "class": "highway",
+          "type": "tertiary",
+          "osm_type": "way",
+          "osm_id": 70971855,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 34.6
+        },
+        {
+          "display_name": "Marathalli Bridge Service Road, Chinnappanahalli, AECS Layout, Priyadarshini Ward, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560037, India",
+          "lat": 12.9568268,
+          "lon": 77.7050066,
+          "class": "highway",
+          "type": "tertiary",
+          "osm_type": "way",
+          "osm_id": 1458221969,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 13.4
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Marenahalli",
+      "query": "Marenahalli, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "3 candidates pass; manual review",
+      "pdf_files": [
+        "KHB and Marenahalli Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Marenahalli, 20th Main Road, Marenahalli, Marenahalli West, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560040, India",
+          "lat": 12.9699014,
+          "lon": 77.5320623,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 1809724440,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 7.4
+        },
+        {
+          "display_name": "Marenahalli, 24th Main Road, LIC Colony, Marenahalli South, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560078, India",
+          "lat": 12.9147486,
+          "lon": 77.5858783,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 11073379598,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 44.6
+        },
+        {
+          "display_name": "Marenahalli, 24th Main Road, LIC Colony, Shakambarinagara, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560078, India",
+          "lat": 12.915195,
+          "lon": 77.5857331,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 2394012457,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 47.2
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Marenahalli 18th Main Ro",
+      "query": "Marenahalli 18th Main Ro, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Jayadeva Hospital and Marenahalli 18th Main Ro.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Mariappa Circle",
+      "query": "Mariappa Circle, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Mariappa Circle and Nagavara Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Mayo Hall Junc",
+      "query": "Mayo Hall Junc, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Lower Agaram India garage and Mayo Hall Junc.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Medical College Ci",
+      "query": "Medical College Ci, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Bangalore Body Builders and Medical College Ci.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Mekhri Circle",
+      "query": "Mekhri Circle, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "4 candidates pass; manual review",
+      "pdf_files": [
+        "Bhashyam Circle and Mekhri Circle Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Mekhri Circle, Bellary Road Elevated Corridor, Achaiah Chetty Layout, Sadashivanagar, Sadashiva Nagara, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560080, India",
+          "lat": 13.0135799,
+          "lon": 77.5836905,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 446941376,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 67.8
+        },
+        {
+          "display_name": "Mekhri Circle, Bellary Road, Achaiah Chetty Layout, Sadashivanagar, Sadashiva Nagara, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560006, India",
+          "lat": 13.0203763,
+          "lon": 77.5837192,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 7223109292,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 27.9
+        },
+        {
+          "display_name": "Mekhri Circle, Bellary Road Elevated Corridor, Rajamahal, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560006, India",
+          "lat": 13.0144232,
+          "lon": 77.5853285,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 4597940324,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 91.5
+        },
+        {
+          "display_name": "Mekhri Circle, Dr. CV Raman Road, Achaiah Chetty Layout, Sadashivanagar, Sadashiva Nagara, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560080, India",
+          "lat": 13.0145459,
+          "lon": 77.582214,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 7257189833,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 68.0
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Minerva Circle",
+      "query": "Minerva Circle, Bengaluru, Karnataka, India",
+      "status": "accepted",
+      "detail": "one highway candidate with name match within 100 m of the road graph",
+      "pdf_files": [
+        "K R Market and Minerva Circle Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Minerva Circle, Lalbagh Fort Road, Mavalli, Ashoka Pillar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560002, India",
+          "lat": 12.954972,
+          "lon": 77.5804651,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 1836940301,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 39.3
+        }
+      ],
+      "accepted": {
+        "display_name": "Minerva Circle, Lalbagh Fort Road, Mavalli, Ashoka Pillar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560002, India",
+        "lat": 12.954972,
+        "lon": 77.5804651,
+        "class": "highway",
+        "type": "bus_stop",
+        "osm_type": "node",
+        "osm_id": 1836940301,
+        "importance": 7.094453345536e-05,
+        "road_node_distance_m": 39.3
+      }
+    },
+    {
+      "junction_name": "Modi Bridge",
+      "query": "Modi Bridge, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Modi Bridge and Navrang Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Modi Hospital",
+      "query": "Modi Hospital, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "2 candidates pass; manual review",
+      "pdf_files": [
+        "Modi Hospital and National School Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Modi Hospital, Modi Hospital Main Road, Kirloskar Colony, Kurubara Halli, Kethamaranahalli, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560086, India",
+          "lat": 12.997554,
+          "lon": 77.546095,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 6347562419,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 30.4
+        },
+        {
+          "display_name": "Modi Hospital, Modi Hospital Main Road, Indiranagar, Manjunath Nagara, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560079, India",
+          "lat": 12.9973955,
+          "lon": 77.5458814,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 5631085180,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 46.8
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Mosque Circle",
+      "query": "Mosque Circle, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Mosque Circle and Pottery Circle Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Mother Theresa",
+      "query": "Mother Theresa, Bengaluru, Karnataka, India",
+      "status": "accepted",
+      "detail": "one highway candidate with name match within 100 m of the road graph",
+      "pdf_files": [
+        "Mother Theresa and Nanjappa Circle Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Mother Teresa Road, Carmelaram, Gunjur, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560087, India",
+          "lat": 12.913749,
+          "lon": 77.7102688,
+          "class": "highway",
+          "type": "residential",
+          "osm_type": "way",
+          "osm_id": 782657035,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 65.0
+        }
+      ],
+      "accepted": {
+        "display_name": "Mother Teresa Road, Carmelaram, Gunjur, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560087, India",
+        "lat": 12.913749,
+        "lon": 77.7102688,
+        "class": "highway",
+        "type": "residential",
+        "osm_type": "way",
+        "osm_id": 782657035,
+        "importance": 0.0534042778667887,
+        "road_node_distance_m": 65.0
+      }
+    },
+    {
+      "junction_name": "Mysore Road",
+      "query": "Mysore Road, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "3 candidates pass; manual review",
+      "pdf_files": [
+        "Mysore Road and Mysore Road Ring Road Junction.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Mysore Road, Hemmigepura, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560060, India",
+          "lat": 12.9096284,
+          "lon": 77.479723,
+          "class": "highway",
+          "type": "trunk",
+          "osm_type": "way",
+          "osm_id": 204008984,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 54.1
+        },
+        {
+          "display_name": "Mysore Road, Mylasandra, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560060, India",
+          "lat": 12.9131883,
+          "lon": 77.4857901,
+          "class": "highway",
+          "type": "trunk",
+          "osm_type": "way",
+          "osm_id": 1353425188,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 18.7
+        },
+        {
+          "display_name": "Mysore Road, NTY Layout, Gali Anjaneya Temple Ward, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560026, India",
+          "lat": 12.9542907,
+          "lon": 77.5440855,
+          "class": "highway",
+          "type": "trunk",
+          "osm_type": "way",
+          "osm_id": 1550485111,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 10.3
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Mysore Road Ring Road",
+      "query": "Mysore Road Ring Road, Bengaluru, Karnataka, India",
+      "status": "accepted",
+      "detail": "one highway candidate with name match within 100 m of the road graph",
+      "pdf_files": [
+        "Mysore Road and Mysore Road Ring Road Junction.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Mysore Road, NICE Road, Hemmigepura, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560060, India",
+          "lat": 12.9063347,
+          "lon": 77.4691479,
+          "class": "highway",
+          "type": "motorway_junction",
+          "osm_type": "node",
+          "osm_id": 2424542177,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 0.0
+        }
+      ],
+      "accepted": {
+        "display_name": "Mysore Road, NICE Road, Hemmigepura, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560060, India",
+        "lat": 12.9063347,
+        "lon": 77.4691479,
+        "class": "highway",
+        "type": "motorway_junction",
+        "osm_type": "node",
+        "osm_id": 2424542177,
+        "importance": 7.094453345536e-05,
+        "road_node_distance_m": 0.0
+      }
+    },
+    {
+      "junction_name": "N R Square",
+      "query": "N R Square, Bengaluru, Karnataka, India",
+      "status": "accepted",
+      "detail": "one highway candidate with name match within 100 m of the road graph",
+      "pdf_files": [
+        "Hudson Circle and N R Square Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "North Road, D'Costa Square, Cooke Town, Maruthi Seva Nagara, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560084, India",
+          "lat": 13.0043796,
+          "lon": 77.6217145,
+          "class": "highway",
+          "type": "residential",
+          "osm_type": "way",
+          "osm_id": 39461945,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 38.2
+        }
+      ],
+      "accepted": {
+        "display_name": "North Road, D'Costa Square, Cooke Town, Maruthi Seva Nagara, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560084, India",
+        "lat": 13.0043796,
+        "lon": 77.6217145,
+        "class": "highway",
+        "type": "residential",
+        "osm_type": "way",
+        "osm_id": 39461945,
+        "importance": 0.0534042778667887,
+        "road_node_distance_m": 38.2
+      }
+    },
+    {
+      "junction_name": "NGV Rear Gate",
+      "query": "NGV Rear Gate, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "NGV Rear Gate and Sony World Koramangala Junctio.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "NIMHANS",
+      "query": "NIMHANS, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Lalbagh Main Gate and NIMHANS Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "NTTF Circle",
+      "query": "NTTF Circle, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "NTTF Circle and Peenya 2nd Stage Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Nagavara",
+      "query": "Nagavara, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "3 candidates pass; manual review",
+      "pdf_files": [
+        "Mariappa Circle and Nagavara Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Manyatha Tech Park, Service Road, Nagavara, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560045, India",
+          "lat": 13.0408171,
+          "lon": 77.6182622,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 7216699838,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 20.0
+        },
+        {
+          "display_name": "Nagavara, Nagawara Main Road, Govindapura, Nagavara, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560045, India",
+          "lat": 13.0379362,
+          "lon": 77.6233891,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 308238302,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 8.9
+        },
+        {
+          "display_name": "Veeranna Palya, Veerannapalya Flyover, Virannapalya, Nagavara, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560045, India",
+          "lat": 13.0421491,
+          "lon": 77.6134706,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 2463086175,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 11.4
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Nandi Cross Rani Cro",
+      "query": "Nandi Cross Rani Cro, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Doddaballapura Cross and Nandi Cross Rani Cro.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Nanjappa Circle",
+      "query": "Nanjappa Circle, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "2 candidates pass; manual review",
+      "pdf_files": [
+        "Mother Theresa and Nanjappa Circle Junctions.pdf",
+        "Nanjappa Circle and Chandrika Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Nanjappa Circle, Langford Road, Pudupadacheri, Richmond Town, Shanthinagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560025, India",
+          "lat": 12.9606812,
+          "lon": 77.6010322,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 7140560440,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 13.3
+        },
+        {
+          "display_name": "Nanjappa Circle, Vidyaranyapura Road, Chamundeshwari Layout, BEL Layout, Vidyaranyapura, Bengaluru North City Corporation, Bengaluru, Yelahanka taluku, Bengaluru Urban, Karnataka, 560097, India",
+          "lat": 13.0685251,
+          "lon": 77.5600191,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 308231591,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 35.3
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "National College Junctio",
+      "query": "National College Junctio, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Lalbagh West Gate and National College Junctio.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "National School",
+      "query": "National School, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Modi Hospital and National School Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Navarang",
+      "query": "Navarang, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Navarang and Rajajinagar Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Navrang",
+      "query": "Navrang, Bengaluru, Karnataka, India",
+      "status": "accepted",
+      "detail": "one highway candidate with name match within 100 m of the road graph",
+      "pdf_files": [
+        "Modi Bridge and Navrang Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Navrang Private Bus Stop, Dr. Rajkumar Road, Ketamaranahalli, Basaveshwaranagar, Kethamaranahalli, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560010, India",
+          "lat": 12.999958,
+          "lon": 77.5526294,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 2613357230,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 27.3
+        }
+      ],
+      "accepted": {
+        "display_name": "Navrang Private Bus Stop, Dr. Rajkumar Road, Ketamaranahalli, Basaveshwaranagar, Kethamaranahalli, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560010, India",
+        "lat": 12.999958,
+        "lon": 77.5526294,
+        "class": "highway",
+        "type": "bus_stop",
+        "osm_type": "node",
+        "osm_id": 2613357230,
+        "importance": 7.094453345536e-05,
+        "road_node_distance_m": 27.3
+      }
+    },
+    {
+      "junction_name": "Old Madras",
+      "query": "Old Madras, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "2 candidates pass; manual review",
+      "pdf_files": [
+        "Old Madras Roads Double Road and Old Madras.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Old Madras Road, ITI Colony, T.C Palya, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560016, India",
+          "lat": 13.0069152,
+          "lon": 77.6882534,
+          "class": "highway",
+          "type": "trunk",
+          "osm_type": "way",
+          "osm_id": 157063002,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 61.6
+        },
+        {
+          "display_name": "Old Madras Road, KR Puram, K.R Pura, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560036, India",
+          "lat": 13.008356,
+          "lon": 77.6941005,
+          "class": "highway",
+          "type": "trunk",
+          "osm_type": "way",
+          "osm_id": 764222259,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 23.3
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Old Madras Roads Double Road",
+      "query": "Old Madras Roads Double Road, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Old Madras Roads Double Road and Old Madras.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Old Madras Roads Indiranagar 100 Feet Road an",
+      "query": "Old Madras Roads Indiranagar 100 Feet Road an, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Old Madras Roads Indiranagar 100 Feet Road an.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Palmgroove",
+      "query": "Palmgroove, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Palmgroove and Richmond Circle Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Peenya 2nd Stage",
+      "query": "Peenya 2nd Stage, Bengaluru, Karnataka, India",
+      "status": "accepted",
+      "detail": "one highway candidate with name match within 100 m of the road graph",
+      "pdf_files": [
+        "NTTF Circle and Peenya 2nd Stage Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Peenya 2nd Stage, Hegganahalli Main Road, Shivapura, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560058, India",
+          "lat": 13.0108926,
+          "lon": 77.5068223,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 5558684122,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 17.9
+        }
+      ],
+      "accepted": {
+        "display_name": "Peenya 2nd Stage, Hegganahalli Main Road, Shivapura, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560058, India",
+        "lat": 13.0108926,
+        "lon": 77.5068223,
+        "class": "highway",
+        "type": "bus_stop",
+        "osm_type": "node",
+        "osm_id": 5558684122,
+        "importance": 7.094453345536e-05,
+        "road_node_distance_m": 17.9
+      }
+    },
+    {
+      "junction_name": "Platform Road",
+      "query": "Platform Road, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "3 candidates pass; manual review",
+      "pdf_files": [
+        "Platform Road and Shivananda Circle Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Platform Road, Darga Mohalla, K.S. Nissar Ahmed Ward, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560016, India",
+          "lat": 13.0025189,
+          "lon": 77.673206,
+          "class": "highway",
+          "type": "tertiary",
+          "osm_type": "way",
+          "osm_id": 232880900,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 33.2
+        },
+        {
+          "display_name": "Platform Road, Gopalpura, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560021, India",
+          "lat": 12.9835482,
+          "lon": 77.5712826,
+          "class": "highway",
+          "type": "primary",
+          "osm_type": "way",
+          "osm_id": 372086777,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 23.7
+        },
+        {
+          "display_name": "Platform Road, Swatantra Palya Ward, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560009, India",
+          "lat": 12.9851482,
+          "lon": 77.5721619,
+          "class": "highway",
+          "type": "primary",
+          "osm_type": "way",
+          "osm_id": 36733530,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 9.0
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Police Corner",
+      "query": "Police Corner, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Police Corner and Poornima Theatre Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Poornima Theatre",
+      "query": "Poornima Theatre, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Police Corner and Poornima Theatre Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Pottery Circle",
+      "query": "Pottery Circle, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Mosque Circle and Pottery Circle Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Prasanna",
+      "query": "Prasanna, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Prasanna and Dr Rajkumar Roads 10th Cross Jun.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Puttamma Choultry",
+      "query": "Puttamma Choultry, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Puttamma Choultry and Shankar Mutt Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Puttanna",
+      "query": "Puttanna, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "2 candidates pass; manual review",
+      "pdf_files": [
+        "Puttanna and Rajalaxmi Kalyanan Mantapa Juncti.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Puttanna Chetty Road, Shankarapuram, Basavanagudi, Sunkenahalli, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560018, India",
+          "lat": 12.9571618,
+          "lon": 77.5697033,
+          "class": "highway",
+          "type": "primary",
+          "osm_type": "way",
+          "osm_id": 1203406074,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 9.0
+        },
+        {
+          "display_name": "Puttanna Chetty Road, Chamarajapete, Chamarajpet, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560018, India",
+          "lat": 12.957237,
+          "lon": 77.570281,
+          "class": "highway",
+          "type": "primary",
+          "osm_type": "way",
+          "osm_id": 162697329,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 72.2
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "R T Nagar Police Station",
+      "query": "R T Nagar Police Station, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "R T Nagar Police Station and Taralabalu Juncti.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "R V Teachers College",
+      "query": "R V Teachers College, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "R V Teachers College and Vani Vilas Roads Shan.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "RRR Okalipuram Circle",
+      "query": "RRR Okalipuram Circle, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "RRR Okalipuram Circle and 18th Main Jayanaga.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Rajajinagar",
+      "query": "Rajajinagar, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Navarang and Rajajinagar Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Rajajinagar 19th Mai",
+      "query": "Rajajinagar 19th Mai, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Rajajinagar 1st Block and Rajajinagar 19th Mai.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Rajajinagar 1st Block",
+      "query": "Rajajinagar 1st Block, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Rajajinagar 1st Block and Rajajinagar 19th Mai.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Rajalaxmi Kalyanan Mantapa Juncti",
+      "query": "Rajalaxmi Kalyanan Mantapa Juncti, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Puttanna and Rajalaxmi Kalyanan Mantapa Juncti.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Rajarajeshwari",
+      "query": "Rajarajeshwari, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Rajarajeshwari and Satellite Bus Stand Junctio.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Ramaiah Circle",
+      "query": "Ramaiah Circle, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Ramaiah Circle and Tamari Kannan Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Richmond Circle",
+      "query": "Richmond Circle, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "3 candidates pass; manual review",
+      "pdf_files": [
+        "Palmgroove and Richmond Circle Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Richmond Circle, Richmond Road, Arab Lines, Ashok Nagar, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560025, India",
+          "lat": 12.9657401,
+          "lon": 77.6042277,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 10006930158,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 37.9
+        },
+        {
+          "display_name": "Richmond Circle, Mission Road, Langford Gardens, Richmond Town, Shanthinagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560025, India",
+          "lat": 12.9636326,
+          "lon": 77.5963622,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 6834406252,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 68.9
+        },
+        {
+          "display_name": "Richmond Circle, Residency Road, D'Souza Layout, Shanthala Nagar, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India",
+          "lat": 12.9675763,
+          "lon": 77.5995767,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 9633893508,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 36.6
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Ring Road Near Kengunte Junctio",
+      "query": "Ring Road Near Kengunte Junctio, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Fire Force and Ring Road Near Kengunte Junctio.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Ring Road Ullal",
+      "query": "Ring Road Ullal, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Ring Road Ullal and Srigandakavalu Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "SBM",
+      "query": "SBM, Bengaluru, Karnataka, India",
+      "status": "not_queried",
+      "detail": "name too short to query",
+      "pdf_files": [
+        "Sagar Theatre and SBM Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Sadashivanagar",
+      "query": "Sadashivanagar, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "3 candidates pass; manual review",
+      "pdf_files": [
+        "Sadashivanagar and Tata Institute Circle Junct.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Bashayam Circle, Sankey Road, Upper Palace Orchard, Sadashivanagar, Sadashiva Nagara, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560080, India",
+          "lat": 13.0059813,
+          "lon": 77.5797646,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 4044342168,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 73.3
+        },
+        {
+          "display_name": "Bashayam Circle, Sankey Road, Upper Palace Orchard, Sadashivanagar, Sadashiva Nagara, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560003, India",
+          "lat": 13.0049151,
+          "lon": 77.5811906,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 9759746751,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 27.7
+        },
+        {
+          "display_name": "Sadashivanagar, 13th Cross Sadashivanagar, Upper Palace Orchard, Sadashivanagar, Sadashiva Nagara, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560080, India",
+          "lat": 13.0086333,
+          "lon": 77.580296,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 12378818546,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 18.7
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Sagar Appollo",
+      "query": "Sagar Appollo, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Sagar Appollo and Swagat Main Road Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Sagar Theatre",
+      "query": "Sagar Theatre, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Sagar Theatre and SBM Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Sarjapur Road Checkpost",
+      "query": "Sarjapur Road Checkpost, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Sarjapur Road Checkpost and Silk Board Junctio.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Satellite Bus Stand Junctio",
+      "query": "Satellite Bus Stand Junctio, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Rajarajeshwari and Satellite Bus Stand Junctio.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Shankar Mutt",
+      "query": "Shankar Mutt, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "2 candidates pass; manual review",
+      "pdf_files": [
+        "Puttamma Choultry and Shankar Mutt Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Shankar Mutt, Modi Hospital Main Road, Kirloskar Colony, Kurubara Halli, Kethamaranahalli, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560086, India",
+          "lat": 12.9992662,
+          "lon": 77.5415636,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 7108562617,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 16.9
+        },
+        {
+          "display_name": "Shankar Mutt, Modi Hospital Main Road, Indiranagar, Basaveshwara Nagara, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560079, India",
+          "lat": 12.9990352,
+          "lon": 77.5416176,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 5631085178,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 18.8
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Shivaji Talkies",
+      "query": "Shivaji Talkies, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Shivaji Talkies and Town Hall Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Shivanahalli",
+      "query": "Shivanahalli, Bengaluru, Karnataka, India",
+      "status": "accepted",
+      "detail": "one highway candidate with name match within 100 m of the road graph",
+      "pdf_files": [
+        "Shivanahalli and Vijayanagar Bus Stand Junctio.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Shivanahalli, 5th Cross Road, Dubasi Palya, Kengeri, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560059, India",
+          "lat": 12.9283964,
+          "lon": 77.4907404,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 6216500726,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 21.4
+        }
+      ],
+      "accepted": {
+        "display_name": "Shivanahalli, 5th Cross Road, Dubasi Palya, Kengeri, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560059, India",
+        "lat": 12.9283964,
+        "lon": 77.4907404,
+        "class": "highway",
+        "type": "bus_stop",
+        "osm_type": "node",
+        "osm_id": 6216500726,
+        "importance": 7.094453345536e-05,
+        "road_node_distance_m": 21.4
+      }
+    },
+    {
+      "junction_name": "Shivananda Circle",
+      "query": "Shivananda Circle, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Platform Road and Shivananda Circle Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Siddalingaiah",
+      "query": "Siddalingaiah, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Siddalingaiah and Devanahalli Cross Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Siddapura",
+      "query": "Siddapura, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "3 candidates pass; manual review",
+      "pdf_files": [
+        "Siddapura and Urvashi Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Siddapura, Siddapura Road, Siddapura, Venkat Reddy Nagara, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560069, India",
+          "lat": 12.9461685,
+          "lon": 77.588169,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 11342900896,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 20.9
+        },
+        {
+          "display_name": "Siddapura (towards Kundalahalli Gate), Varthur Road, Meenakshi Layout, Kundalahalli, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560066, India",
+          "lat": 12.9560945,
+          "lon": 77.7308717,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 2485090592,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 11.8
+        },
+        {
+          "display_name": "Siddapura (towards Whitefield), Varthur Road, Thubarahalli, Whitefield, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560066, India",
+          "lat": 12.9564443,
+          "lon": 77.7323989,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 1504737976,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 48.2
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Silk Board Junctio",
+      "query": "Silk Board Junctio, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Sarjapur Road Checkpost and Silk Board Junctio.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Sirsi Circle",
+      "query": "Sirsi Circle, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "3 candidates pass; manual review",
+      "pdf_files": [
+        "Sirsi Circle and Chikkajala Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Sirsi Circle, Aluri Venkata Rao Road, Valmiki Nagar, Azad Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560018, India",
+          "lat": 12.9601734,
+          "lon": 77.5590301,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 5759778551,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 21.1
+        },
+        {
+          "display_name": "Sirsi Circle, Mysore Road, JJR Nagara, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560026, India",
+          "lat": 12.9604851,
+          "lon": 77.5568622,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 2402196134,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 36.2
+        },
+        {
+          "display_name": "Sirsi Circle, Mysore Road, Azad Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560018, India",
+          "lat": 12.9612418,
+          "lon": 77.5594828,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 7164445938,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 19.9
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Sony World",
+      "query": "Sony World, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "5 candidates pass; manual review",
+      "pdf_files": [
+        "Sony World and Arbindo Circle Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Sony World Signal, Srinivagilu Main Road, Koramangala 6th Block, Koramangala, Sri Lakshmi Devi Ward, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560095, India",
+          "lat": 12.9375016,
+          "lon": 77.6266111,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 12621966843,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 17.9
+        },
+        {
+          "display_name": "Sony World Signal, Mahayogi Vemana Road, Maistripalaya, Kormangala East, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560034, India",
+          "lat": 12.9369597,
+          "lon": 77.6266777,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 10855370149,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 19.5
+        },
+        {
+          "display_name": "Sony World Signal, 80 Feet Road, Green Leaf Layout, Kormangala East, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560034, India",
+          "lat": 12.9370632,
+          "lon": 77.6269756,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 6017833817,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 15.2
+        },
+        {
+          "display_name": "Sony World Signal, 80 Feet Road, Green Leaf Layout, Kormangala East, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560095, India",
+          "lat": 12.9371627,
+          "lon": 77.6270757,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 5993280674,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 12.2
+        },
+        {
+          "display_name": "Koramangala Sony World, Inner Ring Road, Chandra Reddy Layout, Koramangala, Sri Lakshmi Devi Ward, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560095, India",
+          "lat": 12.9381615,
+          "lon": 77.6280491,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 3016052463,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 20.2
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Sony World Koramangala Junctio",
+      "query": "Sony World Koramangala Junctio, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "NGV Rear Gate and Sony World Koramangala Junctio.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Srigandakavalu",
+      "query": "Srigandakavalu, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Ring Road Ullal and Srigandakavalu Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Srinivagilu",
+      "query": "Srinivagilu, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "5 candidates pass; manual review",
+      "pdf_files": [
+        "Srinivagilu and UCO Bank Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Srinivagilu, Ejipura-Iblur Road, Agaram, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560095, India",
+          "lat": 12.9382731,
+          "lon": 77.632838,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 2406537323,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 19.7
+        },
+        {
+          "display_name": "Srinivagilu Main Road, Koramangala 6th Block, Koramangala, Sri Lakshmi Devi Ward, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560095, India",
+          "lat": 12.9401323,
+          "lon": 77.6251401,
+          "class": "highway",
+          "type": "secondary",
+          "osm_type": "way",
+          "osm_id": 1124616640,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 39.5
+        },
+        {
+          "display_name": "Srinivagilu Main Road, Rajendranagar, National Games Village, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560095, India",
+          "lat": 12.9442755,
+          "lon": 77.6208067,
+          "class": "highway",
+          "type": "secondary",
+          "osm_type": "way",
+          "osm_id": 1251954786,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 13.3
+        },
+        {
+          "display_name": "Srinivagilu Main Road, National Games Village, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560095, India",
+          "lat": 12.9412464,
+          "lon": 77.6241624,
+          "class": "highway",
+          "type": "secondary",
+          "osm_type": "way",
+          "osm_id": 1155064213,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 1.4
+        },
+        {
+          "display_name": "Srinivagilu Main Road, ST Bed Layout, Kormangala East, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560095, India",
+          "lat": 12.9369442,
+          "lon": 77.6323781,
+          "class": "highway",
+          "type": "residential",
+          "osm_type": "way",
+          "osm_id": 559414931,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 8.9
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Subbanna",
+      "query": "Subbanna, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "2 candidates pass; manual review",
+      "pdf_files": [
+        "Subbanna and Upparpeth Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Subbanna Layout, Hoodi, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560048, India",
+          "lat": 12.9931185,
+          "lon": 77.7131744,
+          "class": "highway",
+          "type": "residential",
+          "osm_type": "way",
+          "osm_id": 93735892,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 27.8
+        },
+        {
+          "display_name": "Subbanna Garden Main road, Hampi Nagar, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560040, India",
+          "lat": 12.9646743,
+          "lon": 77.5325509,
+          "class": "highway",
+          "type": "tertiary",
+          "osm_type": "way",
+          "osm_id": 38034357,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 0.7
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Subedhar Chatram Road",
+      "query": "Subedhar Chatram Road, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Subedhar Chatram Road and B M Shri CMH and 100.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Swagat Main Road",
+      "query": "Swagat Main Road, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Sagar Appollo and Swagat Main Road Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "TIMKIN",
+      "query": "TIMKIN, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "TIMKIN and Veerasandra Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Tamari Kannan",
+      "query": "Tamari Kannan, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Ramaiah Circle and Tamari Kannan Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Taralabalu Juncti",
+      "query": "Taralabalu Juncti, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "R T Nagar Police Station and Taralabalu Juncti.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Tata Institute Circle Junct",
+      "query": "Tata Institute Circle Junct, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Sadashivanagar and Tata Institute Circle Junct.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Thomas Bakery",
+      "query": "Thomas Bakery, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Thomas Bakery and Tyagi Henagalavarayan Juncti.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Town Hall",
+      "query": "Town Hall, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "2 candidates pass; manual review",
+      "pdf_files": [
+        "Shivaji Talkies and Town Hall Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Town Hall, NR Road, SilverJubilee Park Ward, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560002, India",
+          "lat": 12.9636018,
+          "lon": 77.5844925,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 1568922532,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 26.6
+        },
+        {
+          "display_name": "Town Hall, SJP Road, Ganigarpet, Dharmaraya Swamy Temple Ward, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560002, India",
+          "lat": 12.9639001,
+          "lon": 77.5842677,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 1739362330,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 29.3
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Trinity Circle",
+      "query": "Trinity Circle, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "2 candidates pass; manual review",
+      "pdf_files": [
+        "Trinity Circle and Webbs Circle Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Trinity Circle, Trinity Church Road, Gowthamapura, Agaram, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560007, India",
+          "lat": 12.9707657,
+          "lon": 77.6197262,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 3003967142,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 87.0
+        },
+        {
+          "display_name": "Trinity Circle, Swamy Vivekananda Road, Saraswathipuram, Ulsoor, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560008, India",
+          "lat": 12.9727753,
+          "lon": 77.6205794,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 1635922811,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 41.1
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Tyagi Henagalavarayan Juncti",
+      "query": "Tyagi Henagalavarayan Juncti, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Thomas Bakery and Tyagi Henagalavarayan Juncti.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "UCO Bank",
+      "query": "UCO Bank, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Srinivagilu and UCO Bank Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Ullasappa",
+      "query": "Ullasappa, Bengaluru, Karnataka, India",
+      "status": "accepted",
+      "detail": "one highway candidate with name match within 100 m of the road graph",
+      "pdf_files": [
+        "Ullasappa and Vishweshwaraiah Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Ullasappa Road, KFSC Layout, Kammanahalli, HRBR Layout, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560043, India",
+          "lat": 13.0145722,
+          "lon": 77.636766,
+          "class": "highway",
+          "type": "residential",
+          "osm_type": "way",
+          "osm_id": 168712752,
+          "importance": 0.0534042778667887,
+          "road_node_distance_m": 34.6
+        }
+      ],
+      "accepted": {
+        "display_name": "Ullasappa Road, KFSC Layout, Kammanahalli, HRBR Layout, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560043, India",
+        "lat": 13.0145722,
+        "lon": 77.636766,
+        "class": "highway",
+        "type": "residential",
+        "osm_type": "way",
+        "osm_id": 168712752,
+        "importance": 0.0534042778667887,
+        "road_node_distance_m": 34.6
+      }
+    },
+    {
+      "junction_name": "Ulsoor Gate",
+      "query": "Ulsoor Gate, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Ulsoor Gate and Anand Rao Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Upparpeth",
+      "query": "Upparpeth, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Subbanna and Upparpeth Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Urvashi",
+      "query": "Urvashi, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Siddapura and Urvashi Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Vani Vilas Roads Shan",
+      "query": "Vani Vilas Roads Shan, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "R V Teachers College and Vani Vilas Roads Shan.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Veeranna Palya",
+      "query": "Veeranna Palya, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "2 candidates pass; manual review",
+      "pdf_files": [
+        "Veeranna Palya and Bhadrappa Layout Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Veeranna Palya, Veerannapalya Flyover, Virannapalya, Nagavara, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560045, India",
+          "lat": 13.0421491,
+          "lon": 77.6134706,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 2463086175,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 11.4
+        },
+        {
+          "display_name": "Veeranna Palya, D Group Employees Layout, Mallathahalli, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560091, India",
+          "lat": 12.9749057,
+          "lon": 77.4999832,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 1575610024,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 9.4
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Veerasandra",
+      "query": "Veerasandra, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "TIMKIN and Veerasandra Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Vidyapeeta Circle",
+      "query": "Vidyapeeta Circle, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Vidyapeeta Circle and Yediyur Circle Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Vijayanagar Bus Stand Junctio",
+      "query": "Vijayanagar Bus Stand Junctio, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Shivanahalli and Vijayanagar Bus Stand Junctio.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Vijipura Cross",
+      "query": "Vijipura Cross, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Vijipura Cross and Devanahalli Cross Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Vinayaka",
+      "query": "Vinayaka, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Vinayaka and Coles Park Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Vishweshwaraiah",
+      "query": "Vishweshwaraiah, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Ullasappa and Vishweshwaraiah Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Webbs Circle",
+      "query": "Webbs Circle, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Trinity Circle and Webbs Circle Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Wilson Garden",
+      "query": "Wilson Garden, Bengaluru, Karnataka, India",
+      "status": "accepted",
+      "detail": "one highway candidate with name match within 100 m of the road graph",
+      "pdf_files": [
+        "Wilson Garden and Amritahalli Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Wilson Garden Police Station, Siddaiah Road, Vinayaka Nagara, Shanti Nagar, Hombegowda Nagara, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560027, India",
+          "lat": 12.9513296,
+          "lon": 77.5952172,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 6019408109,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 6.7
+        }
+      ],
+      "accepted": {
+        "display_name": "Wilson Garden Police Station, Siddaiah Road, Vinayaka Nagara, Shanti Nagar, Hombegowda Nagara, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560027, India",
+        "lat": 12.9513296,
+        "lon": 77.5952172,
+        "class": "highway",
+        "type": "bus_stop",
+        "osm_type": "node",
+        "osm_id": 6019408109,
+        "importance": 7.094453345536e-05,
+        "road_node_distance_m": 6.7
+      }
+    },
+    {
+      "junction_name": "Wipro",
+      "query": "Wipro, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Wipro and Hennur Road Davis Road Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Yamlur",
+      "query": "Yamlur, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Marathalli Bridge and Yamlur Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Yediyur Circle",
+      "query": "Yediyur Circle, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Vidyapeeta Circle and Yediyur Circle Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    },
+    {
+      "junction_name": "Yelahanka Circle",
+      "query": "Yelahanka Circle, Bengaluru, Karnataka, India",
+      "status": "ambiguous",
+      "detail": "3 candidates pass; manual review",
+      "pdf_files": [
+        "Kogilu Cross and Yelahanka Circle Junctions.pdf"
+      ],
+      "candidates": [
+        {
+          "display_name": "Yelahanka Santhe Circle, Railway Station Road, Gandhinagar, Yelahanka, Yelahanka Old Town, Bengaluru North City Corporation, Bengaluru, Yelahanka taluku, Bengaluru Urban, Karnataka, 560064, India",
+          "lat": 13.0991767,
+          "lon": 77.5971235,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 7106084406,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 16.6
+        },
+        {
+          "display_name": "Yelahanka Santhe Circle, Bhagyada Bagilu Road, Gandhinagar, Yelahanka, Yelahanka Old Town, Bengaluru North City Corporation, Bengaluru, Yelahanka taluku, Bengaluru Urban, Karnataka, 560064, India",
+          "lat": 13.0997554,
+          "lon": 77.5976114,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 11513976834,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 46.5
+        },
+        {
+          "display_name": "Yelahanka Police Station, Yelahanka Road, Nyayanga Badavane, Bengaluru North City Corporation, Bengaluru, Yelahanka taluku, Bengaluru Urban, Karnataka, 560065, India",
+          "lat": 13.0947687,
+          "lon": 77.5944354,
+          "class": "highway",
+          "type": "bus_stop",
+          "osm_type": "node",
+          "osm_id": 2451333056,
+          "importance": 7.094453345536e-05,
+          "road_node_distance_m": 26.4
+        }
+      ],
+      "accepted": null
+    },
+    {
+      "junction_name": "Yellahanka Bypass",
+      "query": "Yellahanka Bypass, Bengaluru, Karnataka, India",
+      "status": "unresolved",
+      "detail": "no highway candidate with name match near the road graph",
+      "pdf_files": [
+        "Yellahanka Bypass and BEL Circle Junctions.pdf"
+      ],
+      "candidates": [],
+      "accepted": null
+    }
+  ]
+}

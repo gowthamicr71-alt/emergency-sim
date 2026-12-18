@@ -1,0 +1,70 @@
+VIJIPURA CROSS-DEVANAHALLI CROSS JUNCTION, DEVANAHALLI POLICE STATION - FIXED
+
+                AIRPORT RD X VIJIPURA RD                                   TIMINGS DATA                                                                                                                                                                                                                               CYCLE
+                                                                                                                                                                                                                                                                                                                       TIME
+                                                                                                      PHASE
+                                                                                                                                                                                                                                                                                                                       120
+                               ROAD                                 FROM       1  2                          3                                                                                                                                                                                         4
+
+                                               A     NANDI / RANI          RL S                              L
+
+                                                     CROSS
+
+                                               B     DEVANAHALLI                  RL S                                                                                                                                                                                                                 L
+
+                      DATA
+
+                                               C     VIJIPURA                        L               RL S
+
+                                               D     DODDABALAPURA             L                                                                                                                                                                                                        RL S
+
+                                                     CROSS JN
+
+                TIMINGS 07:00                                       23:00     35  35                 25                                                                                                                                                                                                25
+
+                                                  A  FROM NANDI /
+                                                        RANI CROSS
+
+                                                                                                                                                                                                                                                   B                                    FROM INFOSYS
+
+          FROM                                                             C
+DODDABALLAPURA                                                             FROM VIJIPURA
+
+      CROSS JN
+
+        D
+
+                                                                                                                                                                                                                                                                                                                                    C
+                                                                                                                                                                                                                                                                                                                             FROM WIPRO
+
+                               FROM            B                                                                                                                                                                                                                                        FROM
+                                  DEVANAHALLI                                                                                                                                                                                                                                              ELECTRONIC
+                                                                                                                                                                                                                                                                                     A
+                                                                                                                                                                                                                                                                                               CITY
+
+                                                                                  TIMINGS DATA                                                                                                                                                                                                                        CYCLE
+                                                                                                                                                                                                                                                                                                                       TIME
+                                                                                                PHASE
+                                                                                                                                                                                                                                                                                                                       88
+                          ROAD FROM                                        1      2                          3                                                                                                                                                                                             4           88
+
+                            A ELECTRONICS                                  RL S                                                                                                                                                                                                                        EXCLUSIVE
+                                                                                               RL S                                                                                                                                                                                                       PEDESTRIAN
+                                       CITY
+
+                DATA        B                     INFOSYS
+
+                            C                     WIPRO                                              RL S
+
+                          08:00                      11:30                 40     20                 20                                                                                                                                                                                                08
+
+                TIMINGS 11:30                        16:00                        BLINKING MODE
+
+                          16:00                      20:00                 25     30                 25                                                                                                                                                                                                08
+
+                SATURDAY  00:00                      24:00                        BLINKING MODE
+                & SUNDAY
+
+                            BHEL JUNCTION, ELECTRONIC CITY POLICE STATION - FIXED
+                                                                             54
+

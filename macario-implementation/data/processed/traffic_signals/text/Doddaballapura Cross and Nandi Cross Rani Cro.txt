@@ -1,0 +1,84 @@
+DODDABALLAPURA CROSS (VIJIPURA CROSS & BYPASS-DODDABALLAPURA) JUNCTION, DEVANAHALLI POLICE STATION - FIXED
+
+                    DODDABALLAPUR RD X                                       TIMINGS DATA                                                                                                                                             CYCLE
+                    VIJAYAPURA RD                                                                                                                                                                                                       TIME
+                                                                                                 PHASE
+                            ROAD FROM                                                                                                                                                                                   4
+                                                                         1                        2                                                                                                3
+
+                    A                   NANDI / RANI                 RL S                                                                                                                                               L
+
+                                        CROSS
+
+                    B                   DODDABALAPURA                                          RL S                                                                                                L
+
+                                        ROAD
+
+DATA
+
+                    C                   NANDI / RANI                     L                                                                                                                     RL S
+
+                                        SROSS
+
+                    D     BANGALORE                                                               L                                                                                                               RL S
+
+TIMINGS 07:00                           23:00                            15                       15                                                                                              30                    30         90
+
+                                        FROM NANDI / RANI  C
+                                           CROSS
+
+DO                                                                                                                                                                                          F N R ANDOM                                                                                                                                                                              D
+   DD FR                                                                                                                                                                                           I HILLS                                                                                                                                                                                                        A FROM BIAL
+      ABA OL M                                                                                                                                                                                                                                                                                                                                                         DEFROM
+           LAPU B                                                                                                                                                                                                                                                                                                                                                           VANAH
+                 R                                                                                                                                                                                                                                                                                                                                                               ALLI
+
+                                                                                    IJAYAPURA                 B                                                                                                F
+                                                                            OM V OSS                                                                                                                     E
+                                                                                                  FROM
+                                                                                    R             HYDERABAD
+                                                                         FR C
+
+                                                                           A
+
+                                                                                                                                                                                           C
+
+                          D
+                          FROM
+                             BANGALORE
+
+                                                                         TIMINGS DATA                                                                                                                                       CYCLE
+                                                                                                                                                                                                                             TIME
+                                                                                                  PHASE
+                                                                                                                                                                                                                             091
+                          ROAD FROM                                  1       2                                   3                                                                             4         5                   121
+                                                                                                                                                                                                                             091
+                          A             BIAL                             S                     S                                                                                            S                                121
+                                                                                                                                                                                                                             091
+                          B             HYDERABAD                 R      S                     S                                                                                                      S                      091
+
+                          C             NANDI HILLS                  L                            RL                                                                                                     EXCLUSIVE
+                                                                                                                                                                                                            PEDESTRIAN
+                    DATA
+
+                          D             DEVANAHALLI                                                                                                                                            RL
+
+                          E             BIAL                                 LS                                  L                                                                             LS
+
+                          F             HYDERABAD                    LS      LS                       LS                                                                                       L
+
+                          07:00                            08:00     10      35                       15                                                                                       25        06
+
+                          08:00                            11:00     15      45                       20                                                                                       35        06
+
+                    TIMINGS 11:00                          17:00     10      35                       15                                                                                       25        06
+
+                          17:00                            20:30     15      45                       20                                                                                       35        06
+
+                          20:30                            22:00     10      35                       15                                                                                       25        06
+
+                    SUNDAY 07:00                           22:00     10      35                       15                                                                                       25        06
+
+                    NANDI CROSS (RANI CROSS) JUNCTION, DEVANAHALLI POLICE STATION - FIXED
+                                                                                     53
+

@@ -1,0 +1,84 @@
+                 VIDTAPETTA CIRCLE JUNCTION, BASAVANAGUDI POLICE STATION - FIXED
+
+                                                                                       TIMINGS DATA                                                               CYCLE
+                                                                                                                                                                   TIME
+                                                                                                        PHASE
+                                                                                                                                                 4
+                       ROAD FROM                                        1                     2                      3
+
+                       A HANUMANTHNAGAR                                                S                                       EXCLUSIVE
+                                                                                                                                  PEDESTRIAN
+                       B                 THYGRAJNAGAR                   P                 RL S                       P
+
+                 DATA
+
+                       C                 KATRIGUPPE                     LS                                           L
+
+                       D SHANKARNAG                                                                   RL
+
+                                  CIRCLE
+
+                       07:00                                 11:00      50                    30                     30        10                                 120
+
+                 TIMINGS 11:00                               16:00      40                    25                     40        10                                 115
+
+                       16:00                                 22:00      75                    50                     50                       10                  185
+
+                 SUNDAY 07:30                                22:00      40                    25                     40        10                                 115
+
+                               B         FROM                                                                                                     FROM SOUTH END
+                                            THYAGARAJANAGAR                                                                                          CIRCLE
+                           TREE
+        FROM A                                                                                                                                                    D
+                       D
+HANUMANTHANAGAR                                                                                                                                                                                               A
+                                                                                                                                                                                                                         FROM
+                                                                    C FROM KATRIGUPPE             FROM KRISHNA
+                                                                                                     RAO PARK                                                                                                            BANASHANKARI
+
+                                                                                                                  B
+
+                       FROM
+                          SHANKARNAG
+
+                              CIRCLE
+
+                                                                                                                             FROM BHARATHI    C
+                                                                                                                                NURSING HOME
+
+                                                                                          TIMINGS DATA                                                            CYCLE
+                                                                                                                                                                   TIME
+                                                                                                         PHASE
+                                                                                                                                                                  090
+                       ROAD FROM                                    1                     2       3                      4                           5            140
+                                                                                                                                                                  125
+                                      A  BANASHANKARI R L S                               LS      L                                                               140
+                                                                                                                                                                  090
+                                      B  KRISHNA RAO                                      LS                             L                        EXCLUSIVE       090
+                                                                                                                                                     PEDESTRIAN
+                                         PARK
+
+                 DATA                 C BHARATHI
+
+                                                 NURSING HOME JN                                  RL S
+
+                                      D  SOUTH END                  L                                                    RL S
+
+                                         CIRCLE
+
+                       07:00                                 08:30  30                    20      20                     15                       5
+
+                       08:30                                 12:00  45                    30      30                     30                       5
+
+                 TIMINGS 12:00                               16:00  30                    30      30                     30                       5
+
+                       16:00                                 20:30  45                    30      30                     30                       5
+
+                       20:30                                 23:00  30                    20      20                     15                       5
+
+                 SUNDAY 07:30                                22:30  30                    20      20                     15                       5
+
+                 YEDIYUR CIRCLE JUNCTION, BASAVANAGUDI POLICE STATION - FIXED
+
+                                                                                          36
+

@@ -1,0 +1,105 @@
+{
+  "data_source": "ryan-engine",
+  "rates": {
+    "6.0": {
+      "strategies": {
+        "naive": {
+          "runs": 8,
+          "incidents_reported": 385,
+          "incidents_answered": 385,
+          "unanswered_share": 0.0,
+          "avg_response_min": 15.234,
+          "p90_response_min": 24.423,
+          "within_8_min_share": 0.1818,
+          "avg_queue_wait_min": 0.65,
+          "eta_mae_s": null,
+          "travel_utilisation": 0.0782,
+          "run_mean_response_min_ci95": {
+            "n": 8,
+            "mean": 15.234804404093154,
+            "sd": 1.3511018246369415,
+            "ci_low": 14.105255011444594,
+            "ci_high": 16.364353796741714
+          }
+        },
+        "smart": {
+          "runs": 8,
+          "incidents_reported": 385,
+          "incidents_answered": 385,
+          "unanswered_share": 0.0,
+          "avg_response_min": 15.323,
+          "p90_response_min": 24.455,
+          "within_8_min_share": 0.1792,
+          "avg_queue_wait_min": 0.705,
+          "eta_mae_s": 20.287,
+          "travel_utilisation": 0.0781,
+          "run_mean_response_min_ci95": {
+            "n": 8,
+            "mean": 15.308775648228963,
+            "sd": 1.5497010587035644,
+            "ci_low": 14.01319314088107,
+            "ci_high": 16.604358155576854
+          }
+        }
+      },
+      "paired_naive_minus_smart_mean_response_min": {
+        "n_seeds": 8,
+        "mean_difference": -0.07397124413580669,
+        "ci95_low": -0.2658706028833858,
+        "ci95_high": 0.11792811461177244,
+        "p_value": 0.39234475051250767
+      },
+      "scenario": "operational (all runs drained)"
+    },
+    "25.0": {
+      "strategies": {
+        "naive": {
+          "runs": 8,
+          "incidents_reported": 1534,
+          "incidents_answered": 1253,
+          "unanswered_share": 0.1832,
+          "avg_response_min": 216.822,
+          "p90_response_min": 408.371,
+          "within_8_min_share": 0.0112,
+          "avg_queue_wait_min": 200.532,
+          "eta_mae_s": null,
+          "travel_utilisation": 0.1687,
+          "run_mean_response_min_ci95": {
+            "n": 8,
+            "mean": 216.71867242029373,
+            "sd": 23.372849464490866,
+            "ci_low": 197.17848126987758,
+            "ci_high": 236.25886357070988
+          }
+        },
+        "smart": {
+          "runs": 8,
+          "incidents_reported": 1534,
+          "incidents_answered": 1263,
+          "unanswered_share": 0.1767,
+          "avg_response_min": 215.411,
+          "p90_response_min": 409.388,
+          "within_8_min_share": 0.0119,
+          "avg_queue_wait_min": 199.168,
+          "eta_mae_s": 20.995,
+          "travel_utilisation": 0.1696,
+          "run_mean_response_min_ci95": {
+            "n": 8,
+            "mean": 215.10995917747726,
+            "sd": 27.83991369485267,
+            "ci_low": 191.83520887221493,
+            "ci_high": 238.3847094827396
+          }
+        }
+      },
+      "paired_naive_minus_smart_mean_response_min": {
+        "n_seeds": 8,
+        "mean_difference": 1.6087132428164743,
+        "ci95_low": -2.801041052584523,
+        "ci95_high": 6.018467538217472,
+        "p_value": 0.4169107563179277
+      },
+      "scenario": "overload stress test (runs did not drain; response reflects answered incidents only)"
+    }
+  }
+}

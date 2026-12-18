@@ -1,0 +1,84 @@
+                PALMGROOVE JUNCTION, ASHOK NAGAR POLICE STATION - FIXED
+
+                                                                  TIMINGS DATA
+
+                             PALMGROOVE RD X VICTORIA RD                            PHASE                                    CYCLE
+                                                                                                                              TIME
+                                                   ROAD FROM                  1                            2
+                                                                                                                              75
+                                                   A      INDIA GARAGE        LS                                              85
+                                                                                                                              75
+                             DATA                  B      HOSMAT                                        R                 S   85
+                                                                                                                              75
+                                                   C      AMBEDKAR STREET                                  L                  75
+
+                                                   07:00        08:00         60                           15
+
+                                                   08:00        11:00         70                           15
+
+                             TIMINGS 11:00                      17:00         60                           15
+
+                                                   17:00        20:30         70                           15
+
+                                                   20:30        23:00         60                           15
+
+                             SUNDAY 07:30                       22:30         60                           15
+
+                             FROM
+                                AMDEDKAR
+
+                                    STREET
+                             C                                                                                                                                                                                                                     FROM SHOOLEY
+                                                                                                                                                                                                                                                  A   CIRCLE
+
+             A                                                   TWDS
+                                                          D'SOUZA CIRCLE
+FROM INDIA
+  GARAGE                                                                          CASH T P WDS
+                                                                                           HARM
+                                                                                                   ACY
+
+                                                                                                                                                                                                                                                                  C
+
+                                                                                                                                                                                                                                                                         FROM
+                                                                                                                                                                                                                                                                 SHANTINAGAR JN
+
+                FROM HOSMAT  B                                                                                                                                                                                          FROM RRMR
+                   HOSPITAL                                                                                                                                                                                          B     ROAD
+
+                                                                TIMINGS DATA
+
+                RICHMOND RD X RRMR ROAD JN                                    PHASE                                     CYCLE
+                                                                                                                         TIME
+                            ROAD FROM                                     1      2
+                                                                                                           3
+
+                                            A SHOOLEY CIRCLE R L S                                         EXCLUSIVE
+                                                                                                              PEDESTRIAN
+                DATA                        B      RRMR ROAD                  RL
+
+                                            C      SHANTINAGAR                   L
+
+                                            07:00     08:00               60  40                           10                110
+
+                                            08:00     12:00               90  60                           10                160
+
+                TIMINGS 12:00                         16:00               70  50                           10                130
+
+                                            16:00     21:00               90  70                           10                180
+
+                                            21:00     23:00               60  40                           10                110
+
+                                            07:00     09:00               60  40                           10                110
+
+                                            09:00     12:00               90  60                           10                160
+
+                SUNDAY 12:00                          16:00               70  50                           10                130
+
+                                            16:00     21:00               90  60                           10                170
+
+                                            21:00     23:00               60  40                           10                110
+
+                RICHMOND CIRCLE JUNCTION, ASHOK NAGAR POLICE STATION - VAC
+                                                                        19
+

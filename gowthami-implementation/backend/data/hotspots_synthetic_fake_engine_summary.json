@@ -1,0 +1,5 @@
+{
+  "status": "skipped",
+  "reason": "only 1 completed incidents; need 10",
+  "data_source": "synthetic-fake-engine"
+}

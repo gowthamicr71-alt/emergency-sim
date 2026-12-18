@@ -1,0 +1,66 @@
+{
+  "layer": "construction",
+  "policy": "News items are shown as reported. None has verified coordinates, so none is drawn on the map as a located site and none changes routing. Simulated zones are listed separately and must be labelled SIMULATED.",
+  "routing_effect": "none for every item below",
+  "located_sites": [],
+  "news_items_unlocated": [
+    {
+      "id": "news-01",
+      "title": "Ballari Road elevated corridor (airport route)",
+      "reported_period": "construction from 6 Nov 2026, about 18 months; goods vehicles restricted",
+      "source": "Bengaluru Traffic Police advisory as reported by Angel One",
+      "source_url": "https://www.angelone.in/news/economy/bengaluru-airport-road-faces-18-months-of-traffic-restrictions-from-november-6-2026",
+      "status_as_reported": "planned start",
+      "status_verified": false,
+      "location": "unlocated (Ballari Road corridor; no coordinates)"
+    },
+    {
+      "id": "news-02",
+      "title": "Majestic-Malleswaram road closure for white-topping",
+      "reported_period": "January 2026, about three months",
+      "source": "Asianet Newsable",
+      "source_url": "https://newsable.asianetnews.com/amp/karnataka-news/bengaluru-traffic-majestic-malleswaram-road-closure-bbmp-white-topping-articleshow-dbho7le",
+      "status_as_reported": "closure reported",
+      "status_verified": false,
+      "location": "unlocated (Majestic to Malleswaram; no coordinates)"
+    },
+    {
+      "id": "news-03",
+      "title": "Marathahalli bridge closure for metro construction",
+      "reported_period": "27 to 29 March 2026, three days",
+      "source": "Bengaluru traffic police, as reported by Oneindia",
+      "source_url": "https://www.oneindia.com/bengaluru/hal-to-whitefield-travel-hit-marathahalli-bridge-closed-for-3-days-in-bengaluru-011-8038975.html",
+      "status_as_reported": "closure reported; now past",
+      "status_verified": false,
+      "location": "unlocated (Marathahalli bridge; no coordinates)"
+    },
+    {
+      "id": "news-04",
+      "title": "Bannerghatta Road temporary repairs",
+      "reported_period": "April 2026",
+      "source": "Deccan Herald",
+      "source_url": "https://www.deccanherald.com/india/karnataka/bengaluru/bengalurus-bannerghatta-road-to-get-temporary-repairs-full-overhaul-on-cards-3961300",
+      "status_as_reported": "temporary resurfacing promised",
+      "status_verified": false,
+      "location": "unlocated (Bannerghatta Road; no coordinates)"
+    },
+    {
+      "id": "news-05",
+      "title": "MG Road to Fraser Town corridor partial closure",
+      "reported_period": "mid-June to mid-July 2026, about one month",
+      "source": "Tradebrains",
+      "source_url": "https://tradebrains.in/money/bengaluru-traffic-alert-mg-road-fraser-town-corridor-partially-closed-for-a-month-check-alternative-routes/",
+      "status_as_reported": "partial closure reported; now past",
+      "status_verified": false,
+      "location": "unlocated (MG Road to Fraser Town corridor; no coordinates)"
+    }
+  ],
+  "simulated_zones": [],
+  "simulated_zone_schema": {
+    "label": "SIMULATED",
+    "required": ["id", "name", "source_news_id", "source_date", "lat", "lon", "radius_m", "factor"],
+    "note": "Add an entry only with explicit coordinates chosen by the team. Applying it calls Ryan's TrafficModel.add_jam on the nearest road, which changes routing costs. It is never presented as a confirmed site."
+  },
+  "searched_at": "2026-12-06",
+  "caveat": "Found by one web search on 2026-12-06. Not a complete list, and current status is not verified against official sources."
+}

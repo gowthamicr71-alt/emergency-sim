@@ -1,0 +1,79 @@
+BYAPPANAHALLI JUNCTION (SURANJANDAS & OM ROAD), INDIRANAGAR POLICE STATION - FIXED
+
+                                                                                                                                                                                                                                TIMINGS DATA                                                                                                 CYCLE
+                                                                                                                                                                                                                                                                                                                                              TIME
+                                                                                                                                                                                                                                                         PHASE
+                                                                                                                                                                                                                                                                                                                              5
+                                                  ROAD FROM                                                                                                                                                                 1          2              3             4
+
+                                                     A   ULSOOR         R                                                                                                                                                       S          S
+
+                                                     B   NGEF                                                                                                                                                                          LS          L                LS
+
+                                                     C   CV RAMANNAGAR                                                                                                                                                      L                      RL                   EXCLUSIVE
+                                                                                                                                                                                                                            LS                                             PEDESTRIAN
+                                   DATA
+
+                                                     D   ULSOOR                                                                                                                                                                        LS          LS
+
+                                                     E   NGEF                                                                                                                                                                              S                S
+
+                                                     F   BYAPPANAHALLI                                                                                                                                                                                          RL
+
+                                                  07:00        08:00                                                                                                                                                        30         60          30               30  10                                                              160
+
+                                                  08:00  11:00                                                                                                                                                              40         70          35               45  10                                                              200
+
+                                   TIMINGS 11:00               17:00                                                                                                                                                        30         60          30               30  10                                                              160
+
+                                                  17:00        20:30                                                                                                                                                        40         70          35               45  10                                                              200
+
+                                                  20:30        22:00                                                                                                                                                        30         60          30               30  10                                                              160
+
+                                   SUNDAY 07:00                22:00                                                                                                                                                        30         60          30               30  10                                                              160
+
+                                 BYAPP FROM N                                                                                                                                                                                                            A
+                                      ANA EH W
+                                          ALLI                                                                                                                                                                                                 FROM OLD
+                                                                                                                                                                                                            RAMAFROM C
+                                                                                                                                                                                                                  N NA V GC                    MADRAS ROAD
+                                                                                                                                                                                                                      AR
+              E                                B                                                                                                                                                                                    A FROM ULSOOR                                                                                                                             FROM JB
+FROM NGEF                                D                                                                                                                                                                                                                                                                                                                              B NAGAR
+                                                                                                                                                                                                                                                                                                                           C
+                                F                                                                                                                                                                                                                                                                                                                   CMH HOSPITAL
+
+                                                                                                                                                                                                                                                                                                                              FROM CMH
+                                                                                                                                                                                                                                                                                                                                 ROAD
+
+                                                                                                                                                                                                                                    TIMINGS DATA
+
+                                   J.B.NAGAR X CMH RD (ADE GATE)                                                                                                                                                                                   PHASE                                                                                   CYCLE
+                                                                                                                                                                                                                                                                                                                                             TIME
+                                         ROAD FROM                                                                                                                                                                              1              2                3
+                                                                                                                                                                                                                                                                                                                              4
+
+                                                  A      OLD MADRAS        R                                                                                                                                                        S              S                    EXCLUSIVE
+                                                                                                                                                                                                                                                                           PEDESTRIAN
+                                                         ROAD
+
+                                   DATA           B      JB NAGAR                                                                                                                                                                              LS               L
+
+                                                  C      CMH ROAD                                                                                                                                                               L                           RL
+
+                                                  07:00  08:00                                                                                                                                                                  20             35               20      10                                                              85
+                                                  08:00  11:00
+                                   TIMINGS 11:00         16:00                                                                                                                                                                  30             50               25      10                                                              105
+                                                  16:00  21:00
+                                                  21:00  23:00                                                                                                                                                                  25             40               20      10                                                              95
+                                   SUNDAY 07:30          22:30
+                                                                                                                                                                                                                                30             60               25      10                                                              125
+
+                                                                                                                                                                                                                                20             30               15      05                                                              70
+
+                                                                                                                                                                                                                                20             35               20      07                                                              82
+
+CMH ROAD & INDIRANAGAR 80 FT. ROAD JUNCTION (13TH MN. & 80 FT), INDIRANAGAR POLICE STATION - FIXED
+
+                                                                                                                                                                                                                                           67
+

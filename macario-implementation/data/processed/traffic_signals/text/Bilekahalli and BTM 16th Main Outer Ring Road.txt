@@ -1,0 +1,88 @@
+                      BILEKAHALLI JUNCTION, MICO LAYOUT POLICE STATION - FIXED
+
+                                                           TIMINGS DATA
+
+                      BANNERUGHATTA RD X BILEKALLI RD                         PHASE                                                                                             CYCLE
+                                                                                                                                                                                 TIME
+                                   ROAD FROM
+                                                       1            2         3            4
+
+                                A      AREKERE GATE R      S               S
+                                       FROM BILEKALLI
+                      DATA      B      G.D.MARA                     LS        L
+                                                                                                                                     EXCLUSIVE
+                                C                                                                                                        PEDESTRIANBILEKALLILRL
+
+                                07:00  08:00           10           60        25           10                                                                                      105
+                                                                                                                                                                                   195
+                                08:00  10:30           15       120           50           10                                                                                      160
+                                                                                                                                                                                   185
+                      TIMINGS 10:30    17:00           10       100           40           10                                                                                      085
+                                                                                                                                                                                   105
+                                17:00  21:00           15       120           40           10                                                                                      195
+                                                                                                                                                                                195 (150)
+                                21:00  23:00           10           40        25           10                                                                                      185
+                                                                                                                                                                                   085
+                                07:00  08:00           10           60        25           10
+
+                                08:00  10:30           15       120           50           10
+
+                      SATURDAY
+
+                      &         10:30  17:00           10       130 (90)      45 (40)      10
+
+                      SUNDAY
+
+                                17:00  21:00           15       120           40           10
+
+                                21:00  23:00           10           40        25           10
+
+                                       C                                                                                                                                                                                           FROM SILK
+                                                                                                                                                                                                                             D  BOARD
+
+FROM G.D.MARA                                                                                                                FROM                                                                                                                                   FROM 16TH
+                                                                                                                        TAVAREKERE                                                                                                                                       MAIN
+      B
+                                                                                                                          A                                                                                                                                  B
+
+                                                          FROM A
+
+                                                       AREKERE JN
+                                                                                                                                                                             C
+                                                                                                                                        FROM JAYADEVA
+                                                                                                                                    HOSPITAL
+
+                                                                                                                    SERVICE ROAD
+
+                                                                                     ADVAITHA PETROL
+                                                                                  BUNK
+
+100 FT RING ROAD X 16TH MAIN ROAD                      TIMINGS DATA                                                                                                                                                                                          CYCLE
+                                                                                                                                                                                                                                                              TIME
+                                                                      PHASE
+
+               ROAD FROM               1               2                3         4                                                                  5                                                                                        6
+
+               A      TAVAREKERE       RL S                             L
+
+                B     16TH MAIN                        RL S                                                                                          L                                                                                        EXCLUSIVE
+DATA                                                                                                                                                                                                                                             PEDESTRIAN
+                       JAYADEVA           L                                       L SRL S
+                C     HOSPITAL
+                                       25 (20)
+               D      SILK BOARD       30 (25)            L     RL S                 LS
+
+               07:00      08:00           25           25 (20)       15             25                                                                 15                                                                                     10 (8)         115 (103)
+                          10:30        45 (35)         50 (40)    25 (20)            25                                                              35 (25)                                                                                  10 (8)         175 (143)
+TIMINGS        08:00      17:00        25 (15)                                       25                                                                                                                                                       10 (8)         125 (123)
+               10:30      21:30                           25         15           50 (45)                                                               25                                                                                    10 (8)         210 (163)
+WEEKDAYS /     17:00      23:00                        35 (25)    25 (20)            50                                                              45 (30)                                                                                  10 (6)         140 (086)
+(SATURDAY                                              25 (15)
+ & SUNDAY)                                                           15                                                                                15
+
+               21:30
+
+               BTM 16TH MAIN - ORR JUNCTION, MICO LAYOUT POLICE STATION - FIXED
+
+                                                                99
+

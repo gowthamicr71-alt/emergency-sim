@@ -1,0 +1,70 @@
+                  MODI HOSPITAL JUNCTION, VIJAYA NAGAR POLICE STATION - FIXED
+
+                                                                TIMINGS DATA                                                                                                                                                                                 CYCLE
+                                                                                                                                                                                                                                                              TIME
+                                                                               PHASE
+                                                                                                                                                                                                                                                              125
+                  ROAD FROM                               1        2                                                 3       4                               5                                                                                6               175
+                                                                                                                                                                                                                                                              125
+                  A      NAVRANG                          RL S                                                       LS      L                                                                                                                                175
+                                                                                                                                                                                                                                                              108
+                  B      SHANKAR MUTT                           RL S                                                 LS                                      L                                                                                EXCLUSIVE       125
+                                                                                                                                                                                                                                                 PEDESTRIAN
+DATA
+
+                  C MANJUNATH NAGAR                                L                                                         RL S
+
+                  D      NANDINI LAYOUT                   L                                                                                              RL S
+
+                  07:00              08:00                15       15                                                40      25                              20                                                                               10
+
+                  08:00              11:00                20       25                                                60      30                              25                                                                               15
+
+TIMINGS 11:00                        16:00                15       15                                                40      25                              20                                                                               10
+
+                  16:00              20:30                25       20                                                60      30                              25                                                                               15
+
+                  20:30              23:00                15       15                                                40      15                              15                                                                               08
+
+SUNDAY 07:00                         22:30                15       15                                                40      25                              20                                                                               10
+
+                                            FROM SHANKAR
+                                               MUTT
+
+FROM MANJUNATH                              B                                                                                              SERVICE ROAD                                                                                                        SERVICE ROAD
+       NAGAR                                                                                                             FROM ISKON
+                                                                    MODI HOSPITAL                                                                                                                                                                                            FROM
+               C                                                                                                                       A                                                                                                                                VIJAYNAGAR
+                                                                                                    FROM NANDINI
+                                                                                                                                          SERVICE ROAD                                                                                                                                   B
+                                                                                D LAYOUT                                                                                                                                                                     SERVICE ROAD
+
+                         FROMA                                                                                                                                                                                          FROM
+                            NAVRANG                                                                                                                                                                                  C      BASVESHWARANAGAR
+
+                                                                                                                  TIMINGS DATA
+
+                                                                                                                             PHASE                                                                                                                            CYCLE
+                                                                                                                                                                                                                                                               TIME
+                         ROAD FROM                                     1                                                 2                               3
+                                                                                                                                                                                                                                                 4
+
+                                     A      ISKON               R                                                 S          S                                                                                                                EXCLUSIVE
+                                                                                                                                                                                                                                                 PEDESTRIAN
+                  DATA               B      VIJAYNAGAR                                                                   LS                              L
+
+                         C                  BASVESHWARA                L                                                         RL
+                                            NAGAR
+                                07:00                                  20                                                25                              20                                                                                   7              72
+                                08:00             08:00
+                  TIMINGS 12:00                  12:00                 25                                                30                              25                                                                                   8              88
+                                16:00            16:00
+                                21:00             21:00                20                                                25                              20                                                                                   7              72
+                                                  23:00
+                                                                       25                                                35                              25                                                                                   8              93
+
+                                                                       20                                                30                              20                                                                                   5              75
+
+                  NATIONAL SCHOOL JUNCTION, VIJAYA NAGAR POLICE STATION - VAC
+                                                                       140
+

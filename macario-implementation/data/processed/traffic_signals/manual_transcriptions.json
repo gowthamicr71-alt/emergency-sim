@@ -1,0 +1,110 @@
+{
+  "description": "Timing tables read visually from PDFs that have no extractable text (pdftotext returned nothing). Each entry is a single-reviewer visual transcription: one reader (the project assistant) read the page image, and no independent second reader has checked it. Not OCR. No coordinates. Each row was checked only against the printed cycle time (green + exclusive pedestrian = cycle).",
+  "documents": [
+    {
+      "file": "Doddanekund Junction.pdf",
+      "page": 1,
+      "junction_name": "Doddanekund Junction (Doddanekundi X Ring Road)",
+      "police_area": "KR Puram Traffic Police Station limits",
+      "extraction_method": "single_reviewer_visual_transcription",
+      "extraction_confidence": "medium",
+      "phase_movements": {
+        "1": ["A right", "A left", "A straight"],
+        "2": ["B right", "B left", "B straight"],
+        "3": ["C right", "C left", "C straight"],
+        "4": ["C straight", "D straight"],
+        "5": ["D right", "D left", "D straight"]
+      },
+      "exclusive_pedestrian_column": "phase 5 column",
+      "timings": [
+        {"time_from": "06:00", "time_to": "11:00", "day_type": "unspecified", "green_s": [30, 30, 45, 60, 25], "exclusive_pedestrian_s": 10, "cycle_s": 200, "sum_check": "ok"},
+        {"time_from": "11:00", "time_to": "16:00", "day_type": "unspecified", "green_s": [25, 25, 25, 50, 20], "exclusive_pedestrian_s": 10, "cycle_s": 155, "sum_check": "ok"},
+        {"time_from": "16:00", "time_to": "20:30", "day_type": "unspecified", "green_s": [30, 30, 45, 60, 25], "exclusive_pedestrian_s": 10, "cycle_s": 200, "sum_check": "ok"},
+        {"time_from": "20:30", "time_to": "22:00", "day_type": "unspecified", "green_s": [25, 25, 25, 50, 20], "exclusive_pedestrian_s": 10, "cycle_s": 155, "sum_check": "ok"}
+      ],
+      "drawing_metadata": {"issuer": "Bharat Electronics Limited", "drawn_date": "2011-04-18", "issue": "P2"},
+      "geographic_coordinates": null,
+      "notes": "The table does not state which days it applies to, so day_type is unspecified. Phase numbers and green values follow the printed columns."
+    },
+    {
+      "file": "CMH Roads Double Road Junction.pdf",
+      "page": 1,
+      "junction_name": "CMH Rd - Double Rd Junction",
+      "police_area": "Indiranagar Traffic Police Station",
+      "extraction_method": "single_reviewer_visual_transcription",
+      "extraction_confidence": "medium",
+      "phase_movements": "not transcribed: the column alignment of the movement marks (R/L/S) is too small to read reliably at this resolution",
+      "exclusive_pedestrian_column": "phase 5 column",
+      "timings": [
+        {"time_from": "07:30", "time_to": "09:00", "day_type": "unspecified", "green_s": [20, 25, 35, 30], "exclusive_pedestrian_s": 10, "cycle_s": 120, "sum_check": "ok"},
+        {"time_from": "09:00", "time_to": "11:00", "day_type": "unspecified", "green_s": [25, 30, 50, 45], "exclusive_pedestrian_s": 10, "cycle_s": 160, "sum_check": "ok"},
+        {"time_from": "11:00", "time_to": "16:30", "day_type": "unspecified", "green_s": [25, 30, 35, 30], "exclusive_pedestrian_s": 10, "cycle_s": 130, "sum_check": "ok"},
+        {"time_from": "16:30", "time_to": "20:30", "day_type": "unspecified", "green_s": [25, 30, 50, 45], "exclusive_pedestrian_s": 10, "cycle_s": 160, "sum_check": "ok"},
+        {"time_from": "20:30", "time_to": "22:00", "day_type": "unspecified", "green_s": [25, 30, 35, 30], "exclusive_pedestrian_s": 7, "cycle_s": 127, "sum_check": "ok"}
+      ],
+      "drawing_metadata": {"issuer": "Bharat Electronics Limited", "drawn_date": "2011-04-09", "issue": "P2"},
+      "geographic_coordinates": null,
+      "notes": "Four phases plus exclusive pedestrian. The table does not state which days it applies to. Phase movements are not transcribed."
+    },
+    {
+      "file": "Jaipuria Junction.pdf",
+      "page": 1,
+      "junction_name": "Jaipuria Jn - near Cananara Bank",
+      "police_area": "Adugodi Traffic Police Station limits",
+      "extraction_method": "single_reviewer_visual_transcription",
+      "extraction_confidence": "medium",
+      "approaches": {"A": "from BDA Jn / Madiwala", "B": "from Koramangala Sony World Jn", "C": "from 8th Main"},
+      "phase_movements": {
+        "1": ["A right", "A straight"],
+        "2": ["A straight", "B left", "B straight"],
+        "3": ["C right", "C left"]
+      },
+      "exclusive_pedestrian_column": "phase 4 column",
+      "timings": [
+        {"time_from": "06:50", "time_to": "08:10", "day_type": "unspecified", "green_s": [20, 30, 20], "exclusive_pedestrian_s": 10, "cycle_s": 80, "sum_check": "ok"},
+        {"time_from": "08:10", "time_to": "09:00", "day_type": "unspecified", "green_s": [25, 40, 25], "exclusive_pedestrian_s": 10, "cycle_s": 100, "sum_check": "ok"},
+        {"time_from": "09:00", "time_to": "11:00", "day_type": "unspecified", "green_s": [35, 50, 35], "exclusive_pedestrian_s": 10, "cycle_s": 130, "sum_check": "ok"},
+        {"time_from": "11:00", "time_to": "14:00", "day_type": "unspecified", "green_s": [25, 40, 25], "exclusive_pedestrian_s": 10, "cycle_s": 100, "sum_check": "ok"},
+        {"time_from": "14:00", "time_to": "17:00", "day_type": "unspecified", "green_s": [30, 45, 30], "exclusive_pedestrian_s": 10, "cycle_s": 115, "sum_check": "ok"},
+        {"time_from": "17:00", "time_to": "21:00", "day_type": "unspecified", "green_s": [35, 50, 35], "exclusive_pedestrian_s": 10, "cycle_s": 130, "sum_check": "ok"},
+        {"time_from": "21:00", "time_to": "23:00", "day_type": "unspecified", "green_s": [20, 40, 20], "exclusive_pedestrian_s": 10, "cycle_s": 90, "sum_check": "ok"}
+      ],
+      "drawing_metadata": {"issuer": "Bharat Electronics Limited", "drawn_date": "2011-04-19", "issue": "P2"},
+      "geographic_coordinates": null,
+      "notes": "Three signal phases plus exclusive pedestrian. Movements are read from the drawing and are approximate. The table does not state which days it applies to."
+    },
+    {
+      "file": "Gokuldas Images and Gurugunta Palya Junctions.pdf",
+      "page": 1,
+      "junction_name": "Gokuldas Images Junction (Yeshvantapur Police Station, road widening)",
+      "police_area": "Yeshvantapur Police Station limits",
+      "extraction_method": "single_reviewer_visual_transcription",
+      "extraction_confidence": "medium",
+      "phase_movements": "not transcribed",
+      "exclusive_pedestrian_column": "fifth column (exclusive pedestrian)",
+      "timings": [
+        {"time_from": "07:00", "time_to": "08:00", "day_type": "unspecified", "green_s": [10, 50, 40, 30], "exclusive_pedestrian_s": 10, "cycle_s": 140, "sum_check": "ok"},
+        {"time_from": "08:00", "time_to": "21:00", "day_type": "unspecified", "green_s": [15, 75, 50, 60], "exclusive_pedestrian_s": 10, "cycle_s": 210, "sum_check": "ok"},
+        {"time_from": "21:00", "time_to": "23:00", "day_type": "unspecified", "green_s": [15, 50, 40, 30], "exclusive_pedestrian_s": 10, "cycle_s": 145, "sum_check": "ok"}
+      ],
+      "geographic_coordinates": null,
+      "notes": "Read from the page image after pdftotext returned table text that the row parser could not match. Phase movements are not transcribed."
+    },
+    {
+      "file": "Gokuldas Images and Gurugunta Palya Junctions.pdf",
+      "page": 1,
+      "junction_name": "Gurugunta Palya Junction (Yeshvantapur Police Station, road widening)",
+      "police_area": "Yeshvantapur Police Station limits",
+      "extraction_method": "single_reviewer_visual_transcription",
+      "extraction_confidence": "low",
+      "phase_movements": "not transcribed",
+      "exclusive_pedestrian_column": "exclusive pedestrian column",
+      "timings": [
+        {"time_from": "07:00", "time_to": "23:00", "day_type": "unspecified", "green_s": [60, 60], "exclusive_pedestrian_s": 15, "cycle_s": 135, "sum_check": "ok", "column_assignment": "The two greens are read under phases 1 and 2. The 15 sits in the exclusive pedestrian column, but the phase-3 column is not clearly empty, so this assignment needs a second reader."}
+      ],
+      "geographic_coordinates": null,
+      "notes": "Single row. Lower confidence than the other entries because the column assignment is ambiguous. Phase movements are not transcribed."
+    }
+  ],
+  "still_to_read_visually": []
+}

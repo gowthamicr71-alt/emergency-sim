@@ -1,0 +1,73 @@
+                  FTI JUNCTION (KANTEERAVA STUDIO), RAJAJINAGAR POLICE STATION - VAC
+
+                                                                          TIMINGS DATA                                                                                                                                            CYCLE
+                                                                                                                                                                                                                                   TIME
+                                                                                         PHASE
+                                                                                                                                                                                                                                   210
+                           ROAD FROM                            1         2           3                                                        4                                                                   5               180
+                                                                                                                                                                                                                                   215
+                           A                KENGERI          RL S         L                                                                                                                                                        175
+                                                                                                                                                                                                                                   175
+                           B                PEENYA                     RL S           L                                                                                                                            EXCLUSIVE
+                                                                                                                                                                                                                      PEDESTRIAN
+                  DATA
+
+                           C                GOKULDAS JN                              RL S                                                      L
+
+                                    D       MAHALAKSHMI         L                                                                          RL S
+                                            LAYOUT
+                                 07:00                       45           60          50                                                       45                                                                  10
+                                11:00            11:00
+                  TIMINGS                        16:30       35           50          40                                                       40                                                                  15
+                                16:30            20:30
+                                20:30            23:00       45           60          50                                                       45                                                                  15
+                  SUNDAY 07:00                   22:00
+                                                             35           50          40                                                       40                                                                  10
+
+                                                             35           50          40                                                       40                                                                  10
+
+                                            A  FROM KENGERI
+
+FROM MAHALAKSHMI                                                                                                                        A                                                                                                B FROM
+                                                                                                                FROM TUMKUR                                                                                                                 RAJAJINAGAR
+       LAYOUT D                                                                                                                                                                                                                               1ST BLOCK
+                                                                                                                       ROAD
+
+                                                                  FROM PEENYA
+
+                                                             B
+
+                                                                                                                                                                                                                C
+                                            C
+                                                                                                                                                   FROM
+                           FROM                                                                                                                       MAHALAKSHMI
+                              GOKULDAS
+                                  JUNCTION                                                                                                                LAYOUT
+
+                                                                                  TIMINGS DATA
+
+                                                                                                                                           PHASE                                                                                  CYCLE
+                                                                                                                                                                                                                                   TIME
+
+                        ROAD FROM                                  1              2                                                        3                                                                           4
+
+                        A                   TUMKUR ROAD      R         S              S                                                                                                                            EXCLUSIVE
+                                                                                                                                                                                                                      PEDESTRIAN
+DATA                    B                   RAJAJINAGAR                           LS                                                       L
+
+                                            1ST BLOCK
+
+                        C MAHALAKSHMI LAYOUT L                                                                                             RL
+
+                  07:00                        11:00               35             40                                                       50                                                                      10             135
+
+TIMINGS 11:00                                  16:00               25             50                                                       60                                                                      10             145
+
+                  16:00                        23:00               35             40                                                       50                                                                      10             135
+
+SUNDAY 07:00                                   22:00               35             40                                                       50                                                                      10             135
+
+MAHALAXMI ENTRANCE JUNCTION, RAJAJINAGAR POLICE STATION - FIXED
+
+                                                                             109
+

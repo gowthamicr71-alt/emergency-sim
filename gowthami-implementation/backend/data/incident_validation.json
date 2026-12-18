@@ -1,0 +1,38 @@
+{
+  "data_source": "synthetic draws from the generator (checks implementation, not reality)",
+  "n_per_test": 5000,
+  "seed": 11,
+  "alpha": 0.05,
+  "arrival_gaps": {
+    "target": "Exponential(mean=600 s)",
+    "D": 0.010632481801858634,
+    "p": 0.6201469780820006,
+    "consistent_at_alpha": true
+  },
+  "service_times": {
+    "cardiac": {
+      "target": "Exponential(mean=1200 s)",
+      "D": 0.013218923439833108,
+      "p": 0.3436213701558669,
+      "consistent_at_alpha": true
+    },
+    "accident": {
+      "target": "Exponential(mean=1500 s)",
+      "D": 0.017228480068446184,
+      "p": 0.10159720357753399,
+      "consistent_at_alpha": true
+    },
+    "fire": {
+      "target": "Exponential(mean=2400 s)",
+      "D": 0.013083189641769272,
+      "p": 0.35593436625036734,
+      "consistent_at_alpha": true
+    },
+    "crime": {
+      "target": "Exponential(mean=900 s)",
+      "D": 0.01689055971889719,
+      "p": 0.11403347811949593,
+      "consistent_at_alpha": true
+    }
+  }
+}

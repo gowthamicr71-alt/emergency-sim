@@ -1,0 +1,72 @@
+                                                                               TIMKIN JUNCTION, ELECTRONIC CITY POLICE STATION - FIXED
+
+                                                                                                                TIMINGS DATA                                                             CYCLE
+                                                                                                                                                                                          TIME
+                                                                                                                              PHASE
+                                                                                                                                                                                          110
+            ROAD FROM                                                                                       1                   2                        3            4                   100
+
+                   A                                                           ROAD1               R            S                         S                           EXCLUSIVE
+                                                                                                                                                                         PEDESTRIAN
+DATA               B                                                           ELECTRONICS                                      LS                       L
+
+                                                                               CITY
+
+               C                                                               ENTRANCE 2                   L                                   RL
+
+            08:00                                                                        11:30              20                  30                       50           10
+
+TIMINGS 11:30                                                                        16:00                                      BLINKING MODE
+
+            16:00                                                                        20:00              25                  40                       25           10
+
+SATURDAY    00:00                                                                        24:00                                  BLINKING MODE
+& SUNDAY
+
+ROAD 1                                                                                                                                                   SERVICE ROAD
+                 A                                                                                                                                                                                                                                 FROM ATTIBELE
+
+                                                                            C                                                                                                                                                                                                              SERVICE ROAD
+                                                                                                                                                                                                        A
+                                                                                                               B FROM                                                 B
+                                                                                                            ELECTRONIC CITY
+
+                                                                                                                                    FROM
+                                                                                                                             VEERASANDRA
+
+                                                                                                                                       C
+
+                                                                                                   TIMKEN
+
+                                                                                                                                             CONTROLLER  SERVICE ROAD
+                                                                                                                                                                                                  FROM
+                      FROM                                                                                                                                                                            MADIWALA
+                         ENTRANCE 2
+                                                                                                                                                                                                                                                                                          SERVICE ROAD
+
+                                                                                                      TIMINGS DATA
+
+                                                                                                                                          PHASE                                                    CYCLE
+                                                                                                                                                                                                     TIME
+            ROAD FROM                                                                              1               2                         3               4
+                                                                                                                                                                                     5
+
+            A                                                                  ATTIBELE         R           S                S                                            EXCLUSIVE
+                                                                                                                                                                             PEDESTRIAN
+DATA        B                                                                  MADIWALA                            LS RLS                                    L
+
+            C                                                                  VEERASANDRA                                                                  RL
+
+            07:00                                                              08:00               15 (10)         45                     15 (10)            15           10 (7)                           100 (087)
+                                                                               11:00                                                                                      10 (7)                           120 (102)
+TIMINGS     08:00                                                              17:00               20 (15)         50                     20 (15)            20 (15)      10 (7)                           100 (097)
+            11:00                                                              21:00                                                                                      10 (7)                           120 (107)
+WEEKDAYS /  17:00                                                              23:00               15              45                     15                 15                                            096 (086)
+(SATURDAY                                                                                                                                                                   06
+ & SUNDAY)                                                                                         20              50                     20 (15)            20 (15)
+
+            21:00                                                                                  15              45                     15 (10)            15 (10)
+
+            VEERASANDRA JUNCTION, ELECTRONIC CITY POLICE STATION - FIXED
+                                                                    56
+

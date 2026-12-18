@@ -1,0 +1,88 @@
+                     VINAYAKA JUNCTION, SADASHIVA NAGAR POLICE STATION - FIXED
+
+                     GUTTAHALLI RD X VYALIKAVAL RD                             TIMINGS DATA                                                                                                                                                         CYCLE
+                                                                                                                                                                                                                                                      TIME
+                                ROAD FROM                                                            PHASE
+                                                                                                                                                                                                                                       5
+                                                                       1              2       3                      4
+
+                                        A                GUTTAHALLI    RL S           L
+
+                                        B SHESHADRIPURAM                       RL S           L                          EXCLUSIVE
+                                                                                                                            PEDESTRIAN
+               DATA
+
+                                        C                MALLESHWARAM                         RL S                   L
+
+                                                         8TH CROSS
+
+                                        D                VYALIKAVAL    L                                         RL S
+
+                                     07:00               09:00         20             20      25                     30              08                                                                                                             103
+
+                                     09:00               11:00         20             20      30                     40              08                                                                                                             118
+
+               TIMINGS 11:00                             16:00         25             25      30                     40              07                                                                                                             127
+
+                                     16:00               20:00         40             30      20                     40              08                                                                                                             138
+
+                                     20:00               22:00         15             20      20                     30              06                                                                                                             091
+
+               SUNDAY 07:00                              22:00         20             20      25                     30              07                                                                                                             102
+
+                                                                                                                                                                                                                                    BFROMFROM
+               B     SHESHADIRPURAM                                                                                                                                                                                                       SEPPINGS
+
+                                                                                        HIGH MAST                                                                                                                                             ROAD
+
+          A
+
+FROM GUTTALLI
+
+                                                                                                              A
+
+                                                                                              FROM NAGA
+                                                                                              JUNCTION
+
+                                                                       C FROM 8TH                                                                                                                                                                           FROM HAINES
+                                                                                                                                                                                                                                                                 CIRCLE
+                                                                               CROSS
+                                                                       MALLESHWARAM                                                                                                                                                                            C
+
+                                               FROM                                                                                                                                                                                                                                                                                                                                                   CONTROLLER
+                                            VAYALIKAVAL
+                                                                                                                                                                                                            ST.GERMAIN'S HIGH
+                                                                                                                                                                                                                    SCHOOL
+                                                                                                                                                                                                                                                                                                                                                 COLES PARK
+
+                                                       D
+                                                                                                                                                                                                                             D
+
+                                                                                                                         TWDS COLES
+                                                                                                                            PARK
+
+               ST.JOHN CHURCH RD X SEPPINGS RD                                 TIMINGS DATA                                                                                                                                                         CYCLE
+                                                                                                                                                                                                                                                     TIME
+                                                                                                 PHASE
+                                                                                                                                                                                                                                                     063
+                                     ROAD FROM                             1              2                      3                   4                                                                                                               123
+                                                                                                                                                                                                                                                     087
+                                     A                 NAGA JN         RL S               L                              EXCLUSIVE                                                                                                                   123
+                                                                                                                            PEDESTRIAN                                                                                                               061
+               DATA                  B      SEPPINGS ROAD                             RL S                       L
+
+                                     C                 HAINS CIRCLE                               RL S
+
+                     07:00                               08:00             20             15                     20      08
+
+                     08:00                               12:00             50             25                     40      08
+
+               TIMINGS 12:00                             16:00             25             15                     40      07
+
+                     16:00                               21:00             50             25                     40      08
+
+                     21:00                               23:00             20             15                     20      06
+
+                                     COLES PARK JUNCTION, SHIVAJI NAGAR POLICE STATION - VAC
+                                                                                     117
+

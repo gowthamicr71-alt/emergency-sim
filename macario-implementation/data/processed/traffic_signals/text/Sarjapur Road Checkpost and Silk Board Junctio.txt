@@ -1,0 +1,84 @@
+           SARJAPUR ROAD-CHECKPOST JUNCTION, MADIWALA POLICE STATION - FIXED
+
+           SILK BOARD RD X KORAMANGALA RD                                  TIMINGS DATA                                                                     CYCLE
+                                                                                                                                                             TIME
+                                                                                               PHASE
+                                                                                                                                             5
+                              ROAD FROM                        1                2           3                      4
+
+                              A      SILK BOARD                RL S                         LS
+
+                              B      MADIWALA                                   RL S        LS                     L                         EXCLUSIVE
+                                                                                                                                                PEDESTRIAN
+           DATA                      CHECKPOST
+
+                              C      KORAMANGALA               L                                                   RL S
+
+                              D      TAVAREKERE
+
+                              07:00         08:00              60 (40)          25 (15)     40                     40 (25)                   10 (8)         175 (128)
+
+           TIMINGS 08:00                    11:00              80 (60)          35 (25)     50                     60 (40)                   10             235 (185)
+
+           weekdays 11:00                   17:00              50 (35)          30 (20)     50                     50 (35)                   10 (8)         190 (148)
+
+           /(sunday)
+
+                              17:00         21:00              60 (40)          35 (30)     50                     60 (45)                   10             215 (175)
+
+                              21:00         23:00              50 (30)          25 (15)     40                     40 (25)                   10 (7)         165 (117)
+
+                                                   TAVARTWDS                                                                                 FROM BTM
+                                                        EKERE                                                                                   LAYOUT
+
+FROM SILK                                                                                                                                    A
+
+ BOARD                                                                                                                                                                           D
+                                                                                                                                                                                   FROM DAIRY
+    A
+                                                                                                                                                                                       CIRCLE
+                                                                                                    FROM
+
+                                                                                                    ELECTRONIC
+
+                                                                                                    CITY        C
+
+                                                       FROM MADIWALA
+
+                                                       CHECK POST     B
+
+           WKORAMFROM      C                                                                                                      B
+                ATE ANG
+                   R TA ALA                                                                                                       FROM HSR
+                      NK                                                                                                             LAYOUT
+
+                                 HOSUR RD X ORR RD JN              TIMINGS DATA                                                     CYCLE
+                                                                                                                                      TIME
+                                     ROAD FROM                                               PHASE
+                                                                                                                      4
+                                                                        1                2          3
+
+                                     A      BTM LAYOUT             RL S
+
+                                     B      HSR LAYOUT                          RL S                               EXCLUSIVE
+                                                                                                                      PEDESTRIAN
+                           DATA
+
+                                     C      BOMMANAHALLI                L                   RL
+
+                                     D      MADIWALA                                     L  RL
+
+                                     07:00         08:00              120 (80)     60 (40)     40 (25)             10 (8)                    230 (153)
+                                                   12:00              130 (90)     70 (45)     40 (30)             10 (8)                    250 (173)
+           TIMINGS                   08:00         16:00              120 (80)     60 (40)     40 (25)             10 (8)                    230 (153)
+                                     12:00         22:00              100 (70)     80 (50)     40 (30)             10 (8)                    230 (158)
+           WEEKDAYS /                16:00         23:00              100 (60)     50 (30)     40 (20)             10 (8)                    200 (118)
+           (SATURDAY                 22:00         23:59              50 (45)      30 (25)     30 (20)                                       110 (090)
+            & SUNDAY)                                                                                               00
+
+                                     23:00
+
+                              SILK BOARD JUNCTION, MADIWALA POLICE STATION - FIXED
+
+                                                                                   88
+

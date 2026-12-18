@@ -1,0 +1,84 @@
+                               TRINITY CIRCLE JUNCTION, ULSOOR POLICE STATION - SYNC
+
+                                                                                                   TIMINGS DATA                                                                                                                                           CYCLE
+                                                                                                                                                                                                                                                           TIME
+                                                                                                                             PHASE
+                                                                                                                                                                                                                                                           065
+                                                            ROAD FROM                           1           2                 3                4         5                                                                                                 205
+                                                                                                                                                                                                                                                           160
+                                                            A                 BEGUM HALL                    LS                L                L                                                                                                           210
+                                                                                                                                                                                                                                                           145
+                                                            B                 WEBS JUNCTION R          S               S                                 EXCLUSIVE                                                                                         065
+                                                                                                                                                            PEDESTRIAN
+                                                                     C                          L                         RL                   RL
+                                                     DATA
+                                                                                             R         SR              SR        S                 S
+                                                                     D
+
+                                                                       E      ASC                                                              LS
+
+                                                                       F      HOSMAT             LS          LS                LS              15        05
+                                                                                                20          15                10
+                                                                    00:00          07:00        70          45                25               50        15
+                                                                    07:00         11:30         55          35                20
+                                                                    11:30          16:30        70          45                25               35        15
+                                                     TIMINGS 16:30                 20:30        55          35                15
+                                                                    20:30          22:30        20          15                10               55        15
+                                                                    22:30          23:59
+                                                                                                                                               30        10
+
+                                                                                                                                               15        05
+
+                                                     Note: Amber is 4 sec for all phases
+
+                               FROM R CIRCLE AMAIAH  A
+                                                                                          D
+                                                                                                               OM ASC                       C
+                                                                                                            FR            FROM TRINITY
+
+TWDS ULSOOR LAKE                                                                                               E
+
+                                                                                                                                                                                                                                                                        FROM CAUVERY
+                                                                                                                                                                                                                                                                        ARTS & CRAFTS
+                                                                                                                                                                                                                                                                      B
+
+                                                                           C
+
+                  B                                                                                                                                                     FROM MANIPAL
+                                                                                                                                                                                                                                                       ACENTRE
+
+                                                                                                                   F
+                  FROM WEBS                                                                             AT
+                     JUNCTION                                                                       HOSM
+                                                                                                FROM
+
+                                                                                                   TIMINGS DATA
+
+                               MG ROAD X DICKENSON ROAD                                                                       PHASE                                                    CYCLE
+                                                                                                                                                                                         TIME
+                                       ROAD FROM                                                   1                      2                    3
+                                                                                                                                                                        4
+
+                                                     A                  MANIPAL CENTRE R L                                                     L
+
+                  DATA B CAUVERY ARTS L                                                                                   LS                                            EXCLUSIVE
+                                                                                                                                                                           PEDESTRIAN
+                                                    & CRAFTS
+
+                                                     C                  TRINITY CIRLCE                                        SR                      S
+
+                                                     07:00                    08:30                35                     50                   15            08                                                                                                  120
+
+                                                     08:30                    12:00                50                     65                   25            08                                                                                                  160
+
+                                                     12:00                    15:30                35                     50                   15            08                                                                                                  120
+
+                  TIMINGS                            15:30                    21:00                50                     65                   25            08                                                                                                  160
+
+                                                     21:00                    23:00                35                     50                   15            08                                                                                                  120
+
+                                                                                                                              NOTE: AMBER IS 04 SECONDS FOR ALL PHASES & OFFSET IS 00 SECONDS
+
+                                                     WEBBS CIRCLE JUNCTION, ULSOOR POLICE STATION - FIXED
+                                                                                                          128
+

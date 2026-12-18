@@ -1,0 +1,72 @@
+      PLATFORM ROAD JUNCTION, HIGH GROUNDS POLICE STATION - VAC
+
+VATAL NAGRAJ RD X KRISHNA FLOOR                                                          TIMINGS DATA                                                                                                       CYCLE
+                      MILL RD                                                                                                                                                                                 TIME
+                                                                                                                PHASE
+             ROAD FROM                                                                                                                                                                        4
+                                                                                         1                2                        3
+
+      A                                                          OKALIPURAM           RL                  L                        L                                          EXCLUSIVE
+                                                                                                                                                                                 PEDESTRIAN
+DATA  B                                                          MALLESHWARAM                          R           SR                    S
+
+      C                                                          RAILWAY STN             L                                         L
+
+               07:00                                                    12:00            120              15                       35                                         10                         180
+                                                                        16:00
+              12:00                                                     21:00            110              15                       45                                         10                         180
+TIMINGS                                                                 23:00
+                                                                                         120              15                       35                                         10                         180
+               16:00
+                                                                                         110              15                       45                                         10                         180
+               21:00
+
+      FROM B                                                                                                                                                                  FROM K.K.B
+MALLESHWARAM                                                                                                                                                                     GUEST HOUSE
+                                                                                                                                                                                                                        PETROL
+                                                              A                       C  FROM RAILWAY                                                                                                                     BUNK
+
+                                                                                            STATION                                                                                                                                            FROM RACE
+                                                                                                                                                                                                                                 C COURSE
+                                                                                                                             D
+                                                                                                                   FROM
+                                                                                                          SHESHADRIPURAM
+
+                                                                                        RAILWAY
+                                                                                      COMPOUND
+
+         FROM                                                                                                      HOSPITAL
+            OKALIPURAM                                                                                                                                     A
+
+                                                                                                                                                              FROM ANAND RAO
+                                                                                                                                                                 CIRCLE
+
+      K.K.ROAD X RACE COURSE ROAD                                                           TIMINGS DATA                                                                                      CYCLE
+                                                                                                                                                                                               TIME
+                                                                                                                   PHASE
+
+                                                                 ROAD FROM                       1        2                     3                             4
+
+                                                                 A ANAND RAO                              LS                                                  EXCLUSIVE
+                                                                                                          LS                                                     PEDESTRIAN
+                                                                                  CIRCLE
+
+                                                                 B K.K. GUEST HOUSE R L S
+
+      DATA
+
+                                                                 C      RACE COURSE                                             LS
+
+                                                                 D SHESHADRIPURAM           L                                      LS
+
+                                                                 07:00         08:00     30 (20)          40 (30)               40 (30)     10 (7)                                            120 (087)
+                                                                               12:00     70 (45)          70 (50)               90 (60)     10 (8)                                            240 (163)
+      TIMINGS                                                    08:00         16:00     65 (40)          60 (40)               80 (55)     10 (7)                                            215 (142)
+      weekdays                                                   12:00         21:00     70 (45)          70 (50)               90 (60)     10 (8)                                            240 (163)
+       /(sunday)                                                 16:00         23:00     40 (30)          60 (40)               50 (35)     08 (6)                                            158 (111)
+
+                                                                 21:00
+
+      SHIVANANDA CIRCLE JUNCTION, HIGH GROUNDS POLICE STATION - VAC
+                                                             64
+

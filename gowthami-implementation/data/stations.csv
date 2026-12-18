@@ -1,0 +1,10 @@
+station_id,name,type,lat,lon,units
+1,Hospital A (illustrative) - 4th Block,hospital,12.9301,77.5838,2
+2,Hospital B (illustrative) - 9th Block,hospital,12.9222,77.5912,2
+3,Hospital C (illustrative) - 2nd Block,hospital,12.9395,77.5801,2
+4,Hospital D (illustrative) - 7th Block,hospital,12.9268,77.5975,2
+5,Fire Station A (illustrative) - South End Circle,fire,12.9362,77.5890,2
+6,Fire Station B (illustrative) - 5th Block,fire,12.9195,77.5795,2
+7,Police Station A (illustrative) - Jayanagar,police,12.9285,77.5860,2
+8,Police Station B (illustrative) - Tilak Nagar,police,12.9240,77.5960,2
+9,Police Station C (illustrative) - 3rd Block,police,12.9380,77.5770,2

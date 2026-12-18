@@ -1,0 +1,90 @@
+                 VEERANNA PALYA JUNCTION (BEL, H.O.), FRAZER TOWN POLICE STATION - VAC
+
+                              VEERANNA PALYA RD X ORR                                                                                               TIMINGS DATA                                                                                CYCLE
+                                                                                                                                                                                                                                                  TIME
+                                        ROAD FROM                                                                                                                          PHASE
+                                                                                                                                                                                                                                    5
+                                                                                                                                                1           2       3                                                       4
+
+                                A             HEBBAL                                                                                                        L SRL S                                                                 L
+
+                                B             NAGAWARA                                                                                       RL S           LS                                                              L
+
+                          DATA
+
+                                C             VEERANNA PALYA                                                                                                        L                                                   RL S
+
+                                D PALYA MARIYANNA L                                                                                                                                                                             RL S
+
+                                07:00            08:00                                                                                          40                  50                                                      25      25                        140
+
+                                08:00            11:00                                                                                          30          50      30                                                      20      35                        165
+
+                          TIMINGS 11:00          17:30                                                                                          25          40      30                                                      20      25                        140
+
+                                17:30            20:00                                                                                          30          55      30                                                      20      45                        180
+
+                                20:00            22:00                                                                                          30          50      30                                                      20      35                        165
+
+                                22:00            23:00                                                                                          40                  50                                                      25      25                        140
+
+                       & SUNDAY SATURDAY 07:00 22:00 40                                                                                                             40                                                      20      20                        120
+
+                          SERVICE ROAD        A
+                                                                             FROM HEBBAL
+                                                                                                                                                                                                                                               FROM
+                                                                                                   SERVICE ROAD                                                                                                                                   NAGASHETTY
+                                                                                                                                         M
+                                                                                                                                                                                                                                                      HALLI
+                                                                                                                                           AR F                                                                                                                                RAILWAY LINE
+                                                                                                                                             IY RO          D                                                                                  D
+
+              C                                                                                                                                 PA AN M                                                             A
+                                                                                                                                                   LYA NAN                                                       FROM
+FROM VEERANNA                                                                                                                                          A                                                        HEBBAL
+        PALYA
+
+                 PETROL BUNK                                                                                                                                                      SERVICE ROAD                                                                                                  FROM BEL
+                                                    SERVICE ROAD                                                                                                                                                                                                                                  CIRCLE
+                                                                       FROM
+                                                                          NAGAVARA                                                                                                                                                                                                        B
+                                                                                                                          SERVICE ROAD
+                                                                                                                              FROM MANYATHA                                                                                                                                  SERVICE ROAD
+                                                                                                                                 TECH PARK
+                                                                                                                                                                                                                C
+                                B                                                                                                                                                                                               FROM
+                                                                                                                                                                                                                                   BADRAPPA
+
+                                                                                                                                                                                                                                       LAYOUT
+
+                 RING ROAD X BADRAPPA LAYOUT                                                                                                        TIMINGS DATA                                                                                                                             CYCLE
+                                                                                                                                                                                                                                                                                              TIME
+                                                                                                                                                                           PHASE
+                                                                                                                                                                                                                                                                                              145
+                       ROAD FROM                        1                                                                                           2           3                                                       4       5                             6                               170
+                                                                                                                                                                                                                                                                                              140
+                       A        HEBBAL           R                                                                                           S      LS                                                                                                                                        170
+                                                                                                                                                                                                                                                                                              135
+                       B        BEL CIRCLE                                                                                                          L S UL S                                                                                                  EXCLUSIVE                       140
+                                                                                                                                                                                                                                                                 PEDESTRIAN
+                 DATA
+
+                       C      BADRAPPA LYT              L                                                                                                               RL
+
+                       D      NAGASHETTIHALLI           P                                                                                           P           P                                                       P       RL S
+
+                       07:00    08:00                   25                                                                                          45          15                                                      25      25                            10
+
+                       08:00    11:00                   30                                                                                          55          15                                                      30      30                            10
+
+TIMINGS 11:00                   16:00                   25                                                                                          45          15                                                      25      20                            10
+
+                       16:00    20:30                   35                                                                                          55          15                                                      30      25                            10
+
+                       20:30    22:30                   25                                                                                          45          15                                                      25      20                            05
+
+SUNDAY 08:00                    22:00                   25                                                                                          45          15                                                      25      20                            10
+
+                              BHADRAPPA LAYOUT JUNCTION, HEBBAL POLICE STATION - FIXED
+                                                                                 59
+

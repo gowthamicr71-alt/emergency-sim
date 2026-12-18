@@ -1,0 +1,218 @@
+[
+ {
+  "station": "Hospital A (illustrative) - 4th Block",
+  "station_lat_lon": [
+   12.9301,
+   77.5838
+  ],
+  "before": {
+   "node_id": 102,
+   "graph": "development grid",
+   "node_lat_lon": [
+    12.9304,
+    77.583
+   ]
+  },
+  "after": {
+   "node_id": 303920872,
+   "graph": "Ryan city graph",
+   "node_lat_lon": [
+    12.930437,
+    77.583859
+   ],
+   "distance_from_station_m": 38.1
+  }
+ },
+ {
+  "station": "Hospital B (illustrative) - 9th Block",
+  "station_lat_lon": [
+   12.9222,
+   77.5912
+  ],
+  "before": {
+   "node_id": 50,
+   "graph": "development grid",
+   "node_lat_lon": [
+    12.9216,
+    77.591
+   ]
+  },
+  "after": {
+   "node_id": 309596268,
+   "graph": "Ryan city graph",
+   "node_lat_lon": [
+    12.922072,
+    77.591505
+   ],
+   "distance_from_station_m": 36.0
+  }
+ },
+ {
+  "station": "Hospital C (illustrative) - 2nd Block",
+  "station_lat_lon": [
+   12.9395,
+   77.5801
+  ],
+  "before": {
+   "node_id": 157,
+   "graph": "development grid",
+   "node_lat_lon": [
+    12.9392,
+    77.581
+   ]
+  },
+  "after": {
+   "node_id": 249262580,
+   "graph": "Ryan city graph",
+   "node_lat_lon": [
+    12.939391,
+    77.580109
+   ],
+   "distance_from_station_m": 12.1
+  }
+ },
+ {
+  "station": "Hospital D (illustrative) - 7th Block",
+  "station_lat_lon": [
+   12.9268,
+   77.5975
+  ],
+  "before": {
+   "node_id": 81,
+   "graph": "development grid",
+   "node_lat_lon": [
+    12.926,
+    77.597
+   ]
+  },
+  "after": {
+   "node_id": 6194201442,
+   "graph": "Ryan city graph",
+   "node_lat_lon": [
+    12.926908,
+    77.597185
+   ],
+   "distance_from_station_m": 36.1
+  }
+ },
+ {
+  "station": "Fire Station A (illustrative) - South End Circle",
+  "station_lat_lon": [
+   12.9362,
+   77.589
+  ],
+  "before": {
+   "node_id": 147,
+   "graph": "development grid",
+   "node_lat_lon": [
+    12.937,
+    77.589
+   ]
+  },
+  "after": {
+   "node_id": 503959916,
+   "graph": "Ryan city graph",
+   "node_lat_lon": [
+    12.935508,
+    77.59007
+   ],
+   "distance_from_station_m": 139.2
+  }
+ },
+ {
+  "station": "Fire Station B (illustrative) - 5th Block",
+  "station_lat_lon": [
+   12.9195,
+   77.5795
+  ],
+  "before": {
+   "node_id": 30,
+   "graph": "development grid",
+   "node_lat_lon": [
+    12.9194,
+    77.579
+   ]
+  },
+  "after": {
+   "node_id": 308729273,
+   "graph": "Ryan city graph",
+   "node_lat_lon": [
+    12.91926,
+    77.579785
+   ],
+   "distance_from_station_m": 40.8
+  }
+ },
+ {
+  "station": "Police Station A (illustrative) - Jayanagar",
+  "station_lat_lon": [
+   12.9285,
+   77.586
+  ],
+  "before": {
+   "node_id": 89,
+   "graph": "development grid",
+   "node_lat_lon": [
+    12.9282,
+    77.585
+   ]
+  },
+  "after": {
+   "node_id": 12143445524,
+   "graph": "Ryan city graph",
+   "node_lat_lon": [
+    12.928589,
+    77.58605
+   ],
+   "distance_from_station_m": 11.2
+  }
+ },
+ {
+  "station": "Police Station B (illustrative) - Tilak Nagar",
+  "station_lat_lon": [
+   12.924,
+   77.596
+  ],
+  "before": {
+   "node_id": 67,
+   "graph": "development grid",
+   "node_lat_lon": [
+    12.9238,
+    77.597
+   ]
+  },
+  "after": {
+   "node_id": 308717547,
+   "graph": "Ryan city graph",
+   "node_lat_lon": [
+    12.924175,
+    77.595294
+   ],
+   "distance_from_station_m": 79.0
+  }
+ },
+ {
+  "station": "Police Station C (illustrative) - 3rd Block",
+  "station_lat_lon": [
+   12.938,
+   77.577
+  ],
+  "before": {
+   "node_id": 141,
+   "graph": "development grid",
+   "node_lat_lon": [
+    12.937,
+    77.577
+   ]
+  },
+  "after": {
+   "node_id": 249774980,
+   "graph": "Ryan city graph",
+   "node_lat_lon": [
+    12.938289,
+    77.576899
+   ],
+   "distance_from_station_m": 34.0
+  }
+ }
+]

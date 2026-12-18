@@ -1,0 +1,83 @@
+J.P. NAGAR 15TH CROSS JUNCTION (JP NAGAR 24TH MAIN)-UNDERPASS, JAYANAGAR POLICE STATION - FIXED
+
+                                      T.V.TOWER RD X HEBBAL RD                            TIMINGS DATA                                           CYCLE
+                                                                                                                                                  TIME
+                                                                                                              PHASE
+                                                                                                                                                  093
+                                                        ROAD FROM               1             2                      3        4                   125
+                                                                                                                                                  093
+                                                        A   DELMIA JN           RL                       L                                        125
+                                                                                                                                                  092
+                                                        B   KANAKPURA RD        RL            L                               EXCLUSIVE           093
+                                                                                                                                 PEDESTRIAN
+                                      DATA                                            L
+
+                                                        C RV DENTAL COLLEGE JN        L       RL S
+                                                                                     25
+                                                        D   RBI COLONY               35               RL S
+                                                                                     25
+                                                     07:00  08:00                     35      30         30                   08
+                                                     08:00  11:00                     25
+                                      TIMINGS 11:00         17:00                     25      40         40                   10
+                                                     17:00  21:00
+                                                     21:00  22:00                             30         30                   08
+                                      SUNDAY 07:30          22:00
+                                                                                              40         40                   10
+
+                                                                                              30         30                   07
+
+                                                                                              30         30                   08
+
+                                               FROM                                                                             NOTE: DUE TO UNDER PASS WORK SIGNAL IS REMOVED
+                                            RBI COLONY
+                                                        D
+
+                                                                                                                                                                                                                                         KANAKAPURA
+                                                                                                                                                                                                                                            ROAD
+
+A FROM                                                                                                                                                                                                                                   B
+
+     DELMIA JN                                                                                                                                                                                                                                                                             C
+
+                                                            FROM KANAKPURA RD                                           D                                                                                                                                                                             ARBINDO ROAD
+
+                                                                  B                                      J P NAGAR 15TH
+                                                                                                      CROSS/24TH MAIN JN
+
+                   FROM               C
+                RV DENTAL COLLEGE JN                                                                                                                                                                                                  A
+                                                                                                                                                 BANNERAGHATTA
+                                                                                                                                                    ROAD
+
+                                                                                TIMINGS DATA                                                               CYCLE
+                                                                                                                                                             TIME
+                                                                                                          PHASE
+                                                                                                                                             4
+                                            ROAD FROM                               1             2                        3
+
+                                                        A BANNERGATTA R S                             S
+                                                                RD
+                                                                                                  LS                       L
+                                                        B KANAKAPURA
+                DATA                                             RD
+
+                                                        C ARBINDO                   L                                RL
+
+                                                        D CROSS 24TH MAIN JN JP NAGAR 15TH P      P                        P      RL S
+
+                                            07:00           08:00               40                35                    30                   30                                                                                          135
+
+                                            08:00           10:00               35                40                    30                   35                                                                                          140
+
+                TIMINGS 10:00                               17:00               35                40                    30                   35                                                                                          140
+
+                                            17:00           20:00               35                40                    35                   35                                                                                          145
+
+                                            20:00           23:00               40                35                    30                   25                                                                                          130
+
+                SUNDAY 07:30                                23:00               40                35                    30                   25                                                                                          130
+
+J.P. NAGAR 9TH CROSS & 24TH MAIN JUNCTION, JAYANAGAR POLICE STATION - FIXED
+
+                                                                                              74
+

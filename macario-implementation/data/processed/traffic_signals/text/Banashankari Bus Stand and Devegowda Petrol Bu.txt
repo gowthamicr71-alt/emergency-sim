@@ -1,0 +1,98 @@
+                       BANASHANKARI BUS STAND JUNCTION, BANASHANKARI POLICE STATION - FIXED
+
+                                                                                                                              TIMINGS DATA
+
+                                          KANAKAPURA MAIN RD X UTTARAHALLLI                                                                  PHASE                                                                  CYCLE
+                                                               MAIN ROAD                                                                                                                                             TIME
+
+                                                                                             ROAD FROM                    1       2          3          4                                             5
+
+                                                                                             A      JBS                           LS
+
+                                                                                             B      KANAKAPURA (BS) R         S          SR      S
+
+                                                                                             C      J P NAGAR                                              RL
+                                                                                                                                             L
+                                          DATA                                               D KANAKAPURA (ORR) R L S                                                                                 EXCLUSIVE
+                                                                                                                                                                                                         PEDESTRIAN
+                                                                                             E SUBRAMANYAPURA                     L         RL             L
+                                                                                                                                                     RL
+                                                                                             F      J P NAGAR (BS)        L*      L*
+
+                                                                                             G      JBS (BS)                  SR         S   L*
+
+                                                                                             07:00       08:00         60         55         20         40                                            15                                                                                                     190
+
+                                                                                             08:00       11:00         85         65         20         50                                            15                                                                                                     235
+
+                                          TIMINGS 11:00                                                  16:00         60         65         20         50                                            15                                                                                                     210
+
+                                                                                             16:00       21:00         85         65         20         50                                            15                                                                                                     235
+
+                                                                                             21:00       23:00         60         50         20         40                                            15                                                                                                     185
+
+                                                                                                                                                                                                                                             NOTE : * denotes BlinkFROM JBS
+                          A
+
+                                                                                                                                                                                                                                                                                                             FROM           B
+                                                                                                                                                                                                                                                                                                                N.R.COLONY
+
+                                                                                                    FROM J.P.NAGAR                                                                        DEVEGOWDA
+                                                                                                                                                                                              PETROL
+         BANASHANKARI                     C                                                                                                                                                     BUNK
+            BUS STAND
+                                                                                                                                                 FROM KAMAKYA
+                                                                                                                                                                      A
+
+                       B                                                                  F
+
+                                G
+
+                                                                                                                                                                                                                                                                                                                                      C FROM
+                                                                                                                                                                                                                                                                                                                                            BANASHANKARI
+
+FROM  E
+
+SUBRAMANYAPURA
+
+                BANASHANKARI                                                                                                                                                                                                                                                            FROM
+                   TEMPLE                                                                                                                                                                                                                                                                   PADMANABHANAGAR
+
+                                  FROM
+                                      KANAKAPURA
+
+                                                                                PETROL
+                                                                                    BUNK
+                                                                                                                                                                                                                                                                                     D
+                          D
+
+                                                                                                                           TIMINGS DATA
+
+                          RING ROAD X PADMANABHANAGAR                                                                                            PHASE                                                                                                                                                                         CYCLE
+                                           MAIN ROAD                                                                                                                                                                                                                                                                            TIME
+
+                                          ROAD FROM                                                                    1              2          3             4                                                                                                                                             5                  170
+                                                                                                                                                                                                                                                                                                                                 275
+                                             A                                               KAMAKYA                RL S              L                                                                                                                                                                                          265
+                                                                                                                                                                                                                                                                                                                                 285
+                                             B                                               NR. COLONY                          RL S            L                                                                                                                                                           EXCLUSIVE          145
+                                                                                                                                                                                                                                                                                                                PEDESTRIAN      155
+                          DATA               C FROM BANASHANKARI                                                                             RL S              L
+
+                                             D                                               PADMANABNAGAR             L                                       RL S
+
+                                          07:00                                                     08:00              40            40          25            55                                                                                                                                            10
+
+                                          08:00                                                     10:30              50            70          25            120                                                                                                                                           10
+
+                       TIMINGS 10:30                                                                18:15              50            90          25            90                                                                                                                                            10
+
+                                          18:15                                                     21:30              50         120            25            80                                                                                                                                            10
+
+                                          21:30                                                     23:00              30            40          25            40                                                                                                                                            10
+
+                       SUNDAY 07:30                                                                 22:30              35            40          25            45                                                                                                                                            10
+
+DEVEGOWDA PETROL BUNK JUNCTION (RANI CHANNAMMA CIRCLE), BANASHANKARI POLICE STATION - VAC
+                                                                               21
+

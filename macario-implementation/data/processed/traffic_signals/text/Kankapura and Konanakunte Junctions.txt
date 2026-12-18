@@ -1,0 +1,83 @@
+KANAKAPURA - RING ROAD JUNCTION, K.S. LAYOUT POLICE STATION - FIXED
+
+                                                                                        TIMINGS DATA                                                                                 CYCLE
+                                                                                                                                                                                      TIME
+                                                                                                               PHASE
+                                                                                                                                                                                      130
+               ROAD FROM                                                            1                   2       3                       4                                5            185
+                                                                                                                                                                                      155
+               A                                                 J.P.NAGAR      RL S                            L                                                                     195
+                                                                                                                                                                                      125
+               B                                                 KADIRENAHALLI                      RL S                                L                             EXCLUSIVE
+                                                                                                                                                                         PEDESTRIAN
+DATA
+
+               C                                                 KANAKAPURA                             L   RL S
+
+               D                                                 BANASHANKARI       L                                    RL S
+
+         07:00                                                      08:30           20                  30      40           30                                          10
+
+         08:30                                                      11:30           30                  35      65                      45                               10
+
+TIMINGS 11:30                                                       16:00           25                  35      35           50                                          10
+
+         16:00                                                      20:30           30                  45      45           65                                          10
+
+         20:30                                                      22:30           20                  30      30           45                                          00
+
+                                                                 C     FROM
+                                                                    KANAKAPURA
+
+                                                                                                                                               FORM
+                                                                                                                                                  BANASHANKARI
+                                                                                                                                                      TEMPLE / METRO
+
+                                                                                                                                            B
+
+       FROM                                                                         B
+   J.P.NAGAR
+                                                                                            FROM
+A                                                                                   KARDIRENAHALLI
+
+                                                              D                                                  FROM D                                                              C
+                                                                                                            BEERESHWAR                                                                         FROM
+
+                                                                                                                 NAGAR                                                                  KONANKUNTE
+
+                  FROM                                                                                                   FROM
+               BANASHANKARI                                                                                                 KANAKAPURA
+
+                                                                                                                                        A
+
+                                                                                        TIMINGS DATA                                                                                 CYCLE
+                                                                                                                                                                                      TIME
+                                                                                                               PHASE
+                                                                                                                                                                                      130
+      ROAD FROM                                                                 1                   2       3            4                                            5               110
+                                                                                                                                                                                      120
+      A           KANAKAPURA                                                    RL S                LS                                                                                110
+
+      B           BANASHANKARI                                                                      LS      L                                  EXCLUSIVE
+                                                                                                                                                  PEDESTRIAN
+                  TMPLE
+
+DATA
+
+      C           KONNANKUNTE                                                   L                           RL S
+
+      D           BEERESHWAR                                                                                             RL S
+
+                  NAGAR
+
+      07:00                                                      11:00          20                  40      50           10                    10
+
+TIMINGS 11:00                                                    16:00          20                  30      40           10                    10
+
+      16:00                                                      23:00          20                  35      45           10                    10
+
+SUNDAY 07:00                                                     22:30          20                  30      40           10                    10
+
+KONANAKUNTE JUNCTION (KANAKAPURA ROAD), K.S. LAYOUT POLICE STATION - FIXED
+                                                                         83
+

@@ -1,0 +1,77 @@
+                  KUVEMPU CIRCLE-BEL JUNCTION, YESHVANTAPUR POLICE STATION - VAC
+
+                                                                                TIMINGS DATA                                                                                     CYCLE
+                                                                                                                                                                                  TIME
+                                                                                               PHASE
+                                                                                                                                                                   6
+                        ROAD FROM                                       1           2                    3          4      5
+
+                        A RAMAIAH HOSPITAL R L S                                                         LS         L
+
+                        B                HEBBAL                         L       RL S                     LS                                                        EXCLUSIVE
+                                                                                                                                                                      PEDESTRIAN
+                  DATA
+
+                        C                BEL CIRCLE                                                             RL S
+
+                        D                BEL                                        L                                      RL S
+
+                        07:00                 08:00                     30          40                          40         10                                      10              130
+
+                        08:00                 14:40                     15          20                   40         40     10                                      10              135
+
+                        14:40                 14:50                     15          30                              30     30                                      10              115
+
+                  TIMINGS 14:50 16:15 15 20 40 40 10                                                                                                               10              135
+
+                        16:15                 16:30                     15          30                              30     40                                      10              125
+
+                        16:30                 22:00                     20          20                   40         45     05                                      10              140
+
+                        22:00                 23:00                     15          50                              45     05                                      10              125
+
+                                                FROM RAMAIAH  A
+                                                   HOSPITAL
+                                                                                                                                                  FROM
+                                                                                                                                                     YESHWANTHPUR
+
+B                                                                                                                                                 B                    CONTROLLER
+
+     FROM HEBBAL                                                                                                                                                                                        C FROM
+                                                                                                                                                                                                     DEVANARAPALYA
+                                                                                                   C
+
+                                                                             FROM BEL CIRCLE
+
+                               FROM BEL                                                                                    A
+
+                               D                                                                                                  4FROM TATA
+                                                                                                                                      INSTITUTE
+                                                                                                                               10
+                                                                                    TIMINGS DATA                               10
+                                                                                                                               10
+                                                                                                             PHASE             10                                  CYCLE
+                                                                                                                               08                                   TIME
+                                         ROAD FROM                              1                        2              3      08
+                                                                                                                                                                    145
+                                         A                    TATA INSTITUTE R                        S      S                     EXCLUSIVE                         180
+                                                                                                                                      PEDESTRIAN                    165
+                        DATA             B                    YESHWANTHPUR                               LS             L                                            185
+                                                                                                                                                                    153
+                                         C                    DEVANARAPALYA     L                               RL                                                  143
+
+                                         07:00                   08:00          40                       60            35
+
+                                         08:00                   11:00          55                       70            45
+
+                  TIMINGS 11:00                                  17:00          40                       70            45
+
+                                         17:00                   21:00          50                       80            45
+
+                                         21:00                   23:00          60                       50            35
+
+                  SUNDAY 07:00                                   23:00          40                       60            35
+
+M.S. RAMAIAH JUCTION (TOLL GATE) JUNCTION, YESHVANTAPUR POLICE STATION - VAC
+                                                                         153
+

@@ -1,0 +1,88 @@
+BAGALUR CROSS JUNCTION, YELAHANKA POLICE STATION - FIXED
+
+                                                                                                   TIMINGS DATA                                                                CYCLE
+                                                                                                                                                                                 TIME
+                                                                                                                          PHASE
+                                                                                                                                                               5
+             ROAD FROM                                                                    1               2            3                    4
+
+                   A                       KOGILU                                      R        S             S                                                EXCLUSIVE
+                                                                                                                                                                  PEDESTRIAN
+DATA               B                       HUNSEMARENA                                                    L SRL S                           L
+                                           HALLI
+                 C                         DELHI PUBLIC                                   L                                             RL
+                                           SCHOOL
+              00:00                                                                       15              80       10                       10                 00                                      110
+              07:00                              07:00
+              08:30                              08:30                                    25              40       10                       20                 15                                      110
+              11:00                             11:00
+TIMINGS                                         17:00                                     30              40       10                       20                 15                                      115
+              17:00                              20:00
+              20:00                              22:00                                    25              40       10                       20                 10                                      105
+              22:00                              23:00
+              23:00                              23:59                                    35              40       10                       20                 15                                      120
+
+                                                                                          25              40       10                       20                 10                                      105
+
+                                                                                          20              40       10                       15                 07                                      092
+
+                                                                                          15              80       10                       10                 00                                      110
+
+SERVICE ROAD              FROM                                                                                                                  SERVICE ROAD
+                                                                  SERVICE ROADHUNSEMARENAHALLI                                                                                          FROM
+
+                                                                                                                                                                                           BAGALUR
+                                                                                                                                                                                                                 SERVICE ROAD
+                                                                                                                                                                                                    A
+
+                                        B
+
+                                                                                       FROM DELHI PUBLIC           HOSAHALLI                                                                                                                  D
+                                                                                                SCHOOL
+                                                                                                                           C                                                                                                    HUNASEMARANHALLI
+                                                                                            C
+
+SERVICE ROADFROM KOGILU                                                                                                                         SERVICE ROAD
+                                                                SERVICE ROAD                                                                                  FROM
+             A                                                                                                                                                    AIRPORT
+
+                                                                                                                                                                      B                                           SERVICE ROAD
+
+                                                                                                          TIMINGS DATA                                                        CYCLE
+                                                                                                                                                                               TIME
+                                                                                                                                 PHASE
+                                                                                                                                                                              110
+                      ROAD FROM                                                              1            2        3                    4       5                             105
+                                                                                                                                                                              135
+                                        A  BAGALUR                                        RLS             LS                                                                  103
+                                                                                                                                                                              135
+             DATA                       B  BIAL                                                           L SRL S                               EXCLUSIVE                     103
+                                                                                                                                                   PEDESTRIAN                 080
+                                        C  HOSAHALLI                                         L                                          RL S                                  110
+
+                                        D  HUNSEMARENA                                                             L                    RL S
+
+                                           HALLI
+
+                      00:00                                                     07:00     10              80       10                   10      00
+
+                      07:00                                                     08:30     15              45       15                   20      10
+
+                      08:30                                                     11:00     20              55       20                   30      10
+
+                      11:00                                                     17:00     15              45       15                   20      08
+
+             TIMINGS
+
+                      17:00                                                     20:00     20              55       20                   30      10
+
+                      20:00                                                     22:00     15              45       15                   20      08
+
+                      22:00                                                     23:00     10              40       10                   15      05
+
+                      23:00                                                     23:59     10              80       10                   10      00
+
+HUNSEMARENAHALLI JUNCTION, YELAHANKA POLICE STATION - FIXED
+
+                                                                                                              149
+

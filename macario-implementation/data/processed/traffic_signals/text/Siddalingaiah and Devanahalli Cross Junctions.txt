@@ -1,0 +1,64 @@
+                       SIDDALINGAIAH JUNCTION, CUBBON PARK POLICE STATION - VAC
+
+                                                                                                                                         TIMINGS DATA
+
+                       KASTURBA RD X CUBBON PARK RD                                                                                              PHASE                                  CYCLE
+                                                                                                                                                                                          TIME
+                                   ROAD FROM                                                                                          1       2                 3
+                                                                                                                                                                           4
+
+                                  A                                                                 HUDSON CIRCLE R L S                       L                 L
+
+                                  B                                                                 KASTURBA ROAD                     LS                        L          EXCLUSIVE
+                                                                                                                                                                              PEDESTRIAN
+                       DATA
+
+                                  C                                                                 CUBBON PARK                           RL S                  L
+
+                                  D                                                                 LAVELLE ROAD                                            RL S
+
+                                  07:00                                                               08:00                     60 (40)          0             30 (20)  10 (7)            100 (067)
+                                                                                                      11:00                     65 (45)       65 (45)          60 (40)  10 (7)            190 (137)
+                       TIMINGS    08:00                                                               16:00                     75 (55)       40 (25)          50 (30)  10 (7)            175 (117)
+                       weekdays   11:00                                                               21:00                     80 (60)       45 (30)          55 (35)  10 (7)            190 (132)
+                       /(sunday)  16:00                                                               23:00                     75 (55)       40 (25)          50 (35)                    170 (112)
+                                                                                                                                                                          05
+                                  21:00
+
+                       WDS K.R.CIRCLEC                                                                                                           FROM BIAL
+                            T
+                                                                                                                                                                                                                                                                A
+                                                                             FROM CUB                                                                                                                                        B
+                                                                                   P
+                                                                                  ARK BON                                                              C
+
+                                                                                                                         TURBA  ROAD                                                                                                                                                                                          FROM AVATHI
+
+                                                                                                                 B  KAS
+
+FROM HUDSON CIRCLE
+
+                    A
+
+                       TW H D O S SPITAL MALLYA                                                     D DEV FR
+                                                                                        LAVELLE ROAD                                                                                                                                                                                                           TOW AH AN OMA
+                                                                                                                                                                                                                                                                                                                    N LLI
+
+                       AIRPORT ROAD X NH7                                                                                       TIMINGS DATA                                                 CYCLE
+                                                                                                                                                                                              TIME
+                                                                                                                                                         PHASE
+                                                                                                                                                                                              95
+                                  ROAD FROM                                                                                               1                 2              3
+
+                                     A                                                                AVATHI                              LS                L
+
+                       DATA          B                                                                DEVANAHALLI                                      RL                  L
+                                                                                                      TOWN
+                                         C                                                                                                    S                         R                 S
+                       TIMINGS 07:00                                                                  BIAL
+                                                                                                                                          45                20             30
+                                                                                                           23:00
+
+DEVANAHALLI CROSS (BYPASS CROSS) JUNCTION, DEVANAHALLI POLICE STATION - FIXED
+                                                                          52
+

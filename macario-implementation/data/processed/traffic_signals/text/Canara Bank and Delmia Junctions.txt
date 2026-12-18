@@ -1,0 +1,63 @@
+CANARA BANK JUNCTION (JAYANAGAR 27TH CROSS & 9TH MAIN), JAYANAGAR POLICE STATION - FIXED
+
+                                                                               TIMINGS DATA                                                                                                       CYCLE
+                                                                                                                                                                                                   TIME
+                                                                                                     PHASE
+                                                                                                                                                                                    4
+         ROAD FROM                                                             1                    2                        3
+
+                      A 3RD BLOCK R L S L P                                                                                                                                         EXCLUSIVE
+                                                                                                                                                                                       PEDESTRIAN
+DATA                  B                                      J P NAGAR                              LS                       L
+
+                      C                                      BANASHANKARI                                   RL
+
+      07:00                                                  08:00             50                   25                       30                                                     10                            115
+
+TIMINGS 08:00                                                21:00             70                   30                       40                                                     10                            150
+
+      21:00                                                  22:00             50                   25                       30                                                     07                            112
+
+      FROM C                                                                                                                                                                        MYSORE ROAD &
+                                                                                                                                                                                       KANAKAPURA
+BANASHANKARI                                                                                                                                                                               ROAD
+
+                                                          B                       3RD BLOCK                                                                                         B
+
+                                                                                     A                                                                                                                                                       JAYANAGAR & J P NAGAR
+
+                                                                                                                          D                                                                                                  C
+
+                                                                                                    DOLLARS COLONY
+
+                      FROM J P
+                         NAGAR
+
+                                                                                                                                                                                 A  BANNERAGHATTA
+                                                                                                                                                                                       ROAD
+                                                                               TIMINGS DATA
+
+BANNERGATTA RD X JAYANAGAR RD                                                                           PHASE                                                                                                     CYCLE
+                                                                                                                                                                                                                   TIME
+      ROAD FROM                                                            1                 2          3                        4                                                                 5
+                                                                                                                                                                                                                   165
+      A                  BANNERGATTA                                    RL S                                                     L                                                                                 100
+                                                                                                                                                                                                                   170
+      B                  KANAKAPURA                                                RL S                 L                                                                                          EXCLUSIVE
+                                                                                                                                                                                                      PEDESTRIAN
+DATA
+
+      C                  JAYANAGAR                                         L                            RL S
+
+                  D      DOLLARS                                                             L                                  RL S
+                         COLONY
+               07:00                                                       45      40                   30                       40                                                                10
+TIMINGS 10:00                 10:00
+                              17:00                                        25      25                   20                       20                                                                10
+               17:00          23:00
+                                                                           40      45                   40                       35                                                                10
+
+DELMIA - JAYANAGAR JUNCTION, JAYANAGAR POLICE STATION - FIXED
+
+                                                                                                72
+

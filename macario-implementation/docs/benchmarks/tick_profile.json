@@ -1,0 +1,99 @@
+{
+  "strategy": "smart",
+  "seed": 1,
+  "rate_per_hour": 6.0,
+  "simulated_hours": 1.0,
+  "dt_sim_s": 1.0,
+  "ticks": 3600,
+  "build_engine_s": 54.69,
+  "tick_ms": {
+    "mean": 3.037,
+    "median": 0.195,
+    "p99": 0.442,
+    "max": 6260.563
+  },
+  "ticks_with_route_search": 4,
+  "mean_tick_ms_with_search": 2548.534,
+  "mean_tick_ms_without_search": 0.206,
+  "total_route_searches": 29,
+  "total_route_ms": 10114.5,
+  "total_gc_ms": 13.4,
+  "rss_mb": {
+    "after_build": 1463.8,
+    "peak_during_run": 1464.6,
+    "end": 1464.6
+  },
+  "slowest_ticks": [
+    {
+      "tick": 2985,
+      "tick_ms": 6260.563,
+      "route_searches": 8,
+      "route_ms": 6241.021,
+      "gc_ms": 3.597
+    },
+    {
+      "tick": 2423,
+      "tick_ms": 2130.88,
+      "route_searches": 7,
+      "route_ms": 2111.491,
+      "gc_ms": 0.0
+    },
+    {
+      "tick": 1645,
+      "tick_ms": 1608.197,
+      "route_searches": 9,
+      "route_ms": 1586.306,
+      "gc_ms": 0.348
+    },
+    {
+      "tick": 2850,
+      "tick_ms": 194.497,
+      "route_searches": 5,
+      "route_ms": 175.721,
+      "gc_ms": 0.0
+    },
+    {
+      "tick": 155,
+      "tick_ms": 4.88,
+      "route_searches": 0,
+      "route_ms": 0,
+      "gc_ms": 4.715
+    },
+    {
+      "tick": 2735,
+      "tick_ms": 4.836,
+      "route_searches": 0,
+      "route_ms": 0,
+      "gc_ms": 4.596
+    },
+    {
+      "tick": 3576,
+      "tick_ms": 1.449,
+      "route_searches": 0,
+      "route_ms": 0,
+      "gc_ms": 0.0
+    },
+    {
+      "tick": 3139,
+      "tick_ms": 0.61,
+      "route_searches": 0,
+      "route_ms": 0,
+      "gc_ms": 0.0
+    },
+    {
+      "tick": 3138,
+      "tick_ms": 0.582,
+      "route_searches": 0,
+      "route_ms": 0,
+      "gc_ms": 0.0
+    },
+    {
+      "tick": 2993,
+      "tick_ms": 0.535,
+      "route_searches": 0,
+      "route_ms": 0,
+      "gc_ms": 0.0
+    }
+  ],
+  "note": "Single run, single machine, shared CPU with other jobs. Timings vary between runs."
+}

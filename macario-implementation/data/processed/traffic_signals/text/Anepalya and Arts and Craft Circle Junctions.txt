@@ -1,0 +1,83 @@
+                              ANEPALYA JUNCTION, ASHOK NAGAR POLICE STATION - FIXED
+
+                                                                         TIMINGS DATA
+
+                              HOSUR RD X BANNERUGHATTA RD                                     PHASE                                       CYCLE
+                                                                                                                                            TIME
+                                                  ROAD FROM                     1             2
+                                                                                                                             3
+
+                                                  A      CMP JN              R          S                                    EXCLUSIVE
+                                                                                                                                PEDESTRIAN
+                              DATA                B      ADUGODI JN                           LS
+
+                                                  C      BANNERUGHATTA          L
+
+                                                               ROAD
+
+                                                  07:00        09:00            30            30                             10                                        070
+
+                                                  09:00        12:00            40            55                             10                                        105
+
+                              TIMINGS 12:00                    15:00            30            30                             10                                        070
+
+                                                  15:00        21:00            45            50                             10                                        105
+
+                                                  21:00        23:00            25            25                             10                                        060
+
+                              SUNDAY 07:00                     22:30            30            25                             10                                        065
+
+                                                             CONTROLLER
+
+                     A                                                                                                                                   BRIGADE ROAD
+FROM CMP JN
+
+                                                                          FROM ADUGODI                             CAUVERY
+                                                                         B                                           ARTS &
+                                                                                                                     CRAFTS
+
+                                                                                              FROM MAYO
+                                                                                                  HALL A
+
+                                                                                                                                                                                                                                                                                                                                                            FROM ANILFROM
+                                                                                                                                                                                                                                                                                                                                                              KUMBLEBANNERUGATTA
+
+                                                                                                                                                                                                                                                                                                      B CIRCLEROAD
+
+                              C
+
+                                                                                                                                                                                                                                                                                                                                     MANEKSHAW
+                                                                                                                                                                                                                                                                                                                                  PARADE GROUND
+
+                                                                                                                                                                                                                                          C
+                                                                                                                                            FROM KAMRAJ
+                                                                                                                                               CIRCLE
+
+                                                                         TIMINGS DATA
+
+                                                                                              PHASE                                                                                  CYCLE
+                                                                                                                                                                                      TIME
+                              ROAD FROM                                  1                 2         3
+                                                                                                                                                                       4
+
+                              A                   MAYO HALL              RL S                                                               EXCLUSIVE
+                                                                                                                                               PEDESTRIAN
+                        DATA  B                   ANIL KUMBLE                           RL S         L
+
+                                                     CIRCLE
+
+                              C                   KAMRAJ CIRCLE          L                        RL S
+
+                              07:00                  08:00               20             20           40                                                  10                 090
+
+                              08:00                  12:00               50             45           50                                                  10                 155
+
+                        TIMINGS 12:00                16:00               50             30           60                                                  10                 150
+
+                              16:00                  21:00               60             40           60                                                  10                 170
+
+                              21:00                  23:00               30             30           50                                                  10                 120
+
+                        ARTS & CRAFT CIRCLE JUNCTION, ASHOK NAGAR POLICE STATION - FIXED
+                                                                                     11
+

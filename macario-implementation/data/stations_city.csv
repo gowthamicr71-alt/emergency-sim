@@ -1,0 +1,847 @@
+station_id,name,type,lat,lon,units
+1,Bengaluru Secretariat Fire Station,fire,12.9777636,77.5888047,1
+2,Unnamed fire station (node/11939010319),fire,13.0280181,77.5208174,1
+3,ITI Fire Station,fire,13.0037983,77.6786402,1
+4,Hebbal Fire Station,fire,13.0482487,77.6185279,1
+5,High Grounds Fire Station,fire,12.9806465,77.5799315,1
+6,Whitefield Fire Station,fire,12.9872951,77.7320776,1
+7,Nagarbhavi Fire Station,fire,12.9354153,77.5100278,1
+8,Anjanapura Fire Station,fire,12.8575018,77.562241,1
+9,Hulimavu Fire Station,fire,12.8722734,77.5988171,1
+10,Banashankari Fire Station,fire,12.9219873,77.5612464,1
+11,Bengaluru North Fire Station,fire,12.9625648,77.5634365,1
+12,Peenya Fire Station,fire,13.0280174,77.5205642,1
+13,Fire Station,fire,13.0226203,77.5499132,1
+14,Hoskote Fire Station,fire,13.0659732,77.7789795,1
+15,Yelahanka Fire Station,fire,13.1251221,77.6009368,1
+16,Rajajinagar Fire Station,fire,12.980678,77.5485008,1
+17,Banaswadi Fire Station,fire,13.011686,77.646003,1
+18,Electronics City Fire Station,fire,12.8353689,77.6626414,1
+19,Sarjapura Road Firestation,fire,12.9168493,77.6738703,1
+20,Office of the Chief Fire Officer,fire,12.9727039,77.6102728,1
+21,Mahadevapura Fire Station,fire,12.9985615,77.7023733,1
+22,Jayanagara Fire Station,fire,12.9338195,77.6002806,1
+23,Seshadripuram Police Station,police,12.9881279,77.5744324,1
+24,Rajaji Nagar Police Station,police,12.9945063,77.554298,1
+25,Kengeri Police Station,police,12.9104906,77.4815428,1
+26,NIMHANS Police Outpost,police,12.9406149,77.5949214,1
+27,Mico Layout Traffic Police Station,police,12.9132041,77.6009835,1
+28,Chandra Layout Police Station,police,12.9589313,77.5283822,1
+29,Mahadevapura Traffic Police,police,12.9964893,77.6935636,1
+30,Office Of The Assistant Commissioner Whitefield Subdivision,police,12.9964748,77.6936783,1
+31,Unnamed police station (node/12265548492),police,13.0747194,77.633371,1
+32,Cubbon Park Traffic Police Station,police,12.9760045,77.5981119,1
+33,Hebbal Police Station,police,13.0386192,77.5896244,1
+34,Unnamed police station (node/13205997044),police,12.8715628,77.5760581,1
+35,Cybercrime Police Station,police,12.9903748,77.5929507,1
+36,Vyali Kaval Police Station,police,13.0015732,77.578628,1
+37,Police Station,police,12.9363435,77.5615008,1
+38,Commercial Street Police Station,police,12.9825702,77.6070982,1
+39,Vijaynagar Traffic Police Station,police,12.9733449,77.5414869,1
+40,Kadugodi Police Station,police,12.995384,77.7574684,1
+41,Indiranagar Traffic Police Station,police,12.967409,77.6559012,1
+42,Vijayanagar Police Station,police,12.9707264,77.5377251,1
+43,Chamarajapet Police Station,police,12.9604765,77.5643202,1
+44,Shankarapuram Police Station,police,12.9538729,77.570101,1
+45,Peenya Police Station,police,13.0360107,77.5211853,1
+46,Cottenpet Police Station,police,12.9680925,77.5700945,1
+47,Women's Police Station,police,12.9292268,77.5678506,1
+48,Thyagaraja Nagar Police Station,police,12.929436,77.5678479,1
+49,BSK 3rd stage Police Station,police,12.9235553,77.5533335,1
+50,Magadi Road Police Station,police,12.9736307,77.5504784,1
+51,Krishna Rajendra Market Police Station,police,12.9649402,77.5761878,1
+52,Hulimavu Police Station,police,12.87667,77.6000418,1
+53,Chikkapete Police Station,police,12.9707012,77.5736393,1
+54,Nandini Layout Police Station,police,13.0124684,77.5368288,1
+55,Banashankari Police Station,police,12.9229116,77.5650055,1
+56,Kodigehalli Police Station,police,13.0621975,77.5741087,1
+57,Hennur Police Station,police,13.0237703,77.6457711,1
+58,Sampangi Rama Nagar Police Station,police,12.9632542,77.5920638,1
+59,DCP Bangalore North Traffic Police,police,13.0181973,77.5581675,1
+60,Jayanagar 4th Block Police Station,police,12.9285653,77.5813657,1
+61,Indiranagar Traffic Police Station,police,12.978243,77.6404269,1
+62,Karnataka State Reserve Police,police,12.9691307,77.6168652,1
+63,Vidhana Soudha Police Station,police,12.9773726,77.5884362,1
+64,Traffic Police Cabin,police,12.9568555,77.7011085,1
+65,J J R Nagar Police station,police,12.9643591,77.5551587,1
+66,Avenue Road Police Chowky,police,12.9680176,77.5787039,1
+67,Cubbon Park Police Station,police,12.9762399,77.5983458,1
+68,Maleshwaram Police station,police,12.9966811,77.5696708,1
+69,Hulimavu Traffic Police Station,police,12.8565752,77.5889783,1
+70,Chennamanakere Achukattu Police Station,police,12.9301326,77.5606044,1
+71,Bellanduru Traffic Police Station,police,12.9217846,77.6616311,1
+72,Electronics City Traffic Police Station,police,12.8394292,77.661459,1
+73,HAL Traffic Police Station,police,12.9588013,77.6675094,1
+74,Upparpet Traffic Police Station,police,12.9744833,77.5748342,1
+75,Traffic Police Station,police,12.9724461,77.5386676,1
+76,Thalaghattapura Police Station,police,12.8689461,77.5362854,1
+77,Unnamed police station (node/4472318420),police,12.9081741,77.6368327,1
+78,Byadarahalli Police Station,police,12.9867684,77.491253,1
+79,Electronics City Police Station,police,12.839963,77.6631389,1
+80,Jalahalli Police Station,police,13.0486481,77.5495673,1
+81,High Grounds Traffic Police Station,police,12.9848902,77.5828907,1
+82,JC Nagara Police Station,police,13.0057165,77.5934124,1
+83,Police Headquarters,police,12.9695368,77.5877623,1
+84,Tilaknagar Police Station,police,12.928367,77.5905691,1
+85,Ramamurthy Nagar Police Station,police,13.0041876,77.6659393,1
+86,Indira Nagar Police Station,police,12.983019,77.6384106,1
+87,Jeevan Bhima Nagar Police Station,police,12.9677712,77.6556937,1
+88,Mico Layout Police Station,police,12.9086369,77.6105652,1
+89,Girinagar Police Station,police,12.935917,77.5439681,1
+90,Sanjayanagar Police station,police,13.0334592,77.575922,1
+91,Police Station,police,12.9965632,77.6425776,1
+92,Upparpet Traffic Police Station,police,12.974509,77.5749573,1
+93,Unnamed police station (way/1065763447),police,12.8855051,77.671825,1
+94,Bellandur Traffic Police Station,police,12.9218104,77.6615877,1
+95,Police Headquarters,police,12.9695069,77.5878999,1
+96,Department of Prisons & Correctional Services,police,12.9803068,77.5816026,1
+97,Adugodi Traffic Police Station,police,12.941575,77.6087581,1
+98,Adugodi Police Station,police,12.9392272,77.6101711,1
+99,City Armed Reserve North,police,13.0750508,77.6355609,1
+100,Yeshwantpura Police Station,police,13.0176759,77.5586405,1
+101,Whitefield Police Station -Office of the Deputy Commisionner,police,12.9753972,77.7511488,1
+102,Superintendent of Police,police,12.9895892,77.5919687,1
+103,Koramangala Police Station,police,12.9411249,77.6214094,1
+104,Pulakeshi Nagar Police Station,police,12.9992656,77.6196004,1
+105,Rajaji Nagar Police Station,police,12.9945222,77.5543647,1
+106,High Grounds Traffic Police Station,police,12.9848485,77.582926,1
+107,Kumaraswamy Layout Police Station,police,12.9050913,77.5629532,1
+108,Viveknagar Police Station,police,12.9519225,77.6223771,1
+109,Shivajinagar Traffic Police Station,police,12.9879116,77.6035733,1
+110,Konanakunte Police Station,police,12.8838697,77.566364,1
+111,Bagaluru Police Station,police,13.1401026,77.6704343,1
+112,Old Marathahalli Police Station,police,12.9455745,77.6978812,1
+113,DJ Halli Police Station,police,13.0114297,77.613114,1
+114,Unnamed police station (way/1217247634),police,12.9654462,77.5100536,1
+115,Office of the Assisstant Commisioner of the Police,police,13.1001739,77.583957,1
+116,Vijayanagara Traffic Police Station,police,12.9605733,77.5408389,1
+117,Wilson Garden Police Station,police,12.9502273,77.59609,1
+118,Siddapura Police Station,police,12.9388695,77.5923931,1
+119,Basavangudi Police Station,police,12.9421868,77.5742576,1
+120,Hennur Traffic Police Station,police,13.0706787,77.6363677,1
+121,Mahadevpura Police Station,police,12.9968412,77.6928386,1
+122,Unnamed police station (way/1353870717),police,12.9964536,77.6936328,1
+123,Baiyyapannahalli Police Station,police,12.9917243,77.6573348,1
+124,Whitefield Traffic Police Station,police,12.994261,77.7571837,1
+125,Banaswadi Police Station,police,13.019667,77.640153,1
+126,Subramanyanagar Police Station,police,13.0033519,77.553763,1
+127,Bharthinagar Police Station,police,12.9911983,77.6120845,1
+128,RT Nagar Police Station,police,13.0246853,77.5931961,1
+129,Kadugondanahalli Traffic Police Station,police,13.0198368,77.6192482,1
+130,Kadugondanahalli Police Station,police,13.019412,77.6192385,1
+131,Rajarajeshwari Nagar Police Station,police,12.9128317,77.5205301,1
+132,KR Puram Traffic Police Station,police,13.0079042,77.6938054,1
+133,Varthur Police Station,police,12.9380045,77.7469369,1
+134,Basaveshwaranagar Police Station,police,12.9853663,77.5426053,1
+135,Marathahalli Police Station,police,12.9443668,77.6973659,1
+136,Central Police Station,police,12.9601119,77.5720734,1
+137,Halasuru Gate Traffic Police Station,police,12.9663996,77.5869482,1
+138,CID Office,police,12.9814003,77.5854928,1
+139,Srirampura Police Station,police,12.9899867,77.5649335,1
+140,Cubbon Park Police Station,police,12.9762147,77.59823,1
+141,Indira Nagar Police Station,police,12.9829813,77.6384021,1
+142,Additional Director General of Police,police,12.9776486,77.6009219,1
+143,Amrutahalli Police Station,police,13.0569304,77.5985304,1
+144,HAL Police Station,police,12.955069,77.6828084,1
+145,JP Nagar Police Station,police,12.9118515,77.5875409,1
+146,S.J. Park Police,police,12.9609483,77.5831297,1
+147,Soladevanahalli Police Station,police,13.0937944,77.4907575,1
+148,Madiwala Traffic Police Station,police,12.9210123,77.6206703,1
+149,Mico Layout Police Station,police,12.9085997,77.6107062,1
+150,Halasuru Police Station,police,12.9747298,77.6252446,1
+151,Ashok Nagar Police Station,police,12.9715906,77.6101953,1
+152,Kothanur Police Station,police,13.0555136,77.6463263,1
+153,HSR Police station,police,12.9202049,77.6513037,1
+154,Bellanduru Police Station,police,12.9189675,77.6679657,1
+155,Gangammagudi Police Station,police,13.0720972,77.5301925,1
+156,Unnamed police station (way/668612952),police,12.8766722,77.6000885,1
+157,Sadhashivanagar Police Station,police,13.0150562,77.572489,1
+158,Yelahanka Police Station,police,13.0954067,77.5938087,1
+159,High Grounds Police Station,police,12.9900857,77.592733,1
+160,Mahalakshmipuram Police Station,police,13.0028406,77.5474203,1
+161,Cyber Crime Police Station,police,12.9840317,77.5946765,1
+162,Commisioner of Police,police,12.9846144,77.5947408,1
+163,R T Nagar Traffic Police station,police,13.0333764,77.5886107,1
+164,KR Puram Police Station,police,13.0085857,77.6932045,1
+165,Siddanth Hospital,hospital,12.9563317,77.7305782,1
+166,Devine Hospital,hospital,13.0038999,77.6039313,1
+167,Suraksha Hospital,hospital,13.048083,77.628791,1
+168,Lalbagh Nursing Home,hospital,12.9452313,77.5861734,1
+169,Government Maternity Hospital,hospital,12.9988604,77.5817424,1
+170,Lotus Hospital,hospital,12.9144825,77.6491563,1
+171,Ayaans Hospital,hospital,12.9782618,77.6435889,1
+172,Zymus Hospitals,hospital,12.8784742,77.5450234,1
+173,Cadabam's Hospitals,hospital,12.906071,77.5869281,1
+174,JJ Hospital,hospital,12.8350455,77.693987,1
+175,Fortis Hospital  Nagarbhavi,hospital,12.9596032,77.5112481,1
+176,MEDSTAR Speciality Hospital,hospital,13.058128,77.5860405,1
+177,New Akshay Mallya Hospital,hospital,12.9568527,77.6990468,1
+178,Uvin Care Hospital,hospital,12.9778346,77.6282837,1
+179,Sai Sparsh Hospital,hospital,12.8933895,77.6368614,1
+180,Bengaluru City Hospital,hospital,12.9075935,77.5707809,1
+181,Aspire Hospital,hospital,12.9971683,77.6145878,1
+182,Presidency Hospital,hospital,12.9951629,77.69923,1
+183,Dhee Hospital,hospital,12.8835095,77.550214,1
+184,Sai Thunga Hospitals,hospital,12.9240012,77.6481809,1
+185,Esha Hospital,hospital,13.098072,77.567378,1
+186,Chirag Global Hospital,hospital,12.9058817,77.6037517,1
+187,Manipal Hospital OPD,hospital,13.0624568,77.592227,1
+188,PMC Hospital,hospital,13.0065047,77.5545009,1
+189,New Varalakshmi Hospital,hospital,12.9988382,77.5550964,1
+190,Ashwini Hospital,hospital,13.0988482,77.5978974,1
+191,Apollo Cradle Children's Hospital,hospital,13.002768,77.5536287,1
+192,Motherhood Children's Hospital,hospital,13.0620051,77.5930638,1
+193,Abiramm Hospital,hospital,12.8728525,77.6515698,1
+194,Sri Sai Hospital,hospital,12.871395,77.6542581,1
+195,Raksha Hospital,hospital,12.8892622,77.6505317,1
+196,BGS Gleneagles Hospitals,hospital,12.90306,77.4974982,1
+197,St Philomenas Hospital OPD Building,hospital,12.9658506,77.6109015,1
+198,Hiremath Hospital,hospital,12.9754354,77.5358965,1
+199,Gawai Hospital,hospital,12.9962739,77.6075693,1
+200,Beams Hospitals Private Limited,hospital,12.9342277,77.6296323,1
+201,H Siddiah Referral Hospital,hospital,12.9569057,77.5824398,1
+202,Jindal Charitable Hospital,hospital,12.9937247,77.5539724,1
+203,Hosmat Hospitals,hospital,12.9644726,77.6143018,1
+204,Sree Venkateshwara Hospital,hospital,12.9388501,77.7472104,1
+205,AMC Multispeciality Hospital,hospital,12.9296701,77.5764082,1
+206,Trilife Hospital,hospital,13.0170153,77.6429262,1
+207,Big Hospitals,hospital,12.9405054,77.5848675,1
+208,NASA Hospitals,hospital,13.0058328,77.6597392,1
+209,Bangalore Orthopeadic And Surgical Hospital,hospital,13.0219385,77.6385853,1
+210,Metro Hospital,hospital,12.8915893,77.560715,1
+211,Nano Hospitals,hospital,12.9070989,77.5460762,1
+212,Brookefield Hospital(A Unit Of Sanjeevani Hospital),hospital,12.9668213,77.7168891,1
+213,Sakra World Hospital,hospital,12.932315,77.6852483,1
+214,Apollo Cradle & Children's Hospital,hospital,12.8695143,77.6542531,1
+215,Kauvery hospital,hospital,12.855088,77.6631602,1
+216,Sunshine Hospital,hospital,13.059585,77.648516,1
+217,Ovum Women & Child Speciality Hospital,hospital,12.9072685,77.64555,1
+218,Kriyashila Hospitals,hospital,13.0649778,77.6471105,1
+219,ESI Hospital,hospital,12.995242,77.6523255,1
+220,Karunalayam Hospital,hospital,12.9111263,77.7073377,1
+221,Maiya Multispecialty Hospital,hospital,12.942614,77.5854533,1
+222,Astrio Multispeciality Hospital,hospital,12.9804094,77.5075906,1
+223,Nagappa Hadli Hospital,hospital,13.0829889,77.5489026,1
+224,Rc Hospital,hospital,12.930936,77.5153776,1
+225,Ketham's Hospital Pvt. Ltd,hospital,13.0686568,77.5582571,1
+226,Ragavendra Hospital,hospital,13.0425433,77.5155377,1
+227,Deeksha Orthopaedic Hospital,hospital,13.0973922,77.5964894,1
+228,Shushrusha Hospital,hospital,13.0997316,77.5980216,1
+229,Chirag Hospital and Maternity Center,hospital,12.9126298,77.5913594,1
+230,Udhbhava Hospital,hospital,12.9256842,77.5489346,1
+231,DG Hospital,hospital,12.9206648,77.5598673,1
+232,Srinivasa Nursing Home,hospital,12.9423039,77.6174893,1
+233,Chaitanya Hospital,hospital,13.0990911,77.5861904,1
+234,Seventh Day Adventist Hospital,hospital,12.995625,77.6113272,1
+235,Srinivasa Nursing Home,hospital,12.9965077,77.6220456,1
+236,Suprabha Hospital,hospital,13.0079383,77.5469059,1
+237,Sangolli Nursing Home,hospital,13.0083564,77.5469273,1
+238,Diacon Hospital,hospital,13.0037682,77.5498337,1
+239,Venkateshwara Hospital,hospital,12.9257842,77.6170828,1
+240,Namratha Hospital,hospital,13.0047859,77.543073,1
+241,Mysore Hospital,hospital,13.0275337,77.5397051,1
+242,Shekar Hospital,hospital,12.9458714,77.5675192,1
+243,Punya Hospital,hospital,13.0011459,77.5359798,1
+244,Karanth Speciality Hospital,hospital,12.9160081,77.6193573,1
+245,Gangothri Hospital,hospital,12.9162878,77.6138218,1
+246,Spurthy Hospital,hospital,12.9239335,77.61116,1
+247,Manjunath Hospital,hospital,12.9483598,77.5940621,1
+248,Karthik Hospital,hospital,12.9484356,77.5942592,1
+249,Aswad Hospital,hospital,12.9147871,77.6247622,1
+250,Fortis Hospital,hospital,13.0022409,77.5490879,1
+251,Citi Hospital,hospital,12.9956506,77.5510696,1
+252,Ananya Hospital,hospital,12.9998205,77.55045,1
+253,Shivakrupa Hospital,hospital,12.973967,77.5479135,1
+254,Sri Maruthi hospital  Sheshadripuram,hospital,12.9926441,77.5742046,1
+255,Ayur Seva Hospital,hospital,13.0148188,77.6653699,1
+256,Vinayaka Specialty Hospital,hospital,12.8990004,77.6218548,1
+257,Koshys Hospital,hospital,13.0207033,77.6760593,1
+258,Gurushree Hitech Multispeciality Hospital,hospital,12.9593144,77.5265054,1
+259,Shobha Hospital  Bengaluru Urban,hospital,12.9755854,77.5313495,1
+260,Gayathri Hospital  Bengaluru Urban,hospital,12.9744053,77.5426819,1
+261,MEDSOL Hospital,hospital,12.9309944,77.4929837,1
+262,Bharathy Hospital,hospital,12.9761294,77.5326369,1
+263,Shirdi Sai Hospital,hospital,13.0372438,77.5648754,1
+264,Dhanavantri Hospital,hospital,13.0834023,77.6348642,1
+265,T.R.Hospital,hospital,12.8807554,77.5841671,1
+266,Cloud Nine Hospital,hospital,13.0078742,77.5625316,1
+267,Nayak Hospital  Gayathri Nagar,hospital,12.9993857,77.5606403,1
+268,Rajnandani Hospital  Bangalore,hospital,12.8845448,77.5701276,1
+269,Maharaja Agrasen Hospital  Bengaluru Urban,hospital,12.915903,77.5550223,1
+270,Banashankari Referral Hospital,hospital,12.9231342,77.5642974,1
+271,Bangalore Kidney Foundation - NU Hospital,hospital,12.9179548,77.555816,1
+272,GM Hospital  Nagarabhavi,hospital,12.9613237,77.511726,1
+273,Shanbhag Hospital,hospital,12.9856882,77.5435424,1
+274,Trupti Nursing Home,hospital,12.9946566,77.5397544,1
+275,Srivijaya Speciality Hospital,hospital,13.0124345,77.6580271,1
+276,Soukya Hospital,hospital,13.0774744,77.5587548,1
+277,Blossoms Hospital,hospital,12.9064393,77.6308237,1
+278,ESi Hospital,hospital,13.0077936,77.6923101,1
+279,Srujana Hospital,hospital,12.8413465,77.6475451,1
+280,Swamy Hospital,hospital,12.8550625,77.6642727,1
+281,Sharavathi Hospitals (P) Ltd.,hospital,12.9623406,77.5342853,1
+282,Shanti Hospital,hospital,12.9235041,77.5857517,1
+283,Apollo Hospital,hospital,12.9263714,77.6765455,1
+284,Konanakunte Government Hospital,hospital,12.8840897,77.5664029,1
+285,Rajarajeshwari Hospital and Medical College,hospital,12.896052,77.4618775,1
+286,Cloud Nine Hospital,hospital,12.9878709,77.7319773,1
+287,Motherhood Hospital(Unit Of Rhea Healthcare Pvt Ltd),hospital,12.9784409,77.6375845,1
+288,Rashmi Hospital,hospital,12.9766951,77.6362278,1
+289,Sree Venkateshwara Speciality Hospital,hospital,12.9425246,77.6025303,1
+290,Sri Sai Krupa Hospital  Bengaluru Urban,hospital,13.0294181,77.5593857,1
+291,Government Hospital,hospital,12.8870605,77.603414,1
+292,Rajashree Granthim hospital,hospital,12.8893134,77.602422,1
+293,Sri Laxmi Hospital,hospital,12.8504718,77.6553058,1
+294,JBS Hospital,hospital,12.9207173,77.5745968,1
+295,Krishna Nursing Home,hospital,12.9474222,77.5986921,1
+296,Shifa Hospital  Bengaluru Urban,hospital,12.9900105,77.5988107,1
+297,HCG Cancer Hospital,hospital,12.9603157,77.5930493,1
+298,Prashanth Hospital,hospital,12.9066637,77.6287463,1
+299,Dianova Diabetes Center and Hospital,hospital,13.0147612,77.6335463,1
+300,Dr Raos Maternity Hospital,hospital,12.9850421,77.5460481,1
+301,Sagar Chandramma Hospitals,hospital,12.9485535,77.5748248,1
+302,Sri Vijayalakshmi Pragathi Hospital,hospital,13.0371728,77.6409543,1
+303,Stanford Speciality Hospital,hospital,12.911533,77.6764094,1
+304,Dr Mohan Nursing Home,hospital,12.9124371,77.6813917,1
+305,Life Care Hospital,hospital,12.9194712,77.6130111,1
+306,Bhagavathi Hospitals Private Limited,hospital,12.9161259,77.6311505,1
+307,Gunasheela Hospitals,hospital,12.9250105,77.6278708,1
+308,Sarvodaya Hospital,hospital,12.9390944,77.5619057,1
+309,Regal Hospital,hospital,13.0830463,77.6347174,1
+310,Dr. Bhargavi Reddy Women & Children Hospital,hospital,12.975403,77.6470594,1
+311,Axon Speciality Hospital,hospital,12.973892,77.6460904,1
+312,Procare Hospital,hospital,13.0203944,77.6512682,1
+313,Sriram Hospital  Bangalore,hospital,13.0087504,77.6939806,1
+314,K R Puram Super Speciality Hospital,hospital,13.0110115,77.6935975,1
+315,Maithri Nursing Home,hospital,13.0048396,77.7036425,1
+316,Medic Star Hospital,hospital,12.9876871,77.6093097,1
+317,Hsis Gosha Hospital,hospital,12.9856985,77.6058578,1
+318,Santosh Hospital,hospital,12.9959413,77.6082575,1
+319,Hospital,hospital,12.9914123,77.6117329,1
+320,Ayurvaid Hospital,hospital,12.9552696,77.6428508,1
+321,H B S Hospital,hospital,12.9891941,77.6037864,1
+322,Desai Nursing Home,hospital,12.9863736,77.5793154,1
+323,Fortis Hospital,hospital,12.9881648,77.5548179,1
+324,Herbocare Hospital Pvt,hospital,13.0204424,77.6440607,1
+325,Chiranjeevi Hospital & Maternity Home,hospital,12.9386994,77.5518394,1
+326,Vinayaka Hospital  Hanumantha Nagar,hospital,12.9373748,77.5494778,1
+327,Diavista Diabetes & Multispeciality Hospital,hospital,12.9354293,77.5477956,1
+328,Meenakshi Hospital,hospital,12.9420715,77.553698,1
+329,Medi-Tech Multi Speciality Hospital,hospital,12.9408667,77.5603657,1
+330,Kusuma Hospital,hospital,12.9420124,77.5506918,1
+331,Ring Road Hospital,hospital,12.9274553,77.5516293,1
+332,Pulse Multispecialty Hospital,hospital,12.9389007,77.5438808,1
+333,Surya Galaxy Hospital,hospital,12.9316792,77.5450887,1
+334,New Life Hospital bangalore,hospital,12.9967611,77.7591252,1
+335,Pristine Hospital,hospital,12.9984229,77.5403887,1
+336,Sri Vinayaka Hospital,hospital,12.9575029,77.5276466,1
+337,Hospital Sharavathi,hospital,12.9594984,77.5275515,1
+338,Manasa Hospital,hospital,12.968821,77.5246297,1
+339,Saikrupa Hospital For Women's and Surgical Centre,hospital,12.9691657,77.5351921,1
+340,Acura Speciality Hospital,hospital,12.9353208,77.6205504,1
+341,Vijayanagar Global Hospital,hospital,12.9717905,77.5372864,1
+342,Padmashree Nursing Home and Maternity Home,hospital,12.958321,77.5350434,1
+343,Dhanush Hospital,hospital,12.9706209,77.5151893,1
+344,S K Hospital  Bengaluru Urban,hospital,12.957572,77.5184436,1
+345,Green City Hospital  Bengaluru Urban,hospital,12.9062193,77.580682,1
+346,Oxford Hospital,hospital,12.9312101,77.5756907,1
+347,Oxford Hospital,hospital,12.8584183,77.6653346,1
+348,R R Hospital & Trauma Centre,hospital,12.9059465,77.5904192,1
+349,Springleaf Hospital,hospital,12.853228,77.6653506,1
+350,Sri Ram Hospital,hospital,13.0096231,77.6924713,1
+351,Sri Sai Ram Hospital,hospital,12.8943049,77.5682821,1
+352,Tamara Hospital & IVF Centre,hospital,13.0044499,77.5530755,1
+353,Anupama Hospital,hospital,12.9838763,77.4788534,1
+354,Deepa Hospital,hospital,13.0120509,77.6998816,1
+355,Manasa Hospital  Vijayanagar,hospital,12.9709463,77.5451059,1
+356,Sathya Hospital,hospital,13.0185503,77.6364728,1
+357,Agarahara Government Hospital,hospital,13.0957329,77.6273067,1
+358,Nagarathna Hospital,hospital,12.9056092,77.5426964,1
+359,Ramakrishna Hospital,hospital,12.8500655,77.6624706,1
+360,Sathya Sai Lake Side Ortho Hospital,hospital,13.0215807,77.7128053,1
+361,Comfort Multispeciality Hospital,hospital,12.9817167,77.6800412,1
+362,Cambridge Hospital,hospital,12.9716236,77.6273835,1
+363,Hosmat Hospital,hospital,13.0080001,77.5837482,1
+364,Cloudnine Hospital Pvt. Ltd.,hospital,12.9597752,77.6569127,1
+365,Columbiaa Hospital,hospital,13.0104342,77.6583242,1
+366,Altius Hospital,hospital,12.9849537,77.5569222,1
+367,Bangalore Diabetes Hospital,hospital,12.9918415,77.5968531,1
+368,NU Hospitals,hospital,13.011845,77.5526061,1
+369,Chord Road Hospital Pvt Ltd,hospital,12.9981215,77.5404836,1
+370,V. S. Achar Multispeciality Hospital,hospital,12.9472091,77.5966914,1
+371,Nature Cure Hospital,hospital,12.933223,77.5842632,1
+372,Government Hospital,hospital,12.966103,77.5549647,1
+373,Pristline Hospital,hospital,12.9978931,77.5436127,1
+374,Sri Shankara Cancer Hospital And Research Centre (A Service Unit Of Sscf),hospital,12.9542624,77.5709473,1
+375,Bengaluru Hospital  Susruta Medical Aid AndResearch Home Limited,hospital,12.9376734,77.5802836,1
+376,Vathsalya Speciality Hospital,hospital,12.9939752,77.5391801,1
+377,Lakeside Medical Centre and Hospital,hospital,12.9878631,77.6177434,1
+378,Maruthi Hospital,hospital,12.9677607,77.5413282,1
+379,Aparna Hospital,hospital,12.9362087,77.616947,1
+380,Apollo Spectra Hospitals,hospital,12.9338175,77.6201615,1
+381,Sankeerthana Hospital and Fertility Center,hospital,12.9256013,77.6359638,1
+382,Jayashree Multi Specilaity Hospital,hospital,12.881611,77.6260763,1
+383,Bangalore Prime Hospital,hospital,13.066842,77.6390545,1
+384,Manipal Northside Hospital,hospital,13.0011275,77.5639285,1
+385,Sujatha Hospital,hospital,12.9781293,77.6372391,1
+386,Patil Hospital,hospital,13.011214,77.6979598,1
+387,Omega Multispeciality Hospital,hospital,13.1001877,77.5813432,1
+388,NDR Hospital,hospital,13.0957808,77.5792872,1
+389,Divakars speciality Hospital,hospital,12.9100629,77.5924585,1
+390,Boregowda Lingamma Hospital,hospital,13.016705,77.539386,1
+391,Kanva Hospital,hospital,13.0175606,77.5394308,1
+392,Kengeri Upanagara Government Hospital,hospital,12.9156896,77.4808065,1
+393,BMTC Hospital,hospital,12.9234317,77.5923374,1
+394,Ashok Hospital,hospital,12.9948905,77.5347984,1
+395,Balaji Hospital and Gastroenterology Center,hospital,12.9376087,77.5666429,1
+396,Abhay Hospital,hospital,12.9517481,77.4939886,1
+397,Chaitanya Hospital,hospital,13.0237316,77.5941463,1
+398,Dr. B. Venkatasubbarao Memorial Hospital,hospital,12.9981979,77.568151,1
+399,Sri Sai Hospital  Bengaluru Urban,hospital,13.0370143,77.6238732,1
+400,Jupiter Hospital And Institute Of Vascular Surgery,hospital,12.9998457,77.5663653,1
+401,Shreyas Hospital  Bengaluru Urban,hospital,12.9829857,77.5309655,1
+402,Ashirwad Hospital,hospital,13.0289685,77.6045479,1
+403,N.D.R. Hospital,hospital,13.0965172,77.5787745,1
+404,Radha Maternity and Surgical Hospital,hospital,12.9690441,77.5688544,1
+405,Hitech Kidney Stone Hospital  Bengaluru Urban,hospital,12.9878104,77.5809833,1
+406,Vaidyam Hospital,hospital,12.9845512,77.5528322,1
+407,Suresh Hospital - Bangalore,hospital,12.9897745,77.5551014,1
+408,Supra South City Hospital,hospital,12.8919509,77.5799654,1
+409,Chandana Hospital,hospital,12.9579894,77.5114394,1
+410,J M J Hospital  Bengaluru Urban,hospital,13.0398217,77.6230843,1
+411,Sri Krishna Hospital,hospital,12.9215013,77.5655432,1
+412,Bilva Hospital,hospital,12.9989833,77.5802015,1
+413,Sri Venkateshwara Hospitals,hospital,12.926471,77.6167399,1
+414,C.S. Hospital,hospital,12.9118831,77.5528805,1
+415,Anugraha Hospital  Vijayanagar,hospital,12.9765645,77.5455876,1
+416,Apple Hospital,hospital,13.103924,77.5837862,1
+417,Amar Hospital,hospital,12.9711822,77.5781228,1
+418,The Venlakh Hospital,hospital,12.9572978,77.5644522,1
+419,Vishwabharathi Hospital Pvt. Ltd,hospital,12.9406698,77.5644596,1
+420,Saraswathi Hospital,hospital,12.9276382,77.568896,1
+421,Padmavathi Hospital  Bengaluru Urban,hospital,12.9817311,77.5333714,1
+422,Panchamukhi Specialityu Hospital,hospital,12.9957177,77.5031644,1
+423,Sri Lakshmi Multi Speciality Hospital,hospital,12.9881868,77.5087273,1
+424,K C Raju Multi Speciality Hospital,hospital,13.0090828,77.6235594,1
+425,Varalakshmi Hospital,hospital,12.924624,77.6170966,1
+426,Kala Hospital,hospital,13.0223669,77.5587304,1
+427,Shekhar Hospital  Jayanagar,hospital,12.917589,77.5948906,1
+428,Rajalakshmi Hospital,hospital,13.0842019,77.5308891,1
+429,Lions Airport City Hospital,hospital,12.9551501,77.7051643,1
+430,Mahanth Hospital,hospital,12.9079615,77.6235715,1
+431,Lakshmi Hospital  Ganganagar,hospital,13.024837,77.592089,1
+432,Lokhande S Hospital,hospital,13.0186045,77.6479433,1
+433,Dr. T.V.Ramesh Piles Hospital,hospital,13.0250141,77.5856289,1
+434,Dr Kamini Rao Hospital(A Unit Of Bacc Health Care Pvt Ltd),hospital,12.9163994,77.5847384,1
+435,Dr Ambedkar Medical College Hospital,hospital,13.0218188,77.613084,1
+436,Supriya Hospital  Bengaluru Urban,hospital,12.9929043,77.5588015,1
+437,Manju Sree Hospital,hospital,13.0212406,77.6070739,1
+438,Raj Mahal Vilas Hospital,hospital,13.0322819,77.5770459,1
+439,Essential Hospital,hospital,12.974865,77.5096312,1
+440,Shree Vijayalakshmi Hospital and Trauma Centre,hospital,13.0373572,77.6409059,1
+441,Sidvin Hospital Pvt Ltd,hospital,12.982442,77.5493681,1
+442,Ganesh Nursing Home  Bengaluru Urban,hospital,12.8957636,77.6330289,1
+443,Kavya Hospital,hospital,12.8987442,77.6263127,1
+444,Sg Hospital,hospital,12.9275311,77.5457901,1
+445,Phoenix Hospital  Bengaluru Urban,hospital,12.9608027,77.5911717,1
+446,Shreya Hospital  Bengaluru Rural,hospital,12.9215104,77.4832503,1
+447,Sri Annapoorneshwari Hospital,hospital,12.9255704,77.4857756,1
+448,Kims Hospital and Research Centre,hospital,12.9563016,77.5747874,1
+449,Bangalore Kidney Stones Hospital,hospital,12.9670215,77.5892667,1
+450,Sree Lakshmi Hospital,hospital,12.9825937,77.6814736,1
+451,Mediscope Hospital Private Limited,hospital,12.9994472,77.6162584,1
+452,Mathru Hospital - Bangalore,hospital,12.9110975,77.4806057,1
+453,Manjushree Speciality Hospital,hospital,12.9825845,77.6124926,1
+454,The Pulse Multi Speciality Hospital,hospital,12.9424801,77.5473283,1
+455,Popular Hospital,hospital,12.9514854,77.5703564,1
+456,Ayurseva Hospital,hospital,13.0139247,77.6640775,1
+457,Spine Care And Ortho Care Hospital,hospital,12.9745134,77.5493883,1
+458,Vijayashree Hospitals,hospital,12.8579673,77.5892687,1
+459,Tanmay Hospital,hospital,12.9733764,77.5474034,1
+460,Aayug Multi Speciality Hospital,hospital,12.9651587,77.7150508,1
+461,MGA Hospital,hospital,12.9568547,77.7002262,1
+462,Bhagavathi Multi Speciality Hospital,hospital,12.9160636,77.6308219,1
+463,Sri Sai Ram Hospital - Bangalore,hospital,12.9144587,77.6003156,1
+464,Susheel Hospital,hospital,12.9645006,77.5427189,1
+465,Dhanush Hospital,hospital,12.9654318,77.52312,1
+466,Av Hospital,hospital,12.938853,77.5786096,1
+467,Balaji Hospital  K.H. Ranganath Colony,hospital,12.9632506,77.5602901,1
+468,Banasawadi Hospital,hospital,13.0205082,77.6509675,1
+469,Bhavatprabhu Hospitals Pvt Limited,hospital,12.9670615,77.5903161,1
+470,Raksha Multispeciality Hospital,hospital,13.0195733,77.5419559,1
+471,Cambridge Hospital,hospital,13.0195955,77.5419813,1
+472,Prasad Hospital  Bengaluru Urban,hospital,13.0983472,77.5773677,1
+473,Saranalaya Hospital,hospital,13.1215236,77.6126106,1
+474,Gunasheela Surgical and Maternity Hospital,hospital,12.9403012,77.5764705,1
+475,Excel Care Hospital,hospital,12.9207314,77.5736019,1
+476,Hi Tech Kidney Stone Hospital,hospital,12.9271389,77.579028,1
+477,Srushti Hospital  Bengaluru Rural,hospital,12.8981572,77.6207364,1
+478,Parimala Speciality Hospital,hospital,12.9004567,77.6005474,1
+479,Banashankari Hospital,hospital,12.8443653,77.583809,1
+480,R K Hospital  Bengaluru Urban,hospital,13.0138123,77.6354731,1
+481,Unity Lifline Hospital Pvt Ltd,hospital,12.9819768,77.5108275,1
+482,J.P.Nursing Home,hospital,13.0098352,77.5384723,1
+483,Anugrahaa Hospital,hospital,12.8548947,77.6681162,1
+484,Amrutha Hospital,hospital,13.0657486,77.5992653,1
+485,Unity Hospital  Bengaluru Urban,hospital,12.910823,77.5207892,1
+486,HK Hospital,hospital,12.9085981,77.4784157,1
+487,S.S.G. Hospital,hospital,12.9868695,77.4794832,1
+488,Bengaluru West Lions Hospital,hospital,12.9563042,77.5830996,1
+489,Vijayanagar Hospital,hospital,12.9716291,77.5371969,1
+490,North Star Maternity and Nursing Home,hospital,12.9067079,77.5849275,1
+491,Sundar Hospital,hospital,13.0080166,77.6221479,1
+492,Sri Ramakrishna Hospital  Bengaluru Urban,hospital,13.0121705,77.6961802,1
+493,V Care Hospital,hospital,13.015884,77.5973475,1
+494,A.M. Hospital,hospital,12.9601022,77.5315556,1
+495,Shridevi Hospital  Bengaluru Urban,hospital,12.9617045,77.5217172,1
+496,Spandana Hospital And Medical Centre,hospital,13.0112166,77.6743939,1
+497,Sreeniwasa Hospital,hospital,12.9732706,77.5725357,1
+498,K.T.G. Hospital,hospital,13.0004769,77.5054027,1
+499,Health Cottage Hospital,hospital,12.9709143,77.6321116,1
+500,Samastha Hospitals Pvt Ltd,hospital,12.89708,77.5473364,1
+501,Poornima Hospital,hospital,13.0263344,77.595128,1
+502,S.N. Hospital,hospital,13.0357404,77.7347061,1
+503,Good Shepherd Hospital,hospital,13.0328036,77.633289,1
+504,Mamta Hospital  Bengaluru Rural,hospital,13.0377564,77.5744454,1
+505,S. J. Hospital,hospital,13.0360827,77.575065,1
+506,Republic Hospital,hospital,12.964162,77.5982255,1
+507,R.R. Hospital and Trauma Centre,hospital,12.9074269,77.5716318,1
+508,Geetha Hospital,hospital,13.0357169,77.7351701,1
+509,Suresh Hospital  Bengaluru Urban,hospital,13.0080397,77.6971089,1
+510,Sri Ram Speciality Hospital,hospital,12.9543777,77.6209764,1
+511,Zion Hospital And Research Centre Pvt.Ltd.,hospital,13.0149675,77.6354957,1
+512,Jai Maruthi Hospital,hospital,13.0068811,77.5055636,1
+513,Institute Of Nephro Urology hospital,hospital,12.9619528,77.5728562,1
+514,Well Spring hospital,hospital,12.9425676,77.6224349,1
+515,Aaroyha Mandir Hospital,hospital,13.0105038,77.5502452,1
+516,Punya Hospital  Bengaluru Urban,hospital,12.9862161,77.5374853,1
+517,Vijaya Hospital  Bengaluru Urban,hospital,12.9418827,77.48376,1
+518,Sandhyashree Hospital,hospital,12.9761802,77.5261763,1
+519,Hillside Hospital,hospital,12.9162753,77.5589544,1
+520,Pd Hinduja Sindhi Hospital,hospital,12.9646359,77.5926509,1
+521,Brinda Hospital,hospital,12.978053,77.5115959,1
+522,Sankalpa Hospital,hospital,12.95119,77.4918039,1
+523,Deepashri Hospital,hospital,12.9705902,77.5108503,1
+524,Acharya Tulsi Jain Hospital,hospital,13.0218344,77.5567093,1
+525,Get Well Hospital,hospital,12.9526616,77.61503,1
+526,Premier Hospital,hospital,13.0241863,77.5960574,1
+527,Gurukripa Hospital and Health Care Centre,hospital,13.0001802,77.5461146,1
+528,Little Flower Hospital,hospital,13.0113204,77.6771966,1
+529,Venkateswara Hospital  Bengaluru Urban,hospital,12.9543465,77.5755649,1
+530,Sai Baba Hospital,hospital,13.0093599,77.5222108,1
+531,Metro Hospital  Bengaluru Rural,hospital,12.8914666,77.5612113,1
+532,Madhu Hospital  Bengaluru Urban,hospital,12.9783164,77.5429603,1
+533,Al- Habeeb Hospital,hospital,13.0236062,77.6196139,1
+534,Venus MultiSpeciality Hospital,hospital,12.9721779,77.6807872,1
+535,Roopena Agrahara Government Hospital,hospital,12.9102142,77.6244654,1
+536,Government Hospital  Gunjur,hospital,12.922327,77.736038,1
+537,Thippenalli Government Hospital,hospital,13.031132,77.483923,1
+538,Laggere Government Hospital,hospital,13.009817,77.5231852,1
+539,Seegehalli Government Hospital,hospital,13.0164321,77.7169887,1
+540,Ullalu Government Hospital,hospital,12.9629127,77.4751834,1
+541,Government Hospital  Budigere,hospital,13.1376521,77.744809,1
+542,NELAMAHESHWARI Government Hospital,hospital,13.049152,77.510442,1
+543,Sai Hospital,hospital,13.0701337,77.6329103,1
+544,Sree Ranga Hospital,hospital,12.9358669,77.4927128,1
+545,Cure Hospital,hospital,13.0324318,77.6085263,1
+546,Chamundi Hi Tech Hospital,hospital,12.9240924,77.6177848,1
+547,Little Flower Hospital,hospital,12.9807257,77.6823734,1
+548,NMPC Hospital,hospital,13.006205,77.7004289,1
+549,R R Hospital,hospital,13.0082031,77.697197,1
+550,Jeevan Hospital,hospital,12.9901305,77.6713322,1
+551,Geriatric Hospitals,hospital,13.0283977,77.6599575,1
+552,Health Plus Multi Speciality Hospital,hospital,13.0219523,77.6994046,1
+553,Pragathi Piles Hospital,hospital,12.9966313,77.671863,1
+554,Mahaveer Hospitals,hospital,12.9895049,77.6741439,1
+555,Eshawar HospItal,hospital,13.033219,77.6747693,1
+556,Medihope Super Specialty Hospital,hospital,12.973637,77.675186,1
+557,Cure N Care Hospital,hospital,12.989869,77.676589,1
+558,Sri Lakshmi Super Speciality Hospital,hospital,13.011115,77.697361,1
+559,Prakruti Hospital,hospital,12.991561,77.6757833,1
+560,Kamadhenu Hospital,hospital,12.975501,77.534972,1
+561,OJUS Multi Speciality Hospital,hospital,12.957269,77.653945,1
+562,Benaka Hospital,hospital,12.9835824,77.5289448,1
+563,Goverment Hospital  Hosahalli,hospital,12.9744928,77.5342045,1
+564,Jhon's Medical Hospital,hospital,12.9635299,77.6662889,1
+565,Vijaya Hospital,hospital,12.96767,77.5226459,1
+566,Government Hospital,hospital,12.9780731,77.5251934,1
+567,Sai Baba Hospital,hospital,12.9698194,77.6317472,1
+568,Shree Sai Speciality Hospital,hospital,12.9555948,77.6418006,1
+569,Srinivasam Cancer Care Multi Speciality Hospital,hospital,12.961509,77.523151,1
+570,Magdum Hospital,hospital,12.9589495,77.6603768,1
+571,Athoz Hospitals,hospital,12.9673428,77.6424996,1
+572,G.R. Hospital,hospital,12.9802303,77.5548818,1
+573,Sneha Horizon Hospital,hospital,12.9754301,77.5358001,1
+574,Jagjeevanram Hospital,hospital,12.968292,77.524492,1
+575,Kangroo Hospital,hospital,12.974339,77.542325,1
+576,Abhinav Hospital,hospital,12.9757486,77.553782,1
+577,Suhusannidhi Hospital,hospital,12.969102,77.534951,1
+578,Panchsheela Nagar Hospital,hospital,12.9745497,77.5208943,1
+579,ESIC Hospital,hospital,12.9693009,77.6317545,1
+580,Ammashrees Hospital,hospital,12.9794315,77.5441641,1
+581,Lohitha Hospital,hospital,12.963951,77.64308,1
+582,Government Hospital,hospital,12.9639829,77.5188899,1
+583,Revathi Hospital,hospital,12.9679971,77.5015759,1
+584,Shanthakumari Hospital,hospital,12.9637162,77.5188263,1
+585,Sumati Hospital,hospital,12.976379,77.524439,1
+586,Swasthya Hospitals,hospital,12.9544981,77.6401572,1
+587,Sastry Memorial Hospital,hospital,12.9698787,77.5332834,1
+588,Hospitec Multispeciality Hospital,hospital,12.8859649,77.6489078,1
+589,Sri Venkateswara Hospital,hospital,12.9056165,77.6122688,1
+590,Rajashri Grandhim Hospitals,hospital,12.895426,77.607662,1
+591,Goldage Hospital,hospital,12.8908362,77.6040715,1
+592,JJ Hospitals,hospital,12.8350141,77.6953077,1
+593,Best E City Hospital,hospital,12.850377,77.6567056,1
+594,Vinayaka Hospital,hospital,12.93753,77.549675,1
+595,Medcare Hospital,hospital,12.953049,77.574203,1
+596,Sumanjara Hospital,hospital,12.9417439,77.5601782,1
+597,Corporation Hospital,hospital,12.961345,77.560893,1
+598,Mitralaya Hospital,hospital,12.945591,77.5712865,1
+599,People Tree Hospitals,hospital,12.942076,77.553598,1
+600,Government Hospital,hospital,12.9609494,77.5613939,1
+601,Verna Hospital,hospital,12.940404,77.5580361,1
+602,Government Hospital  Banglore,hospital,12.9587464,77.5573456,1
+603,Shekhar Hospital,hospital,12.945944,77.567404,1
+604,Government Hospital,hospital,12.949104,77.563226,1
+605,Jeevini Sarvodaya Hospital,hospital,12.9415883,77.5641917,1
+606,Raghavendra Hospital,hospital,12.938787,77.554296,1
+607,Parameshwari Hospital,hospital,12.948971,77.563543,1
+608,Furtde Hospital,hospital,12.9654649,77.5894756,1
+609,Manavarthapet Pregnancy Hospital,hospital,12.9702549,77.5734571,1
+610,Trinity Hospital and Heart Foundation,hospital,12.9434996,77.5796583,1
+611,Matha Pitha Hospital,hospital,12.9420276,77.575634,1
+612,ESI Hospital,hospital,12.972126,77.573351,1
+613,Herige Hospital,hospital,12.960972,77.5609696,1
+614,Gleneagles Global Hospitals,hospital,12.9654497,77.5999044,1
+615,Dave Gray Hospital,hospital,12.9458294,77.5799015,1
+616,Dr. Rudrappa's Hospital,hospital,12.9650303,77.5954946,1
+617,Aveksha Hospital,hospital,13.081777,77.54091,1
+618,Shishuka Children's Speciality Hospital,hospital,13.0193799,77.6535352,1
+619,Navya Hospital,hospital,13.0524836,77.6120857,1
+620,Icon Hospital,hospital,13.0528211,77.6041042,1
+621,Medicure Hospital,hospital,13.0283463,77.6298629,1
+622,Motherhood Women & Children Hospital,hospital,13.0102697,77.6525909,1
+623,Santhamma Hospital,hospital,13.0866852,77.5535728,1
+624,Feran Hospital,hospital,13.0263661,77.6302142,1
+625,Shree Sai Hospital,hospital,13.0885791,77.5455057,1
+626,Axis Hospital,hospital,13.065863,77.604213,1
+627,Anjani Women's Day Care Hospital,hospital,13.0188119,77.647187,1
+628,Eswar Women and Day Care Hospital,hospital,13.0658472,77.5992844,1
+629,CDEC Hospital,hospital,13.026989,77.6281742,1
+630,Milaan Hospital,hospital,13.0109537,77.6476418,1
+631,Cloudnine Hospital,hospital,13.020084,77.654053,1
+632,NDR Multi Speciality Hospital,hospital,13.1051735,77.6027864,1
+633,Valens Hospitals,hospital,13.120977,77.6176084,1
+634,Bengalure Hospital,hospital,13.1039081,77.5754898,1
+635,Amruth Hospital,hospital,13.102578,77.627895,1
+636,Saralaya Hospital,hospital,13.121743,77.629478,1
+637,Apurva Hospital,hospital,13.101335,77.59858,1
+638,Om Shakthi Hospital,hospital,13.1215701,77.6126077,1
+639,Shadab Hospital,hospital,13.1025229,77.6278506,1
+640,Jayalakshmi Hospital,hospital,13.098909,77.596219,1
+641,Sri Arogya Hospital,hospital,13.1215659,77.6250507,1
+642,Sapthagiri Hospital,hospital,13.1213668,77.6174817,1
+643,Pavan Hospitals,hospital,13.0981485,77.596139,1
+644,Kushi Hospital,hospital,13.0938081,77.5804166,1
+645,Varsha Hospital,hospital,13.1026581,77.6297932,1
+646,Lavis Hospital,hospital,12.925461,77.609021,1
+647,Sevakshetra Hospital,hospital,12.9215119,77.5724702,1
+648,Perfetual Help Hospital,hospital,12.9055752,77.5425258,1
+649,Marigold Hospital,hospital,12.9136262,77.6045369,1
+650,Bharathi Hospitals,hospital,12.9334096,77.5622345,1
+651,Devi Hospital,hospital,12.9239445,77.6198634,1
+652,Devagiri Hospital,hospital,12.924153,77.565797,1
+653,Pothys Hospital,hospital,12.9159348,77.6034098,1
+654,Center for Liver Disease Hospital,hospital,12.916234,77.593019,1
+655,Sahasra Hospital,hospital,12.920651,77.5746118,1
+656,Health India Hospital,hospital,12.9265183,77.6090995,1
+657,Shanti Hospital,hospital,12.9202202,77.5772991,1
+658,Apollo Cradle Maternity & Children's Hospital,hospital,12.916885,77.585258,1
+659,St. Martha's Hospital,hospital,12.906113,77.542548,1
+660,Ramakrishna Nursing Home and Hospital,hospital,12.9364329,77.583477,1
+661,Sri Lakshmi Multi Speciality Hospital,hospital,12.8812376,77.7516894,1
+662,Government Hospital,hospital,13.0903942,77.4966765,1
+663,Government Hospital,hospital,13.0803204,77.5535057,1
+664,Government Hospital,hospital,13.070554,77.5388968,1
+665,Kruthika Hospital,hospital,13.0650144,77.5041964,1
+666,Fathima Hospital,hospital,13.0559513,77.5329456,1
+667,Ashwini Hospital,hospital,13.0313399,77.5055985,1
+668,Esi Hospital Peenya 1st Stage,hospital,13.0280728,77.5231858,1
+669,ESI Hospital,hospital,13.004596,77.5540033,1
+670,Ramani Orthopaedic Hospital,hospital,13.0044307,77.5785238,1
+671,ESIC Model Hospital,hospital,12.9916924,77.5539007,1
+672,Government Hospital,hospital,12.9905045,77.5566355,1
+673,Esi Hospital Bangalore,hospital,12.9904985,77.5530924,1
+674,Government Hospital,hospital,12.9844963,77.5551801,1
+675,St. Johns hospital Emergency ward,hospital,12.9305937,77.6186159,1
+676,Adarsh Hospital,hospital,12.9208444,77.4847891,1
+677,Shree Manyata Hospitals,hospital,13.0544507,77.6316369,1
+678,RMV Hospital,hospital,13.0322788,77.576876,1
+679,Altius Hospital,hospital,13.0344639,77.6291947,1
+680,Yashomathi Hospitals,hospital,12.9559302,77.7112689,1
+681,Neo Hospital,hospital,12.8474,77.6439378,1
+682,Maya Hospital,hospital,12.9365283,77.7046741,1
+683,Sahasra Hospital,hospital,12.9337751,77.7433234,1
+684,Cloudnine Hospital,hospital,12.8832909,77.5500857,1
+685,St.John's Medical College Hospital,hospital,12.9296783,77.6183585,1
+686,Vanivilas Women and Children Hospital,hospital,12.9614636,77.5740186,1
+687,M S Ramaiah Hospital,hospital,13.0296687,77.5685658,1
+688,Rajarajeshwari Medical College and Hospital,hospital,12.8951518,77.4618996,1
+689,Sapthagiri Hospital,hospital,13.0705611,77.5023692,1
+690,Manipal Hospital Yeshwantpur,hospital,13.0144021,77.5560749,1
+691,Aster CMI Hospital,hospital,13.0545589,77.5916468,1
+692,Rainbow Children's Hospital,hospital,13.0655777,77.5937393,1
+693,Vikram Aura Hospitals,hospital,12.9656879,77.6097348,1
+694,BN Specialty Hospital,hospital,12.9124863,77.6765573,1
+695,Aster Women and Children Hospital,hospital,12.9883438,77.7339469,1
+696,Prakriya Hospital,hospital,13.0463371,77.5065295,1
+697,People Tree Hospitals,hospital,13.028287,77.5391496,1
+698,Charaka Super Speciality Hospital,hospital,12.9896977,77.6022906,1
+699,Phoenix Hospital,hospital,12.9166101,77.6450517,1
+700,ESI Hospital Malleshwaram Branch,hospital,13.0151199,77.5600013,1
+701,Narayana Multispeciality Hospital,hospital,12.9081746,77.643511,1
+702,Rainbow Children's Hospital,hospital,12.9034237,77.6006167,1
+703,Sparsh Hospital,hospital,13.0949131,77.598793,1
+704,Miracle Hospital,hospital,13.0091345,77.7590707,1
+705,Suguna Hospital,hospital,12.9881799,77.5600755,1
+706,Sparsh Hospital  Hennur,hospital,13.040171,77.6406846,1
+707,Snehadaan Hospital,hospital,12.901741,77.7155103,1
+708,SS Sparsh Hospital,hospital,12.926467,77.5216793,1
+709,KPTCL Hospital Yelahanka,hospital,13.1166793,77.5800714,1
+710,Rajshekhar Hospital,hospital,12.9110065,77.5797761,1
+711,BBMP Hospital,hospital,12.9950425,77.5937777,1
+712,Manipal Hospital North,hospital,13.107448,77.6033446,1
+713,Anupamaa Hospital,hospital,13.0937966,77.5893673,1
+714,Sparsh Hospital For Advanced Surgeries  Bengaluru Urban,hospital,12.9833296,77.5945359,1
+715,Brains Super Speciality Hospital,hospital,12.9479185,77.5925537,1
+716,PESU HOSPITAL,hospital,12.8627925,77.6662881,1
+717,Vasavi Hospital,hospital,12.903246,77.560085,1
+718,Brains Hospital,hospital,13.1182969,77.608168,1
+719,ESI Hospital Peenya,hospital,13.0247914,77.5308732,1
+720,Rainbow Childrens Hospital,hospital,12.9203223,77.6674914,1
+721,Safa Medicure Hospital,hospital,12.9447293,77.5964233,1
+722,Rangadore Memorial Hospital,hospital,12.9539883,77.5711509,1
+723,Trustwell Hospitals,hospital,12.9607672,77.5840787,1
+724,BEML Hospital,hospital,12.9712781,77.6652045,1
+725,Manipal Speciality Hospital,hospital,12.9087024,77.5135383,1
+726,Chaitanya Nursing Home,hospital,13.099078,77.5861468,1
+727,Radhakrishna Multispeciality Hospital,hospital,12.9409677,77.5455605,1
+728,Rajalakshmi Multispeciality Hospital,hospital,12.9164637,77.5796155,1
+729,Sri Vishveshathirtha Memorial Hospital,hospital,12.9568331,77.7122658,1
+730,Government Maternity Hospital,hospital,13.0214524,77.553613,1
+731,Manipal Hospital,hospital,12.958565,77.6490355,1
+732,Indiranagar Government Hospital,hospital,12.983082,77.6446603,1
+733,Isolation Hospital,hospital,12.9839431,77.6436714,1
+734,Epidemic Disesase Hospital,hospital,12.9864355,77.6440031,1
+735,Government Multi-Speciality Hospital,hospital,12.9511318,77.4810792,1
+736,Employees' State Insurance Corporation Model Hospital,hospital,12.9907928,77.5534995,1
+737,Yadiyuru Maternity Hospital,hospital,12.9270984,77.5766513,1
+738,East Point Hospital and Medical College,hospital,13.0526843,77.7169775,1
+739,Vimalaya Hospital,hospital,12.8348529,77.6807963,1
+740,Shanthinilaya Hospital,hospital,13.0207565,77.7016821,1
+741,Apex Hospital,hospital,13.115139,77.6339212,1
+742,Vignan Hospital,hospital,12.9438294,77.5969207,1
+743,Aarogya Hastha Hospital,hospital,12.9005664,77.6757861,1
+744,Life Care Hospital,hospital,12.923993,77.613323,1
+745,ISRO Employees Hospital,hospital,12.966082,77.656317,1
+746,Ramaiah Memorial Hospital,hospital,13.0282201,77.5697318,1
+747,Hosmat Hospital,hospital,12.9691122,77.6133095,1
+748,Victoria Hospital,hospital,12.9635035,77.5737113,1
+749,Aster Whitefield Hospital,hospital,12.9891166,77.7338119,1
+750,HMT Hospital,hospital,13.0498153,77.5509519,1
+751,Miracle Hospital,hospital,12.9298797,77.7397542,1
+752,Manipal Hospital,hospital,13.0509696,77.5938648,1
+753,Dasappa Maternity Hospital,hospital,12.9641744,77.5845284,1
+754,Sarvodaya Hospital,hospital,12.9803736,77.5390033,1
+755,Dasarahalli Referral Hospital,hospital,12.977444,77.5427823,1
+756,KIMS Hospital,hospital,12.9796349,77.6938715,1
+757,P.D. Hinduja Sindhi Hospital,hospital,12.9644407,77.5926745,1
+758,Nmpc Hospital,hospital,13.0224158,77.6580401,1
+759,Shri Krishna Sevashrama Hospital,hospital,12.9173302,77.5851028,1
+760,Lions Seva Hospital,hospital,12.9555017,77.7053198,1
+761,Sreerampura Referal Hospital,hospital,12.9907432,77.5649082,1
+762,HAL Hospital,hospital,12.9623099,77.6662669,1
+763,Pro MED Hospital,hospital,12.9294355,77.5640051,1
+764,Apollo Speciality Hospital,hospital,12.9363683,77.5843164,1
+765,Subbaiah Hospital,hospital,13.0302068,77.5607039,1
+766,Aster RV Hospital,hospital,12.9114172,77.5850266,1
+767,Fortis Hospitals Limited  Bengaluru Urban,hospital,12.9885488,77.5945745,1
+768,Sanjeevani Hospital,hospital,13.011686,77.5438536,1
+769,Sanjay Gandhi Accident and Trauma Hospital,hospital,12.9353556,77.5937754,1
+770,Greenview Hospital,hospital,12.9191928,77.6381223,1
+771,Leprosy Hospital,hospital,12.9745805,77.5639898,1
+772,Ravi Kirloskar Memorial Hospital,hospital,13.0384642,77.5277078,1
+773,Annasawmy Mudaliar General Hospital,hospital,12.9999803,77.6144986,1
+774,Neha Prakash Hospital  Bengaluru Urban,hospital,13.1077313,77.5717299,1
+775,Sri Lakshmi Venkateshwara Hospital,hospital,13.1056278,77.5772997,1
+776,Prolife Hospital,hospital,13.065011,77.5936237,1
+777,Amrik Hospital,hospital,12.9828993,77.7478125,1
+778,Shyamala Hospital,hospital,12.9714272,77.627494,1
+779,Kinder Women's Hospital & Fertility Center,hospital,12.9920491,77.7064762,1
+780,Abhaya Hospital,hospital,12.9462563,77.5947728,1
+781,BBMP Maternity Hospital,hospital,12.9491288,77.5967838,1
+782,ESI Hospital,hospital,12.9279949,77.5894063,1
+783,Apollo Hospital,hospital,12.9883507,77.5726988,1
+784,Supra Hospital,hospital,12.9928137,77.5386454,1
+785,GM Hospital,hospital,12.9929462,77.5386927,1
+786,Sakhi Hospital (A Unit Of Prasad Healthcare Services),hospital,12.9052748,77.6031946,1
+787,Prashanth Hospitals,hospital,12.9391883,77.5513126,1
+788,Vagus Super Speciality Hospital,hospital,13.0084773,77.5684216,1
+789,Ovum Hospitals,hospital,13.0171306,77.6432944,1
+790,Deepak Hospital,hospital,12.9262236,77.5775108,1
+791,Chinmaya Mission Hospital,hospital,12.9779063,77.6461909,1
+792,Manipal Hospitals,hospital,12.9581809,77.7453815,1
+793,Jeevika Hospital,hospital,12.9659286,77.7025531,1
+794,Halasuru Referal Hospital,hospital,12.9736502,77.6266979,1
+795,Manipal Hospital,hospital,12.9882129,77.5921592,1
+796,K C General Hospital,hospital,12.9945787,77.5700558,1
+797,St Marthas Hospital,hospital,12.9709215,77.5858505,1
+798,Vydehi Superspeciality Hospital,hospital,12.9679798,77.5950745,1
+799,CSI Hospital,hospital,12.9913408,77.6011619,1
+800,Government Hospital,hospital,12.9490252,77.6199248,1
+801,Jayanagar General Hospital,hospital,12.9261035,77.592544,1
+802,Hospital Complex,hospital,12.9383909,77.5902673,1
+803,BEL Hospital,hospital,13.0503387,77.5567647,1
+804,Fortis Hospitals  Bannerghatta Road,hospital,12.8947508,77.5986762,1
+805,Apollo Hospital,hospital,12.8962983,77.5982851,1
+806,Sagar Hospitals,hospital,12.927948,77.5998498,1
+807,Sagar Hospital,hospital,12.9078843,77.5651251,1
+808,Bhagwan Mahaveer Jain Hospital,hospital,12.991652,77.5951488,1
+809,Bowring and Lady Curzon Hospitals,hospital,12.983343,77.6046868,1
+810,Command Hospital (Air Force),hospital,12.9639437,77.62765,1
+811,Yelahanka Government Hospital,hospital,13.0997582,77.596216,1
+812,St. Philomena's Hospital,hospital,12.9649527,77.6111595,1
+813,Government Maternity Hospital,hospital,12.9377267,77.5697859,1
+814,HCG Cancer Hospital,hospital,12.9635876,77.5895939,1
+815,Al-Ameen Hospital,hospital,12.9898614,77.5942609,1
+816,St. Theresa's Hospital,hospital,13.0067534,77.5530952,1
+817,Sir Haji Ismail Gosha Sait Hospital,hospital,12.9837688,77.5996886,1
+818,Shirdi Sai Hospital,hospital,13.0668492,77.6394164,1
+819,Life Hospital,hospital,12.9756177,77.6470614,1
+820,South City Hospital,hospital,12.9496516,77.5803074,1
+821,Baptist Hospital,hospital,13.0346791,77.591043,1
+822,ESI Hospital,hospital,12.9713017,77.6367019,1
+823,Manipal Hospitals Whitefield,hospital,12.9882147,77.7285848,1
+824,Manipal Hospitals,hospital,12.9199548,77.6652535,1
+825,Rainbow Children's Hospital,hospital,12.9751384,77.6978738,1
+826,Agadi Hospital,hospital,12.9491524,77.5978332,1
+827,Svastha Hospital,hospital,12.9659097,77.749386,1
+828,Sparsh Hospital,hospital,13.0277635,77.542997,1
+829,BMS Hospital,hospital,12.9410637,77.5675881,1
+830,Pushpa Nursing Home,hospital,12.9689005,77.7494952,1
+831,Nrr Hospital,hospital,13.0725122,77.5036192,1
+832,Arunodaya Hospitals,hospital,13.0570647,77.5085076,1
+833,Dr Ramachandra Hospital,hospital,13.0483152,77.5080321,1
+834,Government Hospital,hospital,13.0991575,77.5968696,1
+835,Deeksha Hospital,hospital,13.0982361,77.5970442,1
+836,Puneeth Rajkumar Multispeciality Hospital,hospital,12.941472,77.5226974,1
+837,CRPF Hospital,hospital,13.1247842,77.5764128,1
+838,HOSMAT Hospital  Kalyan Nagar,hospital,13.0284889,77.6325562,1
+839,Navachethana Hospital,hospital,13.1036126,77.5837987,1
+840,Natus Woman and Children Hospital,hospital,12.9427316,77.5255051,1
+841,Jindal Naturecure Institute hospital,hospital,13.0489574,77.4828256,1
+842,ITI General Hospital,hospital,13.0046358,77.6823567,1
+843,JC Nagar Municipal Hospital,hospital,13.0099235,77.5941078,1
+844,Railways Hospital,hospital,13.1042695,77.5830342,1
+845,KK Hospital,hospital,13.0971405,77.5893861,1
+846,Dr. P.R. Desai Hospital Pvt Ltd,hospital,12.9863536,77.5792116,1

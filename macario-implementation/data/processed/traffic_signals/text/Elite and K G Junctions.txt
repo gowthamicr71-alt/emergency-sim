@@ -1,0 +1,56 @@
+                                    ELITE JUNCTION, UPPAR PETH POLICE STATION - SYNC
+
+                                                        TIMINGS DATA                                                                                                              CYCLE
+                                                                                                                                                                                   TIME
+                                                                               PHASE
+                                                                                                                                                                                   100
+                                    ROAD FROM                                                                 1            2                                   3                   115
+                                                                                                                                                                                   120
+                  A                        KG JUNCTION                                                      R                               S                  EXCLUSIVE
+  DATA                                                                                                                                                            PEDESTRIAN
+                                           UPPAR PET                                                             60
+                  B                                                                                              75        30                                  10
+                                                09:00                                                            80
+              07:00                             16:00                                                                      30                                  10
+TIMINGS 09:00                                   23:00
+                                                                                                                           30                                  10
+              16:00
+
+                                       UPPARPET POLICE STATION                                                                                                                                                                                                                                                                                         UPPARPET
+
+                                                                                                           B    FROM
+                                                                                                            UPPARPET
+                                                        FROM KG JUNCTION                                                         A                                         UPPARPET POLICE STATION
+FROM SAGAR THEATRE
+                                                       A                                                                FROM SAGAR THEATRE                                                                     ELITE
+                                                                                                                                                               B
+                                                                                                                        FROM SAGAR THEATRE
+
+                                                                                                                                 A
+
+                    ANA FR N O D M                                                                                                             ANA FR N O D M
+                       RAO CIRCLE                                                                                                                 RAO CIRCLE
+
+                                                                                                            TIMINGS DATA                                                                                              CYCLE
+                                                                                                                                                                                                                       TIME
+                                                                                                                                  PHASE
+                                                                                                                                                                                                                       100
+                                    ROAD FROM                                                                    1             2                                              3                                        115
+                                                                                                                                                                                                                       120
+                                    A      SAGAR THEATER                                                             S                                            EXCLUSIVE
+                                                                                                                                                                     PEDESTRIAN
+DATA
+
+                                    B ANAND RAO                                                                         R                      S
+
+                                              CIRCLE
+
+                                    07:00  09:00                                                              60              30                                              10
+
+TIMINGS 09:00                              16:00                                                              75              30                                              10
+
+                                    16:00  23:00                                                              80              30                                              10
+
+                                       K.G. JUNCTION, UPPAR PETH POLICE STATION - SYNC
+                                                                                   134
+

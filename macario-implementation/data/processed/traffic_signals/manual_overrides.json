@@ -1,0 +1,28 @@
+[
+  {
+    "junction_name": "Jalahalli Cross",
+    "decision": "accept",
+    "basis": "Three OSM traffic_signals nodes named Jalahalli Cross, within about 20 m of each other; centroid of those nodes.",
+    "approved_by": "project owner (chat, 2026-12-13)",
+    "accepted_lat": 13.0400017,
+    "accepted_lon": 77.5184136,
+    "source_nodes": [
+      {
+        "osm_id": 701736119,
+        "lat": 13.0400432,
+        "lon": 77.5184589
+      },
+      {
+        "osm_id": 308072451,
+        "lat": 13.0398882,
+        "lon": 77.5183596
+      },
+      {
+        "osm_id": 426823702,
+        "lat": 13.0400737,
+        "lon": 77.5184224
+      }
+    ],
+    "max_spread_m": 13.9
+  }
+]

@@ -1,0 +1,75 @@
+                                  HOODI JUNCTION, K.R. PURAM POLICE STATION - FIXED
+
+                                                                        TIMINGS DATA                                                                               CYCLE
+                                                                                                                                                                    TIME
+                                                                                              PHASE
+                                                                                                                                                                    165
+      ROAD FROM                                                 1       2                            3                    4                                   5
+
+                                  A K.R.PURAM       RL S                L
+
+                                  B HOODI                               RL S                         L                                          EXCLUSIVE
+                                  C HOPE FARM                                                                                                      PEDESTRIAN
+DATA
+
+                                                                                                 RL S                     L
+
+                                  D GRAPHITE INDIA              L                                                     RL S
+
+TIMINGS 07:00                            23:00                  50      30                           35                   40                    10
+
+                                                D  GRAPHFROM
+                                                       ITE IND
+                                                            IA
+
+                                                                                                                                                FROM          C
+                                                                                                                                                   BANASWADI
+                                                                                                                                                                                                                      UNDERPASS
+FROM HOPE                                                                    FROM K.R.PURAM      FROM K.R.PURAM                                                                                               FROM HEBBAL
+                                                                                                                   B                                                                                D
+  FARM C                                                                A
+                                                                                                      UNDERPASS
+                               B
+
+      FROM
+          HOOD
+              I
+
+                                                                                                                               A  FROM
+                                                                                                                                     RAMMURTHY
+
+                                                                                                                                         NAGAR
+
+      BANAWADI RD X RM NAGAR                                            TIMINGS DATA                                                        CYCLE
+                  ROAD FROM                                                                                                                  TIME
+                                                                                                  PHASE
+                                                                                                                                  5
+                                                                    1   2                        3                    4
+
+                                  A RAMAMURTHY R L S                    L                        L
+                                         NAGAR
+                                                                                                                               EXCLUSIVE
+                                  B K.R.PURAM                           R L SR L                                            L     PEDESTRIAN
+                                                                                                                      RL S
+      DATA
+
+                                  C BANASWADI                                                    L
+
+                                  D HEBBALA                         L   L                        RL                   L
+
+                                  07:00  08:00                      40  20                       15                   30          10                          115
+
+                                  08:00  10:00                      50  30                       15                   40          10                          145
+
+      TIMINGS 10:00                      17:00                      30  20                       15                   30          10                          105
+
+                                  17:00  20:00                      50  30                       15                   40          10                          145
+
+                                  20:00  22:00                      30  20                       15                   30          00                          095
+
+      SUNDAY 07:30                       22:00                      40  20                       15                   30          10                          115
+
+      RAMAMURTHY NAGAR JUNCTION, K.R. PURAM POLICE STATION - FIXED
+
+                                                                                             82
+

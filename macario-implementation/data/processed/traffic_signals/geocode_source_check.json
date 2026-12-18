@@ -1,0 +1,267 @@
+{
+ "description": "Every accepted Nominatim geocode compared with what its source PDF prints (junction title, police station, crossing roads, approach names). verdict: confirmed (the match is the named junction/landmark, or a named point on a road the PDF prints, in the police area the PDF names), wrong (the match contradicts the PDF), unclear (locality, road or building-level match whose relation to the junction cannot be established from the PDF). Only confirmed geocodes are placed on the map. distance_to_named_police_station_km is measured to the OSM police feature of the station the PDF names, where OSM has one. Reviewer: the project assistant (single reviewer), using the PDF text and general knowledge of Bengaluru places; not approved by the project owner. geocoding_results.json is left unchanged.",
+ "checked_on": "2026-12-16",
+ "checks": [
+  {
+   "junction_name": "N R Square",
+   "pdf_file": "Hudson Circle and N R Square Junctions.pdf",
+   "pdf_says": "N.R. Square Junction, Ulsoor Gate Police Station; N.R. Road x P. Kalingarao Road; approaches Town Hall, Market, Hudson",
+   "geocode_matched": "North Road, D'Costa Square, Cooke Town (13.00438, 77.62171)",
+   "result": "conflict",
+   "reason": "The geocoder read 'N R' as North Road in Cooke Town. The PDF places the junction on N.R. Road beside Town Hall, in the Ulsoor Gate police area.",
+   "verdict": "wrong",
+   "checked_on": "2026-12-14"
+  },
+  {
+   "junction_name": "Mother Theresa",
+   "pdf_file": "Mother Theresa and Nanjappa Circle Junctions.pdf",
+   "pdf_says": "Mother Theresa Junction, Ashok Nagar Police Station; Campbell Rd x Victoria Rd Jn; approaches D'Souza Circle, Viveknagar, Old Police Station",
+   "geocode_matched": "Mother Teresa Road, Carmelaram, Gunjur (12.91375, 77.71027)",
+   "result": "conflict",
+   "reason": "The match is a road of the same name in Carmelaram, far from Campbell Road and Victoria Road in the Ashok Nagar police area.",
+   "verdict": "wrong",
+   "checked_on": "2026-12-14"
+  },
+  {
+   "junction_name": "Konanakunte",
+   "pdf_file": "Kankapura and Konanakunte Junctions.pdf",
+   "pdf_says": "Konanakunte Junction (Kanakapura Road), K.S. Layout Police Station",
+   "geocode_matched": "Konanakunte, Amruth Nagar Main Road (12.88543, 77.56692)",
+   "result": "consistent_locality",
+   "reason": "Same locality as the PDF names. The match is a locality-level point, not a surveyed junction position.",
+   "verdict": "unclear",
+   "checked_on": "2026-12-14",
+   "verdict_reason": "Locality-level point (the Konanakunte area), not the junction on Kanakapura Road; position not established from the PDF."
+  },
+  {
+   "junction_name": "Navrang",
+   "pdf_file": "Modi Bridge and Navrang Junctions.pdf",
+   "pdf_says": "Navrang Theatre Junction, Malleshwaram Police Station; Dr. Rajkumar Rd x M.K.K. Rd",
+   "geocode_matched": "Navrang Private Bus Stop, Dr. Rajkumar Road (12.99996, 77.55263)",
+   "result": "consistent_road",
+   "reason": "The matched place is on Dr. Rajkumar Road at Navrang, which the PDF names as one of the crossing roads.",
+   "verdict": "confirmed",
+   "checked_on": "2026-12-14",
+   "verdict_reason": "Named point at Navrang on Dr. Rajkumar Road, a crossing road the PDF prints, in the Malleshwaram police area the PDF names."
+  },
+  {
+   "junction_name": "Anand Rao",
+   "pdf_file": "Ulsoor Gate and Anand Rao Junctions.pdf",
+   "pdf_says": "Anand Rao Junction, Uppar Peth Police Station; approaches Subbanna, Majestic/Rly, Malleswaram; no crossing roads printed",
+   "geocode_matched": "Ananda Rao - Sleeper bus Hampi - Go Tour (a bus operator), Dr MH Ambareesh Road, Gandhinagar (12.98112, 77.57687)",
+   "result": "unclear",
+   "verdict": "unclear",
+   "reason": "The match is a business named after the circle, not the junction. The area agrees (0.8 km from Upparpet Traffic Police Station), but the PDF prints no crossing road to confirm the point.",
+   "checked_on": "2026-12-16",
+   "distance_to_named_police_station_km": 0.8
+  },
+  {
+   "junction_name": "Arakere Gate",
+   "pdf_file": "29th BTM Road and Arakere Gate Junctions.pdf",
+   "pdf_says": "Arakere Gate Junction, Mico Layout Police Station; approaches Arekere Mico Layout, Bilekahalli, Arekere Village, Hulimavu (Bannerghatta Road places)",
+   "geocode_matched": "Arakere Gate, Bannerghatta Road, Vijaya Bank Layout (12.89066, 77.59827)",
+   "result": "consistent",
+   "verdict": "confirmed",
+   "reason": "Named place 'Arakere Gate' on Bannerghatta Road, the road joining the Bilekahalli and Hulimavu approaches the PDF prints; Mico Layout police area.",
+   "checked_on": "2026-12-16",
+   "distance_to_named_police_station_km": 2.4
+  },
+  {
+   "junction_name": "Big Bazaar",
+   "pdf_file": "BEML Gate and Big Bazaar Junctions.pdf",
+   "pdf_says": "Big Bazaar Junction (Pharmed Factory Jn), Indiranagar Police Station; approaches Ulsoor, K.R. Puram, Nagavarapalya",
+   "geocode_matched": "Big Bazaar, Whitefield Road, Hoodi (12.98833, 77.73146)",
+   "result": "conflict",
+   "verdict": "wrong",
+   "reason": "Matched a same-named store in Hoodi, beyond K.R. Puram. The PDF puts the junction between Ulsoor and K.R. Puram in the Indiranagar police area; the match is 8.5 km from Indiranagar Traffic Police Station.",
+   "checked_on": "2026-12-16",
+   "distance_to_named_police_station_km": 8.5
+  },
+  {
+   "junction_name": "Bilekahalli",
+   "pdf_file": "Bilekahalli and BTM 16th Main Outer Ring Road.pdf",
+   "pdf_says": "Bilekahalli Junction, Mico Layout Police Station; Bannerughatta Rd x Bilekalli Rd; approaches Arekere Gate, G.D. Mara, Bilekalli",
+   "geocode_matched": "Bilekahalli, Bannerghatta Road (12.90079, 77.60118)",
+   "result": "consistent",
+   "verdict": "confirmed",
+   "reason": "Named place on Bannerghatta Road, the crossing road the PDF prints; 1.1 km north of the confirmed Arakere Gate point, consistent with 'Arekere Gate' as one approach; Mico Layout area.",
+   "checked_on": "2026-12-16",
+   "distance_to_named_police_station_km": 1.3
+  },
+  {
+   "junction_name": "Bommanahalli",
+   "pdf_file": "Bommanahalli and G B Palya Junctions.pdf",
+   "pdf_says": "Bommanahalli Junction, Madiwala Police Station; approaches Madiwala, Electronic City, Bommanahalli (Hosur Road)",
+   "geocode_matched": "Bommanahalli, Electronic City Flyover, HSR Layout (12.90961, 77.62725)",
+   "result": "consistent",
+   "verdict": "confirmed",
+   "reason": "Named point at Bommanahalli on the Hosur Road corridor between the Madiwala and Electronic City approaches; 1.5 km from Madiwala Traffic Police Station. Note: the snapped road node (0 m) is on the elevated flyover.",
+   "checked_on": "2026-12-16",
+   "distance_to_named_police_station_km": 1.5
+  },
+  {
+   "junction_name": "Dr TCM Royan Road",
+   "pdf_file": "Briyand Circle and Dr TCM Royan Road Junctions.pdf",
+   "pdf_says": "Dr. TCM Royan Road Junction near Ambedkar Statue, Chikkapeth Police Station; approaches Mysore Road, Ambedkarnagar, Cottonpet Rd",
+   "geocode_matched": "TCM Royan Road, Cottonpete (12.97475, 77.57053)",
+   "result": "unclear",
+   "verdict": "unclear",
+   "reason": "The match is the road itself, not the junction near the Ambedkar statue; where on the road the junction lies is not established.",
+   "checked_on": "2026-12-16"
+  },
+  {
+   "junction_name": "ESI Hospital",
+   "pdf_file": "Bhashyam Circle Rajajinagar and ESI Hospital.pdf",
+   "pdf_says": "ESI Hospital - Rajajinagar Junction, Rajajinagar Police Station; approaches WOC Road, Navrang Bar, RRK, Bashyam Circle",
+   "geocode_matched": "ESI Hospital (towards Vijayanagara) bus stop, Chord Road, Rajajinagar 3rd Block (12.98969, 77.55064)",
+   "result": "consistent",
+   "verdict": "confirmed",
+   "reason": "Named point for the landmark the junction is named after, in Rajajinagar, the police area the PDF names. Precision is that of a bus stop beside the junction.",
+   "checked_on": "2026-12-16"
+  },
+  {
+   "junction_name": "Gulabi",
+   "pdf_file": "Devasandra and Gulabi Junctions.pdf",
+   "pdf_says": "Gulabi Junction, R.T. Nagar Police Station; approaches Benson Town, TNR Palya, Marappa Gardens, from Jayamahal",
+   "geocode_matched": "Gulabi Road, Arkavathy Layout 6th Block, K Narayanapura (13.05998, 77.63989)",
+   "result": "conflict",
+   "verdict": "wrong",
+   "reason": "Matched a same-named road in K Narayanapura. The PDF's approaches (Benson Town, Marappa Gardens, Jayamahal) are in the R.T. Nagar area; the match is 6.3 km from R T Nagar Traffic Police Station.",
+   "checked_on": "2026-12-16",
+   "distance_to_named_police_station_km": 6.3
+  },
+  {
+   "junction_name": "Hosakerehalli",
+   "pdf_file": "Hosakerehalli and Ittamadu unctions.pdf",
+   "pdf_says": "Hosakerehalli Junction, Banashankari Police Station; approaches NCERT, Nayandahalli, Bytarayanapura",
+   "geocode_matched": "Hosakerehalli, Hoskerehalli Main Road (12.93046, 77.53964)",
+   "result": "unclear",
+   "verdict": "unclear",
+   "reason": "Locality-level point on Hosakerehalli Main Road; the PDF prints no crossing road, so the junction position is not established (2.9 km from Banashankari Police Station).",
+   "checked_on": "2026-12-16",
+   "distance_to_named_police_station_km": 2.9
+  },
+  {
+   "junction_name": "Hoysala Circle",
+   "pdf_file": "Hoysala Circle and KIMCO Junctions.pdf",
+   "pdf_says": "Hoysala Circle Kengeri Upanagar Junction, Byatarayanapura Police Station; approaches Kengeri, Ullal, Visweshwaraiah, Mysore Rd",
+   "geocode_matched": "Hoysala Circle, 80 Feet Road, Kengal Hanumanthaiah West (12.92469, 77.48521)",
+   "result": "consistent",
+   "verdict": "confirmed",
+   "reason": "The match is the named circle itself in the Kengeri Upanagar (satellite town) area, between the Kengeri and Ullal approaches the PDF prints.",
+   "checked_on": "2026-12-16"
+  },
+  {
+   "junction_name": "Jayanagar 27th Cross",
+   "pdf_file": "Geeta Circle and Jayanagar 27th Cross Junction.pdf",
+   "pdf_says": "Jayanagar 27th Cross Junction (Jayanagar 4th Main), Jayanagar Police Station; approaches Yediyur, R.V. Road, 4th Block, J.P. Nagar",
+   "geocode_matched": "27th Cross Road, Jayanagar 6th Block (12.93078, 77.57800)",
+   "result": "unclear",
+   "verdict": "unclear",
+   "reason": "Road-level match on 27th Cross Road; the crossing with the main road the PDF names is not established, so the point may be anywhere along 27th Cross.",
+   "checked_on": "2026-12-16",
+   "distance_to_named_police_station_km": 0.4
+  },
+  {
+   "junction_name": "M S Ramaiah",
+   "pdf_file": "Kuvempu Circle and M S Ramaiah Junctions.pdf",
+   "pdf_says": "M.S. Ramaiah Junction (Toll Gate), Yeshvantapur Police Station; approaches Tata Institute, Yeshwanthpur, Devanarapalya",
+   "geocode_matched": "Old M S Ramaiah Hospital Road, Geddalahalli (13.02678, 77.57890)",
+   "result": "unclear",
+   "verdict": "unclear",
+   "reason": "Matched a road named after the hospital in Geddalahalli, not the Toll Gate junction; 2.4 km from Yeshwantpura Police Station. Position not established.",
+   "checked_on": "2026-12-16",
+   "distance_to_named_police_station_km": 2.4
+  },
+  {
+   "junction_name": "Manipal Hospital",
+   "pdf_file": "Kuvempu Circle and Manipal Hospital Junctions.pdf",
+   "pdf_says": "Manipal Hospital Junction, Airport Police Station; approaches HAL, Domlur, J.B. Nagar (Old Airport Road)",
+   "geocode_matched": "Manipal Hospital, HAL Old Airport Road, Kodihalli (12.95968, 77.64924)",
+   "result": "consistent",
+   "verdict": "confirmed",
+   "reason": "The named landmark on Old Airport Road between the HAL and Domlur approaches the PDF prints.",
+   "checked_on": "2026-12-16"
+  },
+  {
+   "junction_name": "Minerva Circle",
+   "pdf_file": "K R Market and Minerva Circle Junctions.pdf",
+   "pdf_says": "Minerva Circle Junction, K.R. Market Police Station; approaches R V Road, Market, Lalbagh",
+   "geocode_matched": "Minerva Circle, Lalbagh Fort Road, Mavalli (12.95497, 77.58047)",
+   "result": "consistent",
+   "verdict": "confirmed",
+   "reason": "The named circle itself, on Lalbagh Fort Road (the Lalbagh approach); 1.2 km from K.R. Market Police Station.",
+   "checked_on": "2026-12-16",
+   "distance_to_named_police_station_km": 1.2
+  },
+  {
+   "junction_name": "Mysore Road Ring Road",
+   "pdf_file": "Mysore Road and Mysore Road Ring Road Junction.pdf",
+   "pdf_says": "Mysore Road - Ring Road Junction, Byatarayanapura Police Station; approaches Rajarajeshwarinagar, BHEL, Hoskerehalli",
+   "geocode_matched": "Mysore Road at NICE Road, Hemmigepura (12.90633, 77.46915)",
+   "result": "conflict",
+   "verdict": "wrong",
+   "reason": "Matched Mysore Road at the NICE Road, about 8 km south-west of Hosakerehalli and BHEL, which the PDF prints as approaches; the PDF's ring road junction lies between those places.",
+   "checked_on": "2026-12-16"
+  },
+  {
+   "junction_name": "Peenya 2nd Stage",
+   "pdf_file": "NTTF Circle and Peenya 2nd Stage Junctions.pdf",
+   "pdf_says": "Peenya 2nd Stage Junction, Peenya Police Station; approaches Peenya 1st Stage, Hegganahalli, Rajagopalnagar",
+   "geocode_matched": "Peenya 2nd Stage, Hegganahalli Main Road, Shivapura (13.01089, 77.50682)",
+   "result": "consistent",
+   "verdict": "confirmed",
+   "reason": "Named point on Hegganahalli Main Road, an approach the PDF prints, in the Peenya police area (3.2 km from Peenya Police Station).",
+   "checked_on": "2026-12-16",
+   "distance_to_named_police_station_km": 3.2
+  },
+  {
+   "junction_name": "Shivanahalli",
+   "pdf_file": "Shivanahalli and Vijayanagar Bus Stand Junctio.pdf",
+   "pdf_says": "Shivanahalli Junction, WOC Road, Vijaya Nagar Police Station; approaches Vijaynagar, Yeshwanthpur, Shivanahalli, ESI Hospital",
+   "geocode_matched": "Shivanahalli, 5th Cross Road, Dubasi Palya, Kengeri (12.92840, 77.49074)",
+   "result": "conflict",
+   "verdict": "wrong",
+   "reason": "Matched a same-named locality in Kengeri. The PDF puts the junction on WOC Road next to the ESI Hospital and Vijayanagar approaches; the match is 6.5 km from Vijayanagara Traffic Police Station.",
+   "checked_on": "2026-12-16",
+   "distance_to_named_police_station_km": 6.5
+  },
+  {
+   "junction_name": "Ullasappa",
+   "pdf_file": "Ullasappa and Vishweshwaraiah Junctions.pdf",
+   "pdf_says": "Ullasappa Junction, Banasavadi Police Station; approaches ORR, IOC, Hennur Main Rd, Kullappa Circle",
+   "geocode_matched": "Ullasappa Road, Kammanahalli (13.01457, 77.63677)",
+   "result": "unclear",
+   "verdict": "unclear",
+   "reason": "Road-level match on a road named Ullasappa in the right area; where it meets the Hennur Main Road approach is not established.",
+   "checked_on": "2026-12-16"
+  },
+  {
+   "junction_name": "Wilson Garden",
+   "pdf_file": "Wilson Garden and Amritahalli Junctions.pdf",
+   "pdf_says": "Wilson Garden 10th Cross Junction, Wilson Garden Police Station; Dairy Circle x Wilson Garden Rd; approaches Dairy Circle, Lalbagh, Someshwar",
+   "geocode_matched": "Wilson Garden Police Station, Siddaiah Road (12.95133, 77.59522)",
+   "result": "unclear",
+   "verdict": "unclear",
+   "reason": "The match is the police station building, not the 10th Cross junction the PDF names.",
+   "checked_on": "2026-12-16",
+   "distance_to_named_police_station_km": 0.2
+  },
+  {
+   "junction_name": "Jalahalli Cross",
+   "pdf_file": "Hesaragatta Cross and Jalahalli Cross Junction.pdf",
+   "pdf_says": "Jalahalli Cross (SM Circle) Junction, Peenya Police Station; approaches Tumkur, Yeshwanthpur, HMT, Peenya",
+   "geocode_matched": "Jalahalli Cross, Dasarahalli (13.04000, 77.51841)",
+   "result": "consistent",
+   "verdict": "confirmed",
+   "reason": "The named place itself on the Tumkur Road corridor the PDF's approaches describe; 0.5 km from Peenya Police Station.",
+   "checked_on": "2026-12-16",
+   "distance_to_named_police_station_km": 0.5
+  }
+ ],
+ "verdict_counts": {
+  "wrong": 6,
+  "unclear": 8,
+  "confirmed": 10
+ }
+}

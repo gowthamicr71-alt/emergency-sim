@@ -1,0 +1,83 @@
+POLICE CORNER JUNCTION, ULSOOR GATE POLICE STATION - SYNC
+
+        NRUPATUNGA RD X KG ROAD JN                                                                                    TIMINGS DATA                                    CYCLE
+                                                                                                                                                                       TIME
+                   ROAD FROM                                                                                                                PHASE
+                                                                                                                                                        3
+                                                                                                                         1              2
+
+                                          A                                        ULSOOR GATE                           RL                P                 P
+                                                                                     TO HUDSON
+                B                                                                                                             P            L            RL
+DATA                                                                              K.R.CIRCLE
+                                                                                                                         RL S              P                  L
+                C                                                                 ULSOOR GATE                               63 (53)     18 (13)           69 (54)
+                                                                                       TO SBM                               88 (68)     18 (13)            94 (74)
+                                          07:00                                                                             63 (53)     18 (13)           69 (54)      150 (120)
+                                                                                       09:00                                88 (68)     18 (13)            94 (74)     200 (155)
+TIMINGS                                   09:00                                        12:00                                63 (53)     18 (13)           69 (54)      150 (120)
+weekdays                                  12:00                                        16:00                                                                           200 (155)
+/(sunday)                                 16:00                                        20:00                                                                           150 (120)
+                                                                                       23:00
+                                          20:00
+
+                                      MARTHA'S                                    B
+                                         HOSPITAL
+
+                                                          K F .R R . O C M IRCLE
+
+                         WARDS NK                                                                                                                             SS
+                      TO RE BA                                                                                                                             CRO
+                  MYSO                                                                                                                                  2ND
+
+     PARK                                                                                                                                                                                                    BUS STAND
+BANNAPPA                                                                                                                                                          C
+
+                                   C                                                                                                                                                                                            TWDS LALBAGH
+                                                                                                                                                                                                                                  MAIN GATE
+                                                                                                            TOWARDS                          FROM
+                                                                                                         KANTEERAVA                  CORPORATION
+
+                                                                                                             STADIUM                             A
+
+                                                                                  HUDSON MEMORIAL
+                                                                                          CHURCH
+
+ULSOOR                                A
+
+GATE
+
+POLICE
+
+STATION
+
+                                                                                                                                                                       B       SHIVAJI
+                                                                                                                                                                          FR T O A M LKIES
+
+                                                                                                TIMINGS DATA                                                                    CYCLE
+                                                                                                                                                                                  TIME
+                                                                                                                       PHASE
+                                                                                                                                                                  4
+                                   ROAD FROM                                                                          1     2                       3
+
+                                   A      CORPORATION                                RL S                                   P                           EXCLUSIVE
+                                                                                                                                                           PEDESTRIAN
+DATA                               B      SHIVAJI TALKIES                                                                R           S
+
+                                   C      2ND CROSS                                                                                                 LS
+
+                                   07:00         08:00                                          50                          20                      15            08      093
+
+                                   08:00         12:00                                          70                          30                      20            08      128
+
+TIMINGS 12:00                                    16:00                                          50                          20                      15            07      092
+
+                                   16:00         21:00                                          70                          30                      20            08      128
+
+                                   21:00         23:00                                          50                          20                      13            06      089
+
+SUNDAY 07:00                                     22:30                                          50                          20                      13            07      090
+
+POORNIMA THEATRE JUNCTION, ULSOOR GATE POLICE STATION - FIXED
+                                                           131
+

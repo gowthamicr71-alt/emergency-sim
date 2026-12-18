@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 540" width="880" height="540" font-family="Segoe UI, Arial, sans-serif" font-size="12">
+<defs><marker id="open" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#333"/></marker><marker id="tri" viewBox="0 0 12 12" refX="12" refY="6" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#fff" stroke="#333"/></marker><marker id="dia" viewBox="0 0 16 10" refX="0" refY="5" markerWidth="16" markerHeight="10" orient="auto"><path d="M0,5 L8,0 L16,5 L8,10 Z" fill="#333"/></marker></defs>
+<rect width="880" height="540" fill="#ffffff"/>
+<circle cx="72.0" cy="162.0" r="12.0" fill="#333"/>
+<rect x="150" y="120" width="150" height="80" rx="14" fill="#fde3e3" stroke="#333"/>
+<text x="225.0" y="144" text-anchor="middle" font-weight="bold">RED</text>
+<line x1="150" y1="152" x2="300" y2="152" stroke="#333"/>
+<text x="225.0" y="170" text-anchor="middle">show red</text>
+<text x="225.0" y="186" text-anchor="middle">30 s</text>
+<rect x="450" y="120" width="150" height="80" rx="14" fill="#e1f5e5" stroke="#333"/>
+<text x="525.0" y="144" text-anchor="middle" font-weight="bold">GREEN</text>
+<line x1="450" y1="152" x2="600" y2="152" stroke="#333"/>
+<text x="525.0" y="170" text-anchor="middle">show green</text>
+<text x="525.0" y="186" text-anchor="middle">30 s</text>
+<rect x="300" y="330" width="150" height="80" rx="14" fill="#fff1d1" stroke="#333"/>
+<text x="375.0" y="354" text-anchor="middle" font-weight="bold">AMBER</text>
+<line x1="300" y1="362" x2="450" y2="362" stroke="#333"/>
+<text x="375.0" y="380" text-anchor="middle">show amber</text>
+<text x="375.0" y="396" text-anchor="middle">5 s</text>
+<rect x="650" y="300" width="190" height="90" rx="14" fill="#d4efd9" stroke="#333"/>
+<text x="745.0" y="324" text-anchor="middle" font-weight="bold">GREEN (held)</text>
+<line x1="650" y1="332" x2="840" y2="332" stroke="#333"/>
+<text x="745.0" y="350" text-anchor="middle">override = true</text>
+<text x="745.0" y="366" text-anchor="middle">timer stays at 0</text>
+<rect x="20" y="450" width="850" height="70" rx="0" fill="#f6f6f6" stroke="#333"/>
+<text x="30" y="472">Moore machine: the light depends only on the state. Offsets (seeded) start junctions at different points of the 65 s cycle.</text>
+<text x="30" y="492">preempt(nodes) is sent every tick by the green corridor (signals within ~300 m ahead of en-route units); released signals resume from the start of GREEN.</text>
+<line x1="84.0" y1="161.8" x2="150.0" y2="161.0" stroke="#333" stroke-width="1.3" fill="none" marker-end="url(#open)"/>
+<line x1="300.0" y1="160.0" x2="450.0" y2="160.0" stroke="#333" stroke-width="1.3" fill="none" marker-end="url(#open)"/>
+<text x="381.0" y="154.0" fill="#444" font-size="11" paint-order="stroke" stroke="#fff" stroke-width="3">after 30 s</text>
+<line x1="496.4" y1="200.0" x2="403.6" y2="330.0" stroke="#333" stroke-width="1.3" fill="none" marker-end="url(#open)"/>
+<text x="456.0" y="259.0" fill="#444" font-size="11" paint-order="stroke" stroke="#fff" stroke-width="3">after 30 s</text>
+<line x1="346.4" y1="330.0" x2="253.6" y2="200.0" stroke="#333" stroke-width="1.3" fill="none" marker-end="url(#open)"/>
+<text x="306.0" y="259.0" fill="#444" font-size="11" paint-order="stroke" stroke="#fff" stroke-width="3">after 5 s</text>
+<line x1="581.6" y1="189.3" x2="700.5" y2="289.3" stroke="#333" stroke-width="1.3" fill="none" marker-end="url(#open)"/>
+<text x="647.0" y="233.3" fill="#444" font-size="11" paint-order="stroke" stroke="#fff" stroke-width="3">override on (from any state)</text>
+<line x1="682.5" y1="310.7" x2="563.6" y2="210.7" stroke="#333" stroke-width="1.3" fill="none" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<text x="629.0" y="254.7" fill="#444" font-size="11" paint-order="stroke" stroke="#fff" stroke-width="3">override off</text>
+</svg>

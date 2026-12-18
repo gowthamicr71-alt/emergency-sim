@@ -1,0 +1,65 @@
+                                     BRIYAND CIRCLE JUNCTION, CHIKKAPETH POLICE STATION - VAC
+
+                                                                                                     TIMINGS DATA                                     CYCLE
+                                                                                                                                                        TIME
+                                                                                                                     PHASE
+                                                                                                                                       4
+                                     ROAD FROM                1                                         2       3
+
+                                        A   SHANTALA          RL S                                      P       P                   EXCLUSIVE
+                                                                                                                                       PEDESTRIAN
+                             DATA       B   SIRSI CIRCLE                                             R      S         S
+
+                                        C   MARKET                                                              LS
+
+                                     07:00             09:00  60                                        45      30                     10                                                     145
+
+                                     09:00             11:00  90                                        60      45                     10                                                                205
+
+                             TIMINGS 11:00             16:00  90                                        45      30                     10                                                     165
+
+                                     16:00             21:00  90                                        60      45                     10                                                                205
+
+                                     21:00             23:00  60                                        45      30                     10                                                     145
+
+                             SUNDAY 07:00              23:00  60                                        45      30                     10                                                     145
+
+                                            SHAN FROM
+                                                 TALA
+                                            A
+                                                                                      C FROM MARKET                                                                       A  FROM MYSORE
+                                                                                                                                                                                ROAD
+                                                                                                                COTTONPET RD
+FROM SIRSI CIRCLE                                                                                                  C
+
+                          B
+
+                                                                                                                                                                                                                      AMBEDKARNAGAR
+                                                                                                                                                                                                                     B
+
+                                            TOWARDS                                                                                                                                                      CONTROLLER
+                                                ROYAN
+
+                                                                                                     TIMINGS DATA                                                                                                    CYCLE
+                                                                                                                                                                                                                      TIME
+                                                                                                                          PHASE
+                                                                                                                                                                                                                      160
+                                     ROAD FROM                   1                                          2                    3                                                        4                           160
+
+                                     A      MYSORE ROAD       RL S                                          L                    P                                                        EXCLUSIVE
+                                                                                                                                                                                             PEDESTRIAN
+                             DATA    B      AMBEDKARNAGAR                                                   LS
+
+                                     C      COTTONPET RD                                                        R                   S
+
+                                     08:00             11:00  100                                           30              20                                                            10
+
+                             TIMINGS 11:00             16:00                                                    BLINK MODE
+
+                                     16:00             22:00  100                                           30              20                                                            10
+
+                             SUNDAY         FULL DAY                                                            BLINK MODE
+
+DR. TCM ROYAN ROAD JUNCTION-NEAR AMBEDKAR STATUE, CHIKKAPETH POLICE STATION - FIXED
+                                                                             46
+

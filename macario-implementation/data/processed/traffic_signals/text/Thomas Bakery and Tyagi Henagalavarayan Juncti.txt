@@ -1,0 +1,89 @@
+             THOMAS BAKERY JUNCTION, SHIVAJI NAGAR POLICE STATION - VAC
+
+             ST.JOHNS CHURCH RD X KAMRAJ RD JN                                 TIMINGS DATA                                             CYCLE
+                                                                                                                                          TIME
+                           ROAD FROM                                                             PHASE
+                                                                                                                           4
+                                                                  1                2           3
+
+                               A        FRASER TOWN               RL
+
+                               B        KAMRAJ ROAD                                RL S                                    EXCLUSIVE
+                                                                                                                     S        PEDESTRIAN
+             DATA
+
+                               C        NAGA THEATRE
+
+                               D        COLES PARK                L                            LS
+
+                   07:00                            08:00         20               20          30                          08                                                                                                         078
+
+                   08:00                            12:00         20               20          50                          08                                                                                                         098
+
+             TIMINGS 12:00                          16:00         20               20          40                          07                                                                                                         087
+
+                   16:00                            21:00         20               20          60                          10                                                                                                         110
+
+                   21:00                            23:00         20               20          30                          08                                                                                                         078
+
+             SUNDAY 07:00                           22:30         15               20          35                          07                                                                                                         077
+
+                                     C  FROM NAGA
+                                           THEATRE
+
+                                                                                                                                                                                                                                      TOWARDS
+                                                                                                                                                                                                                                          COMMERCIAL
+
+                                                                                                                                                                                                                                             STREET
+
+FROM FRASER                                                       FROM KAMRAJ
+     TOWN                                                               ROAD
+
+A                                                                      B
+
+                                                                                                      C
+
+                                                                                        FROM SHIVAJINAGAR
+                                                                                             SAFINA PLAZA
+
+                                                                                                                                                                                                                                                           A
+                                                                                                                                                                                                                                                                 FROM DICKENSON
+                                                                                                                                                                                                                                                                           ROAD
+
+                   FROM COLES  D
+                      PARK                                                                                                                                                                                          B
+
+                                                                                                                               FROM
+                                                                                                                                   KAMRAJ
+                                                                                                                                       ROAD
+
+             DICKENSON RD X KAMRAJ RD JN                                       TIMINGS DATA                                                                                                                                          CYCLE
+                                                                                                                                                                                                                                      TIME
+                        ROAD FROM                                                                     PHASE
+                                                                                                                                                                                                                       4
+                                                                               1        2                               3
+
+                                  A                 DICKENSON ROAD R L                  L                                                                                                                              EXCLUSIVE
+                                                                                                                                                                                                                          PEDESTRIAN
+             DATA                 B                 KAMRAJ ROAD                    R        S
+
+                                  C                 SAFINA PLAZA                               RL S
+
+                               07:00                09:00                      15       10                   20                                                                                                        15                             060
+
+                               09:00                10:00                      30       15                   40                                                                                                        20                             105
+
+                               10:00                12:00                      40       30                   60                                                                                                        20                             150
+
+             TIMINGS 12:00                          16:00                      30       20                   75                                                                                                        20                             145
+
+                               16:00                20:00                      40       30                   75                                                                                                        20                             165
+
+                               20:00                21:30                      30       20                   40                                                                                                        20                             110
+
+                               21:30                23:00                      10       10                   15                                                                                                        15                             050
+
+TYAGI HENAGALAVARAYAN JUNCTION (DICKENSON RD.), SHIVAJI NAGAR POLICE STATION - VAC
+
+                                                                                   122
+

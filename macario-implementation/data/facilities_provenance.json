@@ -1,0 +1,65 @@
+{
+  "layer": "city-wide facilities (reference only)",
+  "source": "OpenStreetMap contributors via Overpass (osmnx 2.1.2)",
+  "licence": "ODbL 1.0",
+  "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+  "tags": {
+    "amenity": [
+      "hospital",
+      "police",
+      "fire_station"
+    ]
+  },
+  "city_box": {
+    "north": 13.14,
+    "south": 12.83,
+    "east": 77.78,
+    "west": 77.46
+  },
+  "tiles": [
+    {
+      "bbox_w_s_e_n": [
+        77.46,
+        12.83,
+        77.62,
+        12.985
+      ],
+      "elements_kept": 527
+    },
+    {
+      "bbox_w_s_e_n": [
+        77.62,
+        12.83,
+        77.78,
+        12.985
+      ],
+      "elements_kept": 261
+    },
+    {
+      "bbox_w_s_e_n": [
+        77.46,
+        12.985,
+        77.62,
+        13.14
+      ],
+      "elements_kept": 332
+    },
+    {
+      "bbox_w_s_e_n": [
+        77.62,
+        12.985,
+        77.78,
+        13.14
+      ],
+      "elements_kept": 163
+    }
+  ],
+  "retrieved_at": "2026-12-07T01:40:05+00:00",
+  "features": 1283,
+  "by_category": {
+    "fire_station": 22,
+    "hospital": 1119,
+    "police_station": 142
+  },
+  "caveat": "OSM tags are incomplete; this is not a complete census of facilities. These are not Ryan's 9 operational stations and not dispatch bases."
+}

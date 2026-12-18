@@ -1,0 +1,66 @@
+                 WIPRO JUNCTION, ELECTRONIC CITY POLICE STATION - FIXED
+
+                                                                                                               TIMINGS DATA                                                                               CYCLE
+                                                                                                                                                                                                           TIME
+                                                                                                                             PHASE
+                                                                                                                                                                                            4
+                 ROAD FROM                                         1                                                  2                       3
+
+                 A                  BHEL ECI                   RL S                                                                                  EXCLUSIVE
+                                                                                                                                                        PEDESTRIAN
+           DATA  B                  SHIKARIPALYA                                                               RL S
+
+                 C                  BEDASPURA                                                                                RL S
+
+                 08:00              11:30                          40                                              20        20                                                          08                             88
+
+           TIMINGS 11:30            16:00                                                                          BLINKING MODE
+
+                 16:00                               20:00         25                                              30        20                                                          08                             83
+
+           & SUNDAY SATURDAY 00:00                   24:00                                                         BLINKING MODE
+
+                                    FROM                                                                                                                                                                   FROM HENNUR
+                                       SHIKARIPALYA
+
+BHEL ECIA                           B WIPRO                                                                                  DAVIS ROAD                                                      B
+                                                                                     COMPANY
+                                                                                                                                           D                                                                                                                      FROM
+                                                                                                    BEDASPURA
+                                                                                                 C                                                                                                                                      C BANASWADI
+
+                                                                                                                                                 VIRGO                                   A
+                                                                                                                                                                       FROM KEB
+                                                                                                                                                                          (FRAZER TOWN)
+
+                 HENNUR RD X DAVIS RD                                    TIMINGS DATA                                                                                                                                   CYCLE
+                                                                                                                                                                                                                         TIME
+                                                                                               PHASE
+                                                                                                                                                                                                                         130
+                    ROAD FROM                                  1                                               2         3                       4                                           5                           225
+                                                                                                                                                                                                                         140
+                    A               KEB (FRAZER TOWN)       R         S                                            S                                                                                                     140
+                                                                                                                                                                                                                         125
+                    B               HENNUR                                                                     LS        L                                                                  EXCLUSIVE                    130
+                                                                                                                                                                                               PEDESTRIAN
+           DATA
+
+                    C               BANASWADI                  L                                                         RL
+
+                    D               DAVIS ROAD                 P                                               P         P                    RL S
+
+                 07:00                               08:00     15                                              50        15                      40                                         10
+
+                 08:00                               11:30     35                                              90        40                      50                                         10
+
+           TIMINGS 11:30                             17:00     30                                              50        20                      30                                         10
+
+                 17:00                               20:00     40                                              50        20                      20                                         10
+
+                 20:00                               22:00     15                                              50        15                      40                                         05
+
+           SUNDAY 07:30                              22:00     25                                              45        20                      30                                         10
+
+           HENNUR ROAD-DAVIS ROAD JUNCTION, FRAZER TOWN POLICE STATION - FIXED
+                                                                       57
+

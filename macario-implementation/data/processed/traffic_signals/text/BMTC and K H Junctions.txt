@@ -1,0 +1,83 @@
+                BMTC JUNCTION (K.H. ROAD), WILSON GARDEN POLICE STATION - FIXED
+
+                KH ROAD X WILSON GARDEN RD                                TIMINGS DATA                                 CYCLE
+                                                                                                                         TIME
+                           ROAD FROM                                                  PHASE
+                                                                                                          4
+                                                             1                  2      3
+
+                         A                K.H.CIRCLE      R            S            S               EXCLUSIVE
+                                                                                                       PEDESTRIAN
+                DATA     B                SHANTINAGAR JN                        LS     L
+
+                         C                WILSON GARDEN      L                         RL
+
+                         07:00            08:00              15                 40     30           10                                                             095
+
+                         08:00            11:00              25                 60     53           10                                                             148
+
+                TIMINGS 11:00             17:00              15                 40     30           10                                                             095
+
+                         17:00            20:00              25                 60     53           10                                                             148
+
+                         20:00            22:00              15                 40     30           10                                                             095
+
+                SUNDAY 07:00              22:00              15                 40     30           10                                                             095
+
+             A                                                                                      CONTROLLER
+    FROM
+K.H.CIRCLE                                                                                                                                          FROM
+                                                                                                                                                       K.H.CIRCLE
+                                                                                                                                                             A
+                                                                                       GRAVE YARD
+
+                                                             B
+                                                                     FROM
+
+                                                             SHANTINAGAR JN
+
+                                                                                       FROM WILSON
+                                                                                          GARDEN C
+
+SHANTINAGAR BUS                                                                                                                                                              FROM
+                                                                                                                                                                        URVASHI JN
+
+                                                                                                                                                                        D
+
+STAND / BIG BAZAR        C                                KSRTC DEPOT
+
+                             FROM W
+                         GARDEN ILSON
+
+                                                                                                       B           FROM
+                                                                                                                      SHANTINAGAR JN
+
+                      LALBAGH ROAD X SIDDAIAH ROAD                     TIMINGS DATA                                                   CYCLE
+                                                                                                                                       TIME
+                                                                                       PHASE
+                                                                                                                                       140
+                         ROAD FROM                           1                  2      3            4                                  180
+                                                                                                                                       137
+                                       A  K.H.CIRCLE                   S                                                               180
+                                                                                                                                       126
+                                       B  SHANTINAGAR JN     LS                 L                   EXCLUSIVE
+                                                                                                       PEDESTRIAN
+                   DATA
+
+                                       C  WILSON GARDEN                      RL
+
+                                  D       URVASHI JN                         R         RL S
+
+                              07:00            08:30         55                 35     40           10
+                               08:30           11:00
+                TIMINGS 11:00                  16:30         75                 45     50           10
+                              16:30            20:30
+                               20:30           22:00         55                 35     40           07
+
+                                                             75                 45     50           10
+
+                                                             50                 35     35           06
+
+                         K.H. JUNCTION, WILSON GARDEN POLICE STATION - FIXED
+                                                                          145
+

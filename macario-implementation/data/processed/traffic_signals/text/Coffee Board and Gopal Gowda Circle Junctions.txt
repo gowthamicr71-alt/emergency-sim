@@ -1,0 +1,83 @@
+                              COFFEE BOARD JUNCTION, CUBBON PARK POLICE STATION - SYNC
+
+INFANTRY RD X INDIAN EXPRESS RD                                           TIMINGS DATA                                                                       CYCLE
+                                                                                                                                                              TIME
+                                                                                                  PHASE
+
+                              ROAD FROM                             1                          2        3                4
+
+                                 A   GPO                      R        S                           S                   10 (7)EXCLUSIVE
+                                                                                                                       10 (7)PEDESTRIAN
+DATA                             B   INDIAN EXPRESS                                            LS                      10 (7)                OFFSET TIME
+                                                                                                                       10 (7)
+                                 C   COP                            P                          P        RL S           10 (7)
+                                                                                                                       05
+                              07:00                    08:00     51 (41)                       16             71 (61)                        050             160 (127)
+                                                       12:00     60 (51)                       20 (16)        88 (71)
+                              08:00                    16:00     51 (41)                       16             71 (61)                        170             190 (157)
+                              12:00                    20:30     60 (51)                       20 (16)        88 (71)
+TIMINGS                       16:00                    22:00     51 (41)                       16             71 (61)                        050             160 (127)
+                                                       23:00     36 (31)                       16             51 (46)
+weekdays                                                                                                                                     170             190 (157)
+/(sunday)
+
+                              20:30                                                                                                          050             160 (127)
+
+                              22:00                                                                                                          050             120 (110)
+
+NOTE: AMBER TIME IS 4 SECONDS FOR ALL PHASES
+
+                                     C
+
+                                     FROM                                                                                                    FROM K.R.    A
+                                        COMMISSIONER                                                                                            CIRCLE
+
+                                            OF POLICE
+
+COFFEE BOARD
+
+A FROM GPO                                                                                                    FROM C
+                                                                                                        CUBBON PARK
+              VISWESHWARAIAH
+                      TOWER                                                              FROM                                                                        FROM VIKASA
+                                                                                                                                                                         SOUDHA
+                                                                         INDIAN EXPRESS B
+                                                                                                                                                                    D
+                                                              INDIAN EXPRESS
+
+                                     TWDS
+                                        INFANTRY
+
+                                            ROAD
+
+                                                                                                                                FROM GPO  B
+
+DR.AMBEDKAR RD X OLD POST OFFICE RD                                       TIMINGS DATA                                                                       CYCLE
+                                                                                                                                                               TIME
+                                                                                               PHASE
+                                                                                                                                             5
+                              ROAD FROM                          1                             2        3              4
+
+                              A      K.R.CIRCLE               RL S                             LS
+
+                              B      GPO                                                       LS       L                                    EXCLUSIVE
+                                                                                                                                                PEDESTRIAN
+DATA
+
+                              C      CUBBON PARK                 L                                      RL S           L
+
+                              D VIKASA SOUDHA                                                                          RL S
+
+                              08:00                    09:30     30                            30       30             10                    10              110
+                                                       11:30
+TIMINGS                       09:30                    17:00     60 (45)                       60 (45)  60 (45)        15 (10)               10              205 (155)
+weekdays                      11:30                    18:45
+/(sunday)                     17:00                    23:00     60 (40)                       40       50 (30)        10                    10              170 (130)
+
+                                                                 70 (45)                       60 (45)  77 (55)        15 (10)               10              232 (165)
+
+                              18:45                              45 (30)                       40 (30)  45 (30)        10                    10              150 (110)
+
+GOPAL GOWDA CIRCLE JUNCTION, CUBBON PARK POLICE STATION - FIXED
+                                                             49
+

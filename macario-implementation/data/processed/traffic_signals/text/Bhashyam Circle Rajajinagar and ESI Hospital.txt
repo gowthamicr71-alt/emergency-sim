@@ -1,0 +1,86 @@
+BHASHYAM CIRCLE-RAJAJINAGAR JUNCTION, RAJAJINAGAR POLICE STATION - FIXED
+
+                                                                                    TIMINGS DATA                                                                                                                                         CYCLE
+                                                                                                                                                                                                                                          TIME
+                                                                                                           PHASE
+                                                                                                                                                                                                                            4
+                                    ROAD FROM                                       1        2                    3
+
+                                    A RAJAJI NAGAR                                  LS                            L
+
+                                                6TH BLOCK                                                                                   EXCLUSIVE
+                                                                                                                                               PEDESTRIAN
+                                    B                    RAMMANDIR                      RL S
+
+           DATA
+
+                                    C                    ESI                        LS       L
+
+                                    D                    W.O.C                                   RL S
+
+                                    07:00                     09:00                 35       50                   15                        08                                                                                                                108
+
+                                    09:00                     12:00                 45       40                   30                        08                                                                                                                123
+
+           TIMINGS 12:00                                      17:00                 35       35                   25                        08                                                                                                                103
+
+                                    17:00                     21:00                 50       50                   30                        08                                                                                                                138
+
+                                    21:00                     23:00                 35       35                   25                        06                                                                                                                101
+
+           SUNDAY 07:30                                       22:00                 35       35                   25                        08                                                                                                                103
+
+                                    A  FROM
+                                          RAJAJI NAGAR
+
+                                              6TH BLOCK
+
+                                                                                                                                                                                                                                          FROM RR KALYANA  C
+                                                                                                                                                                                                                                             MANTAPA
+                                                                                                                                                                                                                                                                                                                FROM
+ FROM B                                                                                                                            ESI                                                                                                                                                                   NAVRANG BAR
+
+RAMMANDIR                                                                                        FROM W.O.C                                                                                                                                                                                         B
+                                                                                                             A
+                                 BASHYAM
+                                  CIRCLE
+
+                                                                      FROM W
+
+                                                                     D ROA . D O.C
+
+                 FROM ESI        C                                                                                                                                                                                          FROM BASHYAM
+                    RAJAJINAGAR                                                                                                                                                                                          D     CIRCLE
+
+                                                                                        TIMINGS DATA                                                                                                                                                               CYCLE
+                                                                                                                                                                                                                                                                    TIME
+                                                                                                       PHASE
+                                                                                                                                                                                                                                                                    108
+                                 ROAD FROM                           1                  2        3                                      4                                                                                                                  5        148
+                                                                                                                                                                                                                                                                    108
+                                 A         WOC ROAD                  RL S                                                                                                                                                                                           148
+                                                                                                                                                                                                                                                                    104
+                                 B        NAVRANG BAR                                   RL S                                            L                                                                                                 EXCLUSIVE                 107
+                                                                                                                                                                                                                                             PEDESTRIAN
+           DATA
+
+                                 C                       RRK                            L        RL S
+
+                                 D BASHYAM CIRCLE                    L                                                RL S
+
+                 07:00                                   08:00       30                 30       20                                     20                                                                                                08
+
+                 08:00                                   11:00       40                 40       30                                     30                                                                                                08
+
+           TIMINGS 11:00                                 16:00       30                 30       20                                     20                                                                                                08
+
+                 16:00                                   20:00       40                 40       30                                     30                                                                                                08
+
+                 20:00                                   22:00       30                 30       20                                     20                                                                                                06
+
+           SUNDAY 07:00                                  22:00       30                 30       20                                     20                                                                                                07
+
+           ESI HOSPITAL - RAJAJINAGAR JUNCTION, RAJAJINAGAR POLICE STATION -FIXED
+
+                                                                                        108
+

@@ -1,0 +1,90 @@
+BHARATHI NURSING HOME JUNCTION (K.R. ROAD), BASAVANAGUDI POLICE STATION - FIXED
+
+                                                             TIMINGS DATA                                               CYCLE
+                                                                                                                          TIME
+                                                                                   PHASE
+                                                                                                        4
+                       ROAD FROM                             1                 2           3
+
+                       A              BASAVANAGUDI           LS
+
+                       B              BANASHANKARI           LS                L                        EXCLUSIVE
+                                                                                                           PEDESTRIAN
+              DATA     C DVG ROAD
+
+                                                                               RL S        LS
+
+                       D              SOUTH END                                            LS
+
+                                      CIRCLE
+
+                       07:00                    08:00      40                  15          30           10                                                                                                                                    095
+
+                       08:00                    11:00      50                  20          30           10                                                                                                                                    110
+
+              TIMINGS 11:00                     16:00      40                  15          30           10                                                                                                                                    095
+
+                       16:00                    21:00      50                  20          30           10                                                                                                                                    110
+
+                       21:00                    22:00      40                  15          30           10                                                                                                                                    095
+
+              SUNDAY 07:30                      22:00      35                  15          25           10                                                                                                                                    085
+
+                                      DVG ROADC                                                                                                                                                                                      FROM
+                                                                                                                                                                                                                             A   RAMAKRISHNA
+
+                                                                                                                                                                                                                              ASHRAM
+
+       B
+
+FROM
+BANASHANKARI
+
+                                                           A                       FROM K.R.MARKET
+                                                                   FROM
+                                                                                               D
+                                                           BASAVANAGUDI
+                                                           POLICE STATION
+
+                                                                                                                                                                                                                                                         FROM MYSORE
+
+                                                                                                                                                                                                                                                        C ROAD
+
+                       DFROM
+                                                                                                                                                                                                                          BSOUTH END
+                                                                                                               FROM ROYAN
+                              CIRCLE                                                                        CIRCLE
+
+                                                           TIMINGS DATA                                                                   CYCLE
+                                                                                                                                           TIME
+                                                                                    PHASE
+                                                                                                                           5
+              ROAD FROM                                1                   2         3              4
+
+                    A  RAMAKRISHNA                     RL S                LS        L
+
+                       ASHRAM                                                                                          EXCLUSIVE
+                                                                                                                          PEDESTRIAN
+                    B  ROYAN CIRCLE                                        LS
+
+DATA
+
+                    C  MYSORE ROAD                                                 RL S             LS
+
+                    D  K.R.MARKET                      L                                            LS
+
+              07:00                   08:00            30                  50      50               40                 10                                                                                                                          180
+
+              08:00                   12:00            40                  60        60             50                 10                                                                                                                          220
+
+TIMINGS 12:00                         16:00            30                  50      50               40                 10                                                                                                                          180
+
+              16:00                   21:00            40                  60        60             50                 10                                                                                                                          220
+
+              21:00                   22:00            30                  50      50               40                 10                                                                                                                          180
+
+SUNDAY 07:30                          22:00            25                  45        45             35                 10                                                                                                                          160
+
+              CHAMARAJPET 5TH MAIN JUNCTION, BASAVANAGUDI POLICE STATION - VAC
+                                                                         32
+

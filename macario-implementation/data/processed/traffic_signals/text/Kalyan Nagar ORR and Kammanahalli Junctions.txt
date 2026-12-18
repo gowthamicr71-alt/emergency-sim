@@ -1,0 +1,76 @@
+               KALYAN NAGAR ORR JUNCTION, BANASAVADI POLICE STATION - FIXED
+
+      HRBR 80' FT RD X ORR                                                      TIMINGS DATA                                                                                                           CYCLE
+                                                                                                                                                                                                        TIME
+                                                                                                     PHASE
+                                                                                                                                                                                                        155
+      ROAD FROM                                                           1     2                                 3     4                             5                                            6    180
+                                                                                                                                                                                                        146
+      A        K.R.PURAM                                                  RL S  LS                                   L                                                                  EXCLUSIVE       146
+                                                                                                                                                                                           PEDESTRIAN
+      B        HEBBAL                                                           L SRL S                                                               L
+
+DATA
+
+      C        KALYAN NAGAR                                                                                    L     RL S
+
+      D        CHELKERE                                                   L                                                                       RL S
+
+               MN RD
+
+      07:00    08:30                                                      30    30                             30    30                              25                                 10
+
+TIMINGS 08:30  20:30                                                      40    30                             40    30                              30                                 10
+
+      20:30    23:00                                                      30    30                             30    23                               23                                10
+
+SUNDAY 07:30   22:30                                                      30    30                             30    23                               23                                10
+
+                                    FROM
+                                       CHELLEKERE
+                                           MAIN ROAD
+
+                                                                       D                                                                                               FROM
+                      SERVICE ROAD                                                                                                                                        CHELKERE
+B                                                                                                                                                                      C
+     FROM                                                                                      FROM SERVICE                         SERVICE ROAD
+    HEBBAL                                                                                            ROAD            FROM A                                                                              SERVICE ROAD
+                                                                                                                     HEBBAL
+                  SERVICE ROAD                                                                          FROM                                                                                                                    FROM
+                                                         C                                          K.R.PURAM                       SERVICE ROAD                                                                            K.R.PURAM
+                                                                                                 A                                                                                                              B
+                                                                              SERVICE ROAD                                                                                                               SERVICE ROAD
+
+                       FROM KALYAN
+                          NAGAR
+
+                                                                                                                                                  D   FROM
+                                                                                                                                                         KAMMANAHALLI
+
+      KAMMANAHALLI RD X ORR                                                     TIMINGS DATA                                                                                                           CYCLE
+                                                                                                                                                                                                        TIME
+                                                                                                             PHASE
+                                                                                                                                                                                                        165
+      ROAD FROM                                                           1     2                              3     4                            5                                 6                   190
+                                                                                                                                                                                                        165
+         A     HEBBAL                                                     RL S  LS                                   L                                                                                  165
+
+         B     K.R.PURAM                                                        L SRL S                                                           L                                 EXCLUSIVE
+                                                                                                                                                                                       PEDESTRIAN
+DATA
+
+         C     CHELKERE                                                                                        L     RL S
+
+         D     KAMMANAHALLI                                               L                                                                       RL S
+
+      07:00           08:30                                               40    25                             40    25                           25                                10
+
+TIMINGS 08:30         20:30                                               50    25                             45    30                           30                                10
+
+      20:30           23:00                                               40    25                             40    25                           25                                10
+
+SUNDAY 07:30          22:30                                               40    25                             40    25                           25                                10
+
+               KAMMANAHALLI JUNCTION, BANASAVADI POLICE STATION - FIXED
+                                                                     29
+

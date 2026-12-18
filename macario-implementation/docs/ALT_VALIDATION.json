@@ -1,0 +1,52 @@
+{
+  "map": "Bengaluru OSM graph, city box (RE.DEFAULT_MAP_CACHE)",
+  "nodes": 199287,
+  "edges": 496809,
+  "landmarks": 12,
+  "pairs_per_scenario": 200,
+  "tolerance_s": 1e-06,
+  "scenarios": [
+    {
+      "scenario": "free_flow",
+      "pairs": 200,
+      "both_found": 200,
+      "both_unreachable": 0,
+      "one_side_only": 0,
+      "cost_mismatches_over_1e-6_s": 0,
+      "max_abs_cost_diff_s": 0.0,
+      "mean_ref_settled": 70019.55,
+      "mean_alt_settled": 8495.08,
+      "mean_ref_ms": 620.5309425061569,
+      "mean_alt_ms": 225.65709800459445,
+      "all_finite": true
+    },
+    {
+      "scenario": "congestion_200_roads",
+      "pairs": 200,
+      "both_found": 200,
+      "both_unreachable": 0,
+      "one_side_only": 0,
+      "cost_mismatches_over_1e-6_s": 0,
+      "max_abs_cost_diff_s": 0.0,
+      "mean_ref_settled": 70069.77,
+      "mean_alt_settled": 8559.255,
+      "mean_ref_ms": 882.454988497775,
+      "mean_alt_ms": 305.7935820100829,
+      "all_finite": true
+    },
+    {
+      "scenario": "closures_50_roads",
+      "pairs": 200,
+      "both_found": 200,
+      "both_unreachable": 0,
+      "one_side_only": 0,
+      "cost_mismatches_over_1e-6_s": 0,
+      "max_abs_cost_diff_s": 0.0,
+      "mean_ref_settled": 70007.965,
+      "mean_alt_settled": 8508.065,
+      "mean_ref_ms": 597.5578000023961,
+      "mean_alt_ms": 210.05866149440408,
+      "all_finite": true
+    }
+  ]
+}

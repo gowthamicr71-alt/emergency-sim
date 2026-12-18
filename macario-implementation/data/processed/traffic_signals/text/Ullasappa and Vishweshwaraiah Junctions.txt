@@ -1,0 +1,76 @@
+                           ULLASAPPA JUNCTION, BANASAVADI POLICE STATION - FIXED
+
+               OLD AIRPORT RD X DOMLUR RD                              TIMINGS DATA                                                                                            CYCLE
+                                                                                                                                                                                TIME
+                                                                                             PHASE
+                                                                                                                                                                                200
+                     ROAD FROM                                   1           2          3                                            4                                 5        200
+                                                                                                                                                                                140
+                           A            ORR                      RL S                                                                L                                          140
+
+                           B            IOC                               RL S          L                                                                 EXCLUSIVE
+                                                                                                                                                             PEDESTRIAN
+               DATA
+
+                           C            HENNUR MAIN RD           L                   RL S
+
+                           D            KULLAPPA CIRCLE                      L                                                       RL S
+
+                     08:00                     13:00             50          50         40                                           50                   10
+
+               TIMINGS 13:00                   17:00                             BLINKING MODE
+
+                     17:00                     21:30             50          50         40                                           50                   10
+
+                     09:00                     13:00             35          35         25                                           35                   10
+
+               SUNDAY 13:00                    17:00                             BLINKING MODE
+
+                     17:00                     21:30             35          35         25                                           35                   10
+
+                                            A  FROM RING
+                                                  ROAD
+
+FROM HENNUR                                                                                                           B                                                                A
+
+  MAIN ROAD C                                                                                                              FROM                                                       FROM IOC
+                                                                                                                RAMMURTHYNAGAR
+
+                                                                 D FROM KULAPPA
+
+                                                                              CIRCLE
+
+                           FROM IOC  B                                                                                                                    FROM KALYAN  C
+                                                                                                                                                             NAGAR
+
+                     80'FT ROAD X BANASWADI MAIN RD                  TIMINGS DATA                                                                       CYCLE
+                                                                                                                                                          TIME
+                                                                                            PHASE
+                                                                                                                                           4
+                                     ROAD FROM                         1         2                                               3
+
+                                        A IOC                                    LS                                              L         EXCLUSIVE
+                                                                                                                                              PEDESTRIAN
+                     DATA               B RAMMURTHYNAGAR R                S          S
+
+                                        C KALYANNAGAR                L                      RL
+
+                                     08:00                09:00      32          32                 27                                     10                             101
+
+                                     09:00                11:00      42          42                 37                                     10                             131
+
+               TIMINGS 11:00                              17:00                  BLINKING MODE
+
+                                     17:00                20:00      42          42                 37                                     10                             131
+
+                                     20:00                21:00      32          32                 27                                     10                             101
+
+                                     09:00                11:00      32          32                 27                                     10                             101
+
+               SUNDAY 11:00                               17:00                  BLINKING MODE
+
+                                     17:00                20:00      32          32                                              27        10                             101
+
+VISHWESHWARAIAH JUNCTION (UTTAM SAGAR), BANASAVADI POLICE STATION - FIXED
+                                                                            31
+

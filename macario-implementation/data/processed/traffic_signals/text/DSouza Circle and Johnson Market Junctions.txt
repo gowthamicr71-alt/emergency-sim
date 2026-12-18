@@ -1,0 +1,70 @@
+                                 D'SOUZA CIRCLE JUNCTION, ASHOK NAGAR POLICE STATION - FIXED
+
+                                 VICTORIA RD X CAMPBELL RD JN                                 TIMINGS DATA                                                                      CYCLE
+                                                                                                                                                                                  TIME
+                                           ROAD FROM                                                              PHASE
+                                                                                                                                                                   4
+                                                                                           1                                        2                    3
+
+                                          A      INDIA GARAGE                           R                                        S
+
+                                          B      CAMPBELL RD                                                                        LS                             EXCLUSIVE
+                                                                                                                                                                      PEDESTRIAN
+                                 DATA
+
+                                          C      HOSMAT JN                                                                                  R                S
+
+                                          D      GARUDA MALL                                                                                R
+
+                                          07:00                 08:30                      30                                       20                   20        10                                 080
+
+                                          08:30                 12:00                      55                                       30                   30        10                                 125
+
+                                 TIMINGS 12:00                  16:00                      30                                       20                   20        10                                 080
+
+                                          16:00                 20:30                      55                                       20                   20        10                                 105
+
+                                          20:30                 23:00                      30                                       20                   20        10                                 080
+
+                                                 FROM           B
+                                                   CAMPBELL JN
+
+                                                                                                                                                                       FROM LEONARD                               JOHNSON
+                                                                                                                                                                          LANE                                    MARKET
+
+          FRO A M                                                                                                  TWDS MOTHER                     A                                                                                            B
+                                                                                                                        THERESE             FROM CMP JN                                                                                             FROM SHULE
+                   AG GAR INDIA                                                                                                                                                                                                                        CIRCLE
+                             E                                         D
+
+           C
+
+FROM HOSMAT
+
+                                                                       RUDA
+                                                                            M G AL A L
+                                                                                 FRO M
+
+                                                                                                                                                                                  TWDS
+                                                                                                                                                                                     D'SOUZA
+                                                                                                                                                                                         JUNCTION
+
+                                 HOSUR RD X LEONARD LANE                                                                            TIMINGS DATA                                                                  CYCLE
+                                                                                                                                                                                                                   TIME
+                                         ROAD FROM                                                                                                       PHASE
+                                                                                                                                                                                                                   130
+                                                                                           1                                            2                       3                                  4               080
+
+                                       A         CMP                                    RL S                                            L                    LS                                    EXCLUSIVE
+                                                                                                                                                             LS                                       PEDESTRIAN
+DATA
+
+                                       B         SHULE CIRCLE                                                                       RL S
+
+TIMINGS                          07:00                08:00                                50                                           15                   55                      10
+
+                                 08:00                          23:00                      30                                           15                   25                      10
+
+                                 JOHNSON MARKET JUNCTION, ASHOK NAGAR POLICE STATION - FIXED
+                                                                                          15
+

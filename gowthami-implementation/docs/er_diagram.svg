@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="742" viewBox="0 0 1240 742" font-family="Arial, sans-serif" font-size="12">
+<desc>Generated from app/db/models.py by scripts/make_er_diagram.py. Synthetic-data project.</desc>
+<line x1="775.0" y1="563.0" x2="1085.0" y2="325.0" stroke="#888" stroke-width="1.2"/>
+<line x1="775.0" y1="563.0" x2="465.0" y2="285.0" stroke="#888" stroke-width="1.2"/>
+<line x1="1085.0" y1="325.0" x2="155.0" y2="301.0" stroke="#888" stroke-width="1.2"/>
+<line x1="1085.0" y1="325.0" x2="1085.0" y2="71.0" stroke="#888" stroke-width="1.2"/>
+<line x1="1085.0" y1="325.0" x2="155.0" y2="95.0" stroke="#888" stroke-width="1.2"/>
+<line x1="155.0" y1="301.0" x2="155.0" y2="95.0" stroke="#888" stroke-width="1.2"/>
+<line x1="465.0" y1="285.0" x2="775.0" y2="71.0" stroke="#888" stroke-width="1.2"/>
+<line x1="465.0" y1="285.0" x2="465.0" y2="95.0" stroke="#888" stroke-width="1.2"/>
+<rect x="30" y="30" width="250" height="130" rx="4" fill="#ffffff" stroke="#2f5f9e" stroke-width="1.5"/>
+<rect x="30" y="30" width="250" height="26" rx="4" fill="#2f5f9e"/>
+<text x="40" y="47" fill="#ffffff" font-weight="bold">app_user</text>
+<text x="40" y="69" fill="#222">id</text>
+<text x="270" y="69" text-anchor="end" fill="#2f5f9e" font-weight="bold">PK</text>
+<text x="40" y="85" fill="#222">username</text>
+<text x="270" y="85" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="40" y="101" fill="#222">password_hash</text>
+<text x="270" y="101" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="40" y="117" fill="#222">role</text>
+<text x="270" y="117" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="40" y="133" fill="#222">is_active</text>
+<text x="270" y="133" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="40" y="149" fill="#222">created_at</text>
+<text x="270" y="149" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<rect x="650" y="490" width="250" height="146" rx="4" fill="#ffffff" stroke="#2f5f9e" stroke-width="1.5"/>
+<rect x="650" y="490" width="250" height="26" rx="4" fill="#2f5f9e"/>
+<text x="660" y="507" fill="#ffffff" font-weight="bold">dispatch</text>
+<text x="660" y="529" fill="#222">id</text>
+<text x="890" y="529" text-anchor="end" fill="#2f5f9e" font-weight="bold">PK</text>
+<text x="660" y="545" fill="#222">incident_id</text>
+<text x="890" y="545" text-anchor="end" fill="#2f5f9e" font-weight="bold">FK</text>
+<text x="660" y="561" fill="#222">unit_id</text>
+<text x="890" y="561" text-anchor="end" fill="#2f5f9e" font-weight="bold">FK</text>
+<text x="660" y="577" fill="#222">assigned_at</text>
+<text x="890" y="577" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="660" y="593" fill="#222">arrived_at</text>
+<text x="890" y="593" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="660" y="609" fill="#222">completed_at</text>
+<text x="890" y="609" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="660" y="625" fill="#222">route_time_s</text>
+<text x="890" y="625" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<rect x="960" y="220" width="250" height="210" rx="4" fill="#ffffff" stroke="#2f5f9e" stroke-width="1.5"/>
+<rect x="960" y="220" width="250" height="26" rx="4" fill="#2f5f9e"/>
+<text x="970" y="237" fill="#ffffff" font-weight="bold">incident</text>
+<text x="970" y="259" fill="#222">id</text>
+<text x="1200" y="259" text-anchor="end" fill="#2f5f9e" font-weight="bold">PK</text>
+<text x="970" y="275" fill="#222">run_id</text>
+<text x="1200" y="275" text-anchor="end" fill="#2f5f9e" font-weight="bold">FK</text>
+<text x="970" y="291" fill="#222">incident_type_id</text>
+<text x="1200" y="291" text-anchor="end" fill="#2f5f9e" font-weight="bold">FK</text>
+<text x="970" y="307" fill="#222">severity</text>
+<text x="1200" y="307" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="970" y="323" fill="#222">node_id</text>
+<text x="1200" y="323" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="970" y="339" fill="#222">lat</text>
+<text x="1200" y="339" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="970" y="355" fill="#222">lon</text>
+<text x="1200" y="355" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="970" y="371" fill="#222">reported_at</text>
+<text x="1200" y="371" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="970" y="387" fill="#222">status</text>
+<text x="1200" y="387" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="970" y="403" fill="#222">reported_by</text>
+<text x="1200" y="403" text-anchor="end" fill="#2f5f9e" font-weight="bold">FK</text>
+<text x="970" y="419" fill="#222">created_at</text>
+<text x="1200" y="419" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<rect x="960" y="30" width="250" height="82" rx="4" fill="#ffffff" stroke="#2f5f9e" stroke-width="1.5"/>
+<rect x="960" y="30" width="250" height="26" rx="4" fill="#2f5f9e"/>
+<text x="970" y="47" fill="#ffffff" font-weight="bold">incident_type</text>
+<text x="970" y="69" fill="#222">id</text>
+<text x="1200" y="69" text-anchor="end" fill="#2f5f9e" font-weight="bold">PK</text>
+<text x="970" y="85" fill="#222">code</text>
+<text x="1200" y="85" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="970" y="101" fill="#222">name</text>
+<text x="1200" y="101" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<rect x="30" y="490" width="250" height="162" rx="4" fill="#ffffff" stroke="#2f5f9e" stroke-width="1.5"/>
+<rect x="30" y="490" width="250" height="26" rx="4" fill="#2f5f9e"/>
+<text x="40" y="507" fill="#ffffff" font-weight="bold">request_log</text>
+<text x="40" y="529" fill="#222">id</text>
+<text x="270" y="529" text-anchor="end" fill="#2f5f9e" font-weight="bold">PK</text>
+<text x="40" y="545" fill="#222">logged_at</text>
+<text x="270" y="545" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="40" y="561" fill="#222">request_id</text>
+<text x="270" y="561" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="40" y="577" fill="#222">method</text>
+<text x="270" y="577" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="40" y="593" fill="#222">endpoint</text>
+<text x="270" y="593" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="40" y="609" fill="#222">status_code</text>
+<text x="270" y="609" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="40" y="625" fill="#222">response_ms</text>
+<text x="270" y="625" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="40" y="641" fill="#222">client_ip</text>
+<text x="270" y="641" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<rect x="30" y="220" width="250" height="162" rx="4" fill="#ffffff" stroke="#2f5f9e" stroke-width="1.5"/>
+<rect x="30" y="220" width="250" height="26" rx="4" fill="#2f5f9e"/>
+<text x="40" y="237" fill="#ffffff" font-weight="bold">sim_run</text>
+<text x="40" y="259" fill="#222">id</text>
+<text x="270" y="259" text-anchor="end" fill="#2f5f9e" font-weight="bold">PK</text>
+<text x="40" y="275" fill="#222">seed</text>
+<text x="270" y="275" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="40" y="291" fill="#222">strategy</text>
+<text x="270" y="291" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="40" y="307" fill="#222">policy</text>
+<text x="270" y="307" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="40" y="323" fill="#222">sim_hours</text>
+<text x="270" y="323" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="40" y="339" fill="#222">started_at</text>
+<text x="270" y="339" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="40" y="355" fill="#222">finished_at</text>
+<text x="270" y="355" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="40" y="371" fill="#222">created_by</text>
+<text x="270" y="371" text-anchor="end" fill="#2f5f9e" font-weight="bold">FK</text>
+<rect x="340" y="30" width="250" height="130" rx="4" fill="#ffffff" stroke="#2f5f9e" stroke-width="1.5"/>
+<rect x="340" y="30" width="250" height="26" rx="4" fill="#2f5f9e"/>
+<text x="350" y="47" fill="#ffffff" font-weight="bold">station</text>
+<text x="350" y="69" fill="#222">id</text>
+<text x="580" y="69" text-anchor="end" fill="#2f5f9e" font-weight="bold">PK</text>
+<text x="350" y="85" fill="#222">name</text>
+<text x="580" y="85" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="350" y="101" fill="#222">kind</text>
+<text x="580" y="101" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="350" y="117" fill="#222">node_id</text>
+<text x="580" y="117" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="350" y="133" fill="#222">lat</text>
+<text x="580" y="133" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="350" y="149" fill="#222">lon</text>
+<text x="580" y="149" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<rect x="340" y="220" width="250" height="130" rx="4" fill="#ffffff" stroke="#2f5f9e" stroke-width="1.5"/>
+<rect x="340" y="220" width="250" height="26" rx="4" fill="#2f5f9e"/>
+<text x="350" y="237" fill="#ffffff" font-weight="bold">unit</text>
+<text x="350" y="259" fill="#222">id</text>
+<text x="580" y="259" text-anchor="end" fill="#2f5f9e" font-weight="bold">PK</text>
+<text x="350" y="275" fill="#222">call_sign</text>
+<text x="580" y="275" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="350" y="291" fill="#222">unit_type_id</text>
+<text x="580" y="291" text-anchor="end" fill="#2f5f9e" font-weight="bold">FK</text>
+<text x="350" y="307" fill="#222">station_id</text>
+<text x="580" y="307" text-anchor="end" fill="#2f5f9e" font-weight="bold">FK</text>
+<text x="350" y="323" fill="#222">status</text>
+<text x="580" y="323" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="350" y="339" fill="#222">current_node</text>
+<text x="580" y="339" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<rect x="650" y="30" width="250" height="82" rx="4" fill="#ffffff" stroke="#2f5f9e" stroke-width="1.5"/>
+<rect x="650" y="30" width="250" height="26" rx="4" fill="#2f5f9e"/>
+<text x="660" y="47" fill="#ffffff" font-weight="bold">unit_type</text>
+<text x="660" y="69" fill="#222">id</text>
+<text x="890" y="69" text-anchor="end" fill="#2f5f9e" font-weight="bold">PK</text>
+<text x="660" y="85" fill="#222">code</text>
+<text x="890" y="85" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+<text x="660" y="101" fill="#222">name</text>
+<text x="890" y="101" text-anchor="end" fill="#2f5f9e" font-weight="bold"></text>
+</svg>

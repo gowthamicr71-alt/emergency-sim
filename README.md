@@ -190,3 +190,86 @@ python -m pre_commit run --all-files
 | M6 Clock, engine, headless run | ✅ |
 | M7 REST, WebSocket, security | ✅ |
 | M8 Load and race tests, multi-machine demo | ✅ |
+
+---
+
+## Team implementations and the merged website (branch `feature/merged-site`)
+
+This branch adds the two team members' parts next to Ryan's engine. Nothing in Ryan's files above was changed
+except this appended section and new rules at the end of `.gitignore`.
+
+| Folder | Owner | What it is |
+|---|---|---|
+| repository root (`core/`, `sim/`, `server/`, `db/`, ...) | Ryan | Simulation engine, routing, his server. Unchanged. |
+| `macario-implementation/` | Macario | FastAPI API and adapter around Ryan's engine (`backend/`), and the **one website** (`frontend/`): overview page at `/`, live simulator at `/simulator`, results at `/results` |
+| `gowthami-implementation/` | Gowthami | PostgreSQL schema and CRUD, incident generator checks, ETA model, hotspots, the 32-run experiment data |
+| `emergency-sim/` | Gowthami | Her earlier prototype, kept as it was |
+
+The adapter was developed and tested against Ryan's engine at commit **980e6d6**, not the newer `main`. Point
+`RYAN_REPO` at a checkout of that commit:
+
+```powershell
+git worktree add ..\ryan-engine-980e6d6 980e6d6
+```
+
+### Setup (Windows PowerShell, Python 3.12, Node 20+, PostgreSQL 16)
+
+**Backend and API** (one command starts it with Ryan's engine, the city-wide fleet and the Results page):
+
+```powershell
+py -3.12 -m venv macario-implementation\.venv; macario-implementation\.venv\Scripts\python -m pip install -r macario-implementation\requirements.txt
+```
+```powershell
+powershell -ExecutionPolicy Bypass -File macario-implementation\scripts\start_demo_api.ps1 -Python macario-implementation\.venv\Scripts\python.exe -RyanRepo ..\ryan-engine-980e6d6 -GowthamiPython gowthami-implementation\.venv\Scripts\python.exe
+```
+
+Add `-Fleet baseline` for the 9-station fleet. The script reads `DATABASE_URL` from your Windows user environment
+and never prints it.
+
+**Frontend** (one website; open http://localhost:5173, or http://localhost:5173/simulator):
+
+```powershell
+npm --prefix macario-implementation\frontend ci; npm --prefix macario-implementation\frontend run dev
+```
+
+**Database** (Gowthami's part; needed only for the Results page). Copy `gowthami-implementation/backend/.env.example`
+to `.env` with your own user and password, create the database, apply the schema and seed:
+
+```powershell
+py -3.12 -m venv gowthami-implementation\.venv; gowthami-implementation\.venv\Scripts\python -m pip install -r gowthami-implementation\backend\requirements.txt
+```
+```powershell
+createdb emergency_sim; psql -d emergency_sim -f gowthami-implementation\backend\app\db\schema.sql
+```
+```powershell
+cd gowthami-implementation\backend; $env:RYAN_REPO = "..\..\..\ryan-engine-980e6d6"; ..\.venv\Scripts\python -m app.db.seed; ..\.venv\Scripts\python scripts\persist_experiments.py --seeds 8 --rates 6 25 --hours 8
+```
+
+The last command reruns the full 32-run experiment (8 seeds × 2 rates × 2 strategies, 8 simulated hours each) and takes several hours; use `--seeds 1 --hours 2` for a quick check.
+
+### Not in the repository
+
+- **Road graph cache** (`maps-cache/`, about 238 MB, plus a 38 MB ALT index). Put it next to the implementation
+  folders as `maps-cache/city/cache/graph.graphml`. Without it, Ryan's loader downloads the Bengaluru graph from
+  OpenStreetMap (Overpass API, `osmnx==2.1.2`) on the first real-engine run, for example
+  `gowthami-implementation\backend\scripts\run_real_engine.py`. That takes several minutes and needs network
+  access. The tests skip instead of downloading.
+- **OpenCity signal-timing PDFs**: licence not confirmed. Source:
+  https://data.opencity.in/dataset/bengaluru-city-traffic-signal-data (see `macario-implementation/data/raw/README.md`).
+- **The 67 MB development ETA model** (`gowthami-implementation/backend/models/eta.joblib`): regenerate with
+  `python -m app.ml.train_eta` in `gowthami-implementation/backend`. The city-wide models are included.
+- Secrets: `.env` files and `DATABASE_URL` are never committed; only `.env.example` files with placeholders.
+
+### Data licences and image credits
+
+- **Road network, facilities and signals:** © OpenStreetMap contributors, Open Database License (ODbL) 1.0,
+  https://www.openstreetmap.org/copyright. This covers the cached graph and the derived files, such as
+  `macario-implementation/frontend/public/data/city-roads.geojson` and `macario-implementation/data/facilities_osm.geojson`.
+- **Earth textures:** NASA Earth Observatory Blue Marble and Black Marble.
+- **Bengaluru satellite texture:** Sentinel-2 cloudless – s2maps.eu by EOX IT Services GmbH (contains modified
+  Copernicus Sentinel data).
+- **Photos and video (Wikimedia Commons), resized and converted to WebP/WebM:**
+  - "Aerial view of Bangalore Palace and Palace Grounds (2)", Vinu Thomas, CC BY-SA 2.0.
+  - "Vidhana Soudha in night 3", Gpkp, CC BY-SA 4.0.
+  - "Timelapse of I-285 and SR 400 interchange construction in Georgia USA", Georgia DOT, CC BY 3.0.
+- **Fonts:** Inter Tight and Geist Mono, both SIL Open Font License, self-hosted via `@fontsource`.

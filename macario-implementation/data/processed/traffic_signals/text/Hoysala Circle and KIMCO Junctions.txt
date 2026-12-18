@@ -1,0 +1,70 @@
+HOYSALA CIRCLE KENGERI UPANAGAR JUNCTION, BYATARAYANAPURA POLICE STATION - FIXED
+
+                                                                        TIMINGS DATA                                                                                                                                                                                      CYCLE
+                                                                                                                                                                                                                                                                           TIME
+                                                                                       PHASE
+                                                                                                                                                                                                                                                                          140
+                        ROAD FROM                            1          2       3                                                                                             4                  5                                                                        115
+                                                                                                                                                                                                                                                                          140
+                        A      KENGERI                      RL S                L                                                                                                                                                                                         095
+
+                        B      ULLAL                                RL S                                                                                                      L      EXCLUSIVE
+                                                                                                                                                                                        PEDESTRIAN
+DATA
+
+                        C      VISWESHWARAIAH                           L   RL S
+
+                               LAYOUT
+
+                        D      MYSORE RD                     L                                                                                                            RL S
+
+                        08:00                   11:00        60         45      15                                                                                            10     10
+
+TIMINGS 11:00                                   17:00        40         40      15                                                                                            10     10
+
+                        17:00                   20:00        60         45      15                                                                                            10     10
+
+SUNDAY 08:00                                    20:00        30         30      15                                                                                            10     10
+
+                                                FROM ULLAL
+
+                     C                                            B                                                                                                       KSRTC DEPOT                                                                                   C
+                                                                                                                                                                                                                                                           FROM
+         FROM                                                                                                     FROM MYSORE RD                                                                                                                                                                                                A
+VISWESHWARIAH                                                                                          D                                                                                                                                                      VIJAYNAGAR                                                      FROM MARKET
+
+      LAYOUT                                                                                                                                                FROM MYSORE
+                                                                                                                                                                       B
+
+                                             A
+
+                               FROM KENGERI
+
+                                                                    TIMINGS DATA
+
+                                                                                PHASE                                                                                                                CYCLE
+                                                                                                                                                                                                      TIME
+                               ROAD FROM                            1       2                                                                                             3
+                                                                                                                                                                                     4
+
+                                             A  MARKET           R      S       S                                                                                                 EXCLUSIVE
+                                                                                                                                                                                     PEDESTRIAN
+                        DATA                 B  MYSORE                      LS                                                                                            L
+
+                                          C     VIJAYANAGAR         L                                                                                                     RL
+
+                                       07:00         08:00          55      35                                                                                            25      5                                                                                       120
+                                       08:00         11:00
+                        TIMINGS 11:00                16:00          85      45                                                                                            35      5                                                                                       170
+                                       16:00         21:00
+                                       21:00         23:00          55      35                                                                                            25      5                                                                                       120
+                        SUNDAY 07:00                 23:00
+                                                                    85      45                                                                                            35      5                                                                                       170
+
+                                                                    55      35                                                                                            25      5                                                                                       120
+
+                                                                    55      35                                                                                            25      5                                                                                       120
+
+                        KIMCO JUNCTION (MYSORE ROAD), BYATARAYANAPURA POLICE STATION - VAC
+                                                                                     38
+

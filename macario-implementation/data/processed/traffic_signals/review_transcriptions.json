@@ -1,0 +1,3871 @@
+{
+ "description": "Timing tables read visually from the 21 OpenCity PDFs whose text layer the parser could not use (status needs_review: every parsed row failed the sum check, because the text layer drops or reorders cells). Each page was rendered with pdftoppm and read by one reviewer (the project assistant); no second reader has checked it. Not OCR. Each timed row is checked against the printed cycle: greens + exclusive pedestrian = cycle ('ok'), or equal once the printed amber note is added per vehicle phase ('ok_with_stated_amber'). Rows that still disagree are kept as printed and marked 'mismatch'. 'unspecified' day type means the table gives no day.",
+ "transcribed_on": "2026-12-14",
+ "source": "OpenCity Bengaluru traffic signal timing PDFs (data/raw/opencity_signal_pdfs)",
+ "pdf_count": 21,
+ "junction_tables": 42,
+ "row_check_counts": {
+  "timed_rows": 223,
+  "ok": 199,
+  "ok_with_stated_amber": 20,
+  "mismatch": 4
+ },
+ "documents": [
+  {
+   "file": "14th Cross Peenya and Bagalgunte Junctions.pdf",
+   "page": 1,
+   "junction_name": "14th Cross Peenya Junction",
+   "inventory_junction": "14th Cross Peenya",
+   "police_area": "Peenya Police Station",
+   "control_mode": "FIXED",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "11:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      50,
+      50,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 140,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "11:00",
+     "time_to": "16:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      50,
+      55,
+      35
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 150,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "16:00",
+     "time_to": "22:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      50,
+      50,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 140,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": ""
+  },
+  {
+   "file": "14th Cross Peenya and Bagalgunte Junctions.pdf",
+   "page": 1,
+   "junction_name": "Bagalgunte Junction",
+   "inventory_junction": "Bagalgunte",
+   "police_area": "Peenya Police Station",
+   "control_mode": "FIXED",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "08:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      30,
+      30,
+      20,
+      20
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 110,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "08:00",
+     "time_to": "11:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      50,
+      50,
+      30,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 170,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "11:00",
+     "time_to": "16:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      35,
+      35,
+      20,
+      20
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 120,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "16:00",
+     "time_to": "20:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      50,
+      50,
+      30,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 170,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "20:30",
+     "time_to": "22:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      30,
+      30,
+      20,
+      20
+     ],
+     "exclusive_pedestrian_s": 6,
+     "cycle_s": 106,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "20:30",
+     "time_to": "22:00",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      30,
+      30,
+      20,
+      20
+     ],
+     "exclusive_pedestrian_s": 8,
+     "cycle_s": 108,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": ""
+  },
+  {
+   "file": "Adigas and Anjeneya Temple Junctions.pdf",
+   "page": 1,
+   "junction_name": "Adigas Junction (Ulsoor Rd - Dickenson Rd)",
+   "inventory_junction": "Adigas",
+   "police_area": "Ulsoor Police Station",
+   "control_mode": "SYNC",
+   "amber_s_per_phase": 4,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "08:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      25,
+      60,
+      15
+     ],
+     "exclusive_pedestrian_s": 8,
+     "cycle_s": 120,
+     "sum_check": "ok_with_stated_amber"
+    },
+    {
+     "time_from": "08:30",
+     "time_to": "12:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      40,
+      80,
+      20
+     ],
+     "exclusive_pedestrian_s": 8,
+     "cycle_s": 160,
+     "sum_check": "ok_with_stated_amber"
+    },
+    {
+     "time_from": "12:00",
+     "time_to": "15:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      25,
+      60,
+      15
+     ],
+     "exclusive_pedestrian_s": 8,
+     "cycle_s": 120,
+     "sum_check": "ok_with_stated_amber"
+    },
+    {
+     "time_from": "15:30",
+     "time_to": "21:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      40,
+      80,
+      20
+     ],
+     "exclusive_pedestrian_s": 8,
+     "cycle_s": 160,
+     "sum_check": "ok_with_stated_amber"
+    },
+    {
+     "time_from": "21:00",
+     "time_to": "23:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      25,
+      60,
+      15
+     ],
+     "exclusive_pedestrian_s": 8,
+     "cycle_s": 120,
+     "sum_check": "ok_with_stated_amber"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": "Printed note: amber is 4 s for all phases and offset is 25 s. Greens + pedestrian are 12 s short of the cycle, which equals 3 vehicle phases x 4 s amber."
+  },
+  {
+   "file": "Adigas and Anjeneya Temple Junctions.pdf",
+   "page": 1,
+   "junction_name": "Anjeneya Temple Junction",
+   "inventory_junction": "Anjeneya Temple",
+   "police_area": "Ulsoor Police Station",
+   "control_mode": "FIXED",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "08:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      80,
+      30
+     ],
+     "exclusive_pedestrian_s": 5,
+     "cycle_s": 115,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "08:00",
+     "time_to": "12:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      90,
+      40
+     ],
+     "exclusive_pedestrian_s": 5,
+     "cycle_s": 135,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "12:00",
+     "time_to": "16:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      80,
+      30
+     ],
+     "exclusive_pedestrian_s": 5,
+     "cycle_s": 115,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "16:00",
+     "time_to": "20:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      90,
+      40
+     ],
+     "exclusive_pedestrian_s": 5,
+     "cycle_s": 135,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "20:00",
+     "time_to": "23:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      60,
+      25
+     ],
+     "exclusive_pedestrian_s": 5,
+     "cycle_s": 90,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "07:00",
+     "time_to": "22:00",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      60,
+      25
+     ],
+     "exclusive_pedestrian_s": 5,
+     "cycle_s": 90,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": ""
+  },
+  {
+   "file": "Elite and K G Junctions.pdf",
+   "page": 1,
+   "junction_name": "Elite Junction",
+   "inventory_junction": "Elite",
+   "police_area": "Uppar Peth Police Station",
+   "control_mode": "SYNC",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "09:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      60,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 100,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "09:00",
+     "time_to": "16:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      75,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 115,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "16:00",
+     "time_to": "23:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      80,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 120,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": ""
+  },
+  {
+   "file": "Elite and K G Junctions.pdf",
+   "page": 1,
+   "junction_name": "K.G. Junction",
+   "inventory_junction": "K G",
+   "police_area": "Uppar Peth Police Station",
+   "control_mode": "SYNC",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "09:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      60,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 100,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "09:00",
+     "time_to": "16:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      75,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 115,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "16:00",
+     "time_to": "23:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      80,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 120,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": ""
+  },
+  {
+   "file": "Hudson Circle and N R Square Junctions.pdf",
+   "page": 1,
+   "junction_name": "Hudson Circle Junction",
+   "inventory_junction": "Hudson Circle",
+   "police_area": "Ulsoor Gate Police Station",
+   "control_mode": "SYNC",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "09:00",
+     "day_type": "weekdays",
+     "mode": "timed",
+     "green_s": [
+      45,
+      18,
+      87
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 150,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "07:00",
+     "time_to": "09:00",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      35,
+      13,
+      72
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 120,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "09:00",
+     "time_to": "12:00",
+     "day_type": "weekdays",
+     "mode": "timed",
+     "green_s": [
+      70,
+      18,
+      112
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 200,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "09:00",
+     "time_to": "12:00",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      50,
+      13,
+      92
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 155,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "12:00",
+     "time_to": "16:00",
+     "day_type": "weekdays",
+     "mode": "timed",
+     "green_s": [
+      45,
+      18,
+      87
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 150,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "12:00",
+     "time_to": "16:00",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      35,
+      13,
+      72
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 120,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "16:00",
+     "time_to": "20:00",
+     "day_type": "weekdays",
+     "mode": "timed",
+     "green_s": [
+      109,
+      18,
+      73
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 200,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "16:00",
+     "time_to": "20:00",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      89,
+      13,
+      53
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 155,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "20:00",
+     "time_to": "23:00",
+     "day_type": "weekdays",
+     "mode": "timed",
+     "green_s": [
+      45,
+      18,
+      87
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 150,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "20:00",
+     "time_to": "23:00",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      35,
+      13,
+      72
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 120,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": "Table prints weekday values with Sunday values in brackets. No exclusive pedestrian column."
+  },
+  {
+   "file": "Hudson Circle and N R Square Junctions.pdf",
+   "page": 1,
+   "junction_name": "N.R. Square Junction",
+   "inventory_junction": "N R Square",
+   "police_area": "Ulsoor Gate Police Station",
+   "control_mode": "SYNC",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "low",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "09:00",
+     "day_type": "weekdays",
+     "mode": "timed",
+     "green_s": [
+      86,
+      64
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 150,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "07:00",
+     "time_to": "09:00",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      71,
+      49
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 120,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "09:00",
+     "time_to": "12:00",
+     "day_type": "weekdays",
+     "mode": "timed",
+     "green_s": [
+      126,
+      74
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 200,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "09:00",
+     "time_to": "12:00",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      96,
+      59
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 155,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "12:00",
+     "time_to": "16:00",
+     "day_type": "weekdays",
+     "mode": "timed",
+     "green_s": [
+      86,
+      64
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 150,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "12:00",
+     "time_to": "16:00",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      71,
+      49
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 120,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "16:00",
+     "time_to": "20:00",
+     "day_type": "weekdays",
+     "mode": "timed",
+     "green_s": [
+      126,
+      74
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 200,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "16:00",
+     "time_to": "20:00",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      96,
+      59
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 120,
+     "sum_check": "mismatch"
+    },
+    {
+     "time_from": "20:00",
+     "time_to": "23:00",
+     "day_type": "weekdays",
+     "mode": "timed",
+     "green_s": [
+      86,
+      64
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 150,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "20:00",
+     "time_to": "23:00",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      71,
+      49
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 120,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": "Weekday values with Sunday in brackets. The 16:00-20:00 Sunday cycle is printed as 120 while its phases add to 155; kept as printed and flagged."
+  },
+  {
+   "file": "Hulimavu and J D Mara Junctions.pdf",
+   "page": 1,
+   "junction_name": "Hulimavu Junction",
+   "inventory_junction": "Hulimavu",
+   "police_area": "Mico Layout Police Station",
+   "control_mode": "FIXED",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "08:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      15,
+      15,
+      35
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 75,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "08:00",
+     "time_to": "10:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      25,
+      15,
+      65
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 115,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "10:00",
+     "time_to": "17:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      15,
+      15,
+      45
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 85,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "17:30",
+     "time_to": "20:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      25,
+      15,
+      70
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 120,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "20:30",
+     "time_to": "22:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      15,
+      15,
+      40
+     ],
+     "exclusive_pedestrian_s": 5,
+     "cycle_s": 75,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "07:00",
+     "time_to": "22:00",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      15,
+      15,
+      35
+     ],
+     "exclusive_pedestrian_s": 7,
+     "cycle_s": 72,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": ""
+  },
+  {
+   "file": "Hulimavu and J D Mara Junctions.pdf",
+   "page": 1,
+   "junction_name": "J.D. Mara Junction",
+   "inventory_junction": "J D Mara",
+   "police_area": "Mico Layout Police Station",
+   "control_mode": "FIXED",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "08:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      20,
+      45,
+      25
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 100,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "08:00",
+     "time_to": "10:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      35,
+      95,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 170,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "10:30",
+     "time_to": "17:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      20,
+      45,
+      25
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 100,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "17:00",
+     "time_to": "21:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      35,
+      95,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 170,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "21:30",
+     "time_to": "23:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      20,
+      45,
+      25
+     ],
+     "exclusive_pedestrian_s": 5,
+     "cycle_s": 95,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "07:00",
+     "time_to": "22:30",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      20,
+      45,
+      25
+     ],
+     "exclusive_pedestrian_s": 7,
+     "cycle_s": 97,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": ""
+  },
+  {
+   "file": "Kalyan Nagar ORR and Kammanahalli Junctions.pdf",
+   "page": 1,
+   "junction_name": "Kalyan Nagar ORR Junction",
+   "inventory_junction": "Kalyan Nagar ORR",
+   "police_area": "Banasavadi Police Station",
+   "control_mode": "FIXED",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "08:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      30,
+      30,
+      30,
+      30,
+      25
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 155,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "08:30",
+     "time_to": "20:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      40,
+      30,
+      40,
+      30,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 180,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "20:30",
+     "time_to": "23:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      30,
+      30,
+      30,
+      23,
+      23
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 146,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "07:30",
+     "time_to": "22:30",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      30,
+      30,
+      30,
+      23,
+      23
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 146,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": ""
+  },
+  {
+   "file": "Kalyan Nagar ORR and Kammanahalli Junctions.pdf",
+   "page": 1,
+   "junction_name": "Kammanahalli Junction",
+   "inventory_junction": "Kammanahalli",
+   "police_area": "Banasavadi Police Station",
+   "control_mode": "FIXED",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "08:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      40,
+      25,
+      40,
+      25,
+      25
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 165,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "08:30",
+     "time_to": "20:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      50,
+      25,
+      45,
+      30,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 190,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "20:30",
+     "time_to": "23:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      40,
+      25,
+      40,
+      25,
+      25
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 165,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "07:30",
+     "time_to": "22:30",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      40,
+      25,
+      40,
+      25,
+      25
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 165,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": ""
+  },
+  {
+   "file": "Kamakya Nursing Home and Katriguppe Junctions.pdf",
+   "page": 1,
+   "junction_name": "Kamakya Junction",
+   "inventory_junction": "Kamakya Nursing Home",
+   "police_area": "Banashankari Police Station",
+   "control_mode": "VAC",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "08:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      60,
+      20,
+      20
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 110,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "08:00",
+     "time_to": "22:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      70,
+      30,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 140,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "22:00",
+     "time_to": "23:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      60,
+      20,
+      20
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 110,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "07:30",
+     "time_to": "22:30",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      60,
+      20,
+      20
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 110,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": "Printed heading is 'Kamakya Junction'; the file name says Kamakya Nursing Home."
+  },
+  {
+   "file": "Kamakya Nursing Home and Katriguppe Junctions.pdf",
+   "page": 1,
+   "junction_name": "Katriguppe Junction",
+   "inventory_junction": "Katriguppe",
+   "police_area": "Banashankari Police Station",
+   "control_mode": "FIXED",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "08:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      50,
+      40,
+      15,
+      25
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 140,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "08:00",
+     "time_to": "11:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      75,
+      50,
+      25,
+      40
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 200,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "11:00",
+     "time_to": "17:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      50,
+      40,
+      15,
+      25
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 140,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "17:00",
+     "time_to": "21:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      75,
+      45,
+      25,
+      50
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 205,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "21:00",
+     "time_to": "23:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      50,
+      40,
+      15,
+      25
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 140,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "07:30",
+     "time_to": "22:30",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      50,
+      40,
+      15,
+      25
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 140,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": ""
+  },
+  {
+   "file": "Kankapura and Konanakunte Junctions.pdf",
+   "page": 1,
+   "junction_name": "Kanakapura - Ring Road Junction",
+   "inventory_junction": "Kankapura",
+   "police_area": "K.S. Layout Police Station",
+   "control_mode": "FIXED",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "08:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      20,
+      30,
+      40,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 130,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "08:30",
+     "time_to": "11:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      30,
+      35,
+      65,
+      45
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 185,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "11:30",
+     "time_to": "16:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      25,
+      35,
+      35,
+      50
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 155,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "16:00",
+     "time_to": "20:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      30,
+      45,
+      45,
+      65
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 195,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "20:30",
+     "time_to": "22:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      20,
+      30,
+      30,
+      45
+     ],
+     "exclusive_pedestrian_s": 0,
+     "cycle_s": 125,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": "The 20:30-22:30 row prints 00 s for the pedestrian phase."
+  },
+  {
+   "file": "Kankapura and Konanakunte Junctions.pdf",
+   "page": 1,
+   "junction_name": "Konanakunte Junction (Kanakapura Road)",
+   "inventory_junction": "Konanakunte",
+   "police_area": "K.S. Layout Police Station",
+   "control_mode": "FIXED",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "11:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      20,
+      40,
+      50,
+      10
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 130,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "11:00",
+     "time_to": "16:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      20,
+      30,
+      40,
+      10
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 110,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "16:00",
+     "time_to": "23:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      20,
+      35,
+      45,
+      10
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 120,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "07:00",
+     "time_to": "22:30",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      20,
+      30,
+      40,
+      10
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 110,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": ""
+  },
+  {
+   "file": "KHB and Marenahalli Junctions.pdf",
+   "page": 1,
+   "junction_name": "KHB Junction",
+   "inventory_junction": "KHB",
+   "police_area": "Vijaya Nagar Police Station",
+   "control_mode": "VAC",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "08:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      30,
+      30,
+      30
+     ],
+     "exclusive_pedestrian_s": 15,
+     "cycle_s": 105,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "08:00",
+     "time_to": "11:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      45,
+      45,
+      45
+     ],
+     "exclusive_pedestrian_s": 15,
+     "cycle_s": 150,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "11:00",
+     "time_to": "16:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      30,
+      30,
+      25
+     ],
+     "exclusive_pedestrian_s": 15,
+     "cycle_s": 100,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "16:00",
+     "time_to": "21:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      45,
+      45,
+      45
+     ],
+     "exclusive_pedestrian_s": 15,
+     "cycle_s": 150,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "21:00",
+     "time_to": "23:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      20,
+      20,
+      20
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 70,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": ""
+  },
+  {
+   "file": "KHB and Marenahalli Junctions.pdf",
+   "page": 1,
+   "junction_name": "Marenahalli Junction (Vijayanagar)",
+   "inventory_junction": "Marenahalli",
+   "police_area": "Vijaya Nagar Police Station",
+   "control_mode": "VAC",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "08:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      20,
+      50,
+      20,
+      20
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 120,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "08:00",
+     "time_to": "12:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      20,
+      75,
+      30,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 165,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "12:00",
+     "time_to": "16:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      20,
+      60,
+      20,
+      20
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 130,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "16:00",
+     "time_to": "21:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      20,
+      75,
+      30,
+      35
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 170,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "21:00",
+     "time_to": "22:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      15,
+      40,
+      20,
+      35
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 120,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": ""
+  },
+  {
+   "file": "Malleshwaram 18th Cross Circle and Malleshwara.pdf",
+   "page": 1,
+   "junction_name": "Malleshwaram 18th Cross Junction (Sampige Road)",
+   "inventory_junction": "Malleshwaram 18th Cross Circle",
+   "police_area": "Malleshwaram Police Station",
+   "control_mode": "VAC",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "08:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      70,
+      35
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 115,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "08:00",
+     "time_to": "11:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      70,
+      40
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 120,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "11:00",
+     "time_to": "16:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      65,
+      30
+     ],
+     "exclusive_pedestrian_s": 7,
+     "cycle_s": 102,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "16:00",
+     "time_to": "21:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      70,
+      40
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 120,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "21:00",
+     "time_to": "23:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      60,
+      28
+     ],
+     "exclusive_pedestrian_s": 7,
+     "cycle_s": 95,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "07:30",
+     "time_to": "22:30",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      70,
+      35
+     ],
+     "exclusive_pedestrian_s": 7,
+     "cycle_s": 112,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": ""
+  },
+  {
+   "file": "Malleshwaram 18th Cross Circle and Malleshwara.pdf",
+   "page": 1,
+   "junction_name": "Malleshwaram 8th Main, 18th Cross Junction",
+   "inventory_junction": "Malleshwara",
+   "police_area": "Malleshwaram Police Station",
+   "control_mode": "FIXED",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "08:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      10,
+      25,
+      25
+     ],
+     "exclusive_pedestrian_s": 7,
+     "cycle_s": 67,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "08:00",
+     "time_to": "11:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      15,
+      30,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 85,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "11:00",
+     "time_to": "17:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      10,
+      25,
+      25
+     ],
+     "exclusive_pedestrian_s": 7,
+     "cycle_s": 67,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "17:00",
+     "time_to": "20:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      15,
+      30,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 85,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "20:00",
+     "time_to": "22:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      10,
+      25,
+      20
+     ],
+     "exclusive_pedestrian_s": 6,
+     "cycle_s": 61,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": "The file name is cut off ('Malleshwara'); the printed heading names this junction."
+  },
+  {
+   "file": "Modi Bridge and Navrang Junctions.pdf",
+   "page": 1,
+   "junction_name": "Modi Bridge Junction",
+   "inventory_junction": "Modi Bridge",
+   "police_area": "Malleshwaram Police Station",
+   "control_mode": "SYNC",
+   "amber_s_per_phase": 3,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "06:30",
+     "time_to": "08:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      22,
+      52,
+      17,
+      27
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 140,
+     "sum_check": "ok_with_stated_amber"
+    },
+    {
+     "time_from": "08:30",
+     "time_to": "11:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      32,
+      67,
+      22,
+      37
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 180,
+     "sum_check": "ok_with_stated_amber"
+    },
+    {
+     "time_from": "11:00",
+     "time_to": "16:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      22,
+      52,
+      17,
+      27
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 140,
+     "sum_check": "ok_with_stated_amber"
+    },
+    {
+     "time_from": "16:00",
+     "time_to": "21:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      32,
+      67,
+      22,
+      37
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 180,
+     "sum_check": "ok_with_stated_amber"
+    },
+    {
+     "time_from": "21:00",
+     "time_to": "23:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      22,
+      52,
+      17,
+      27
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 140,
+     "sum_check": "ok_with_stated_amber"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": "Printed note: amber = 3 s for all phases. Greens + pedestrian are 12 s short of the cycle = 4 vehicle phases x 3 s."
+  },
+  {
+   "file": "Modi Bridge and Navrang Junctions.pdf",
+   "page": 1,
+   "junction_name": "Navrang Theatre Junction",
+   "inventory_junction": "Navrang",
+   "police_area": "Malleshwaram Police Station",
+   "control_mode": "VAC",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "06:30",
+     "time_to": "08:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      43,
+      43,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 126,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "08:30",
+     "time_to": "11:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      60,
+      60,
+      45
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 175,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "11:00",
+     "time_to": "16:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      43,
+      43,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 126,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "16:00",
+     "time_to": "21:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      60,
+      60,
+      45
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 175,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "21:00",
+     "time_to": "23:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      43,
+      43,
+      30
+     ],
+     "exclusive_pedestrian_s": 5,
+     "cycle_s": 121,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": ""
+  },
+  {
+   "file": "Mother Theresa and Nanjappa Circle Junctions.pdf",
+   "page": 1,
+   "junction_name": "Mother Theresa Junction",
+   "inventory_junction": "Mother Theresa",
+   "police_area": "Ashok Nagar Police Station",
+   "control_mode": "FIXED",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "21:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      70,
+      40
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 120,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "21:00",
+     "time_to": "23:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      40,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 80,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": ""
+  },
+  {
+   "file": "Mother Theresa and Nanjappa Circle Junctions.pdf",
+   "page": 1,
+   "junction_name": "Nanjappa Circle Junction",
+   "inventory_junction": "Nanjappa Circle",
+   "police_area": "Ashok Nagar Police Station",
+   "control_mode": "FIXED",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "09:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      35,
+      25,
+      25
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 95,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "09:00",
+     "time_to": "12:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      45,
+      30,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 115,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "12:00",
+     "time_to": "14:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      35,
+      25,
+      25
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 95,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "14:00",
+     "time_to": "20:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      45,
+      30,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 115,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "20:00",
+     "time_to": "22:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      30,
+      20,
+      25
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 85,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "07:30",
+     "time_to": "22:00",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      30,
+      20,
+      25
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 85,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": ""
+  },
+  {
+   "file": "Navarang and Rajajinagar Junctions.pdf",
+   "page": 1,
+   "junction_name": "Navarang Bar Junction (Dr. Rajkumar Rd & Bridge Stone)",
+   "inventory_junction": "Navarang",
+   "police_area": "Rajajinagar Police Station",
+   "control_mode": "FIXED",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "low",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "08:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      20,
+      30,
+      10,
+      10
+     ],
+     "exclusive_pedestrian_s": 8,
+     "cycle_s": 78,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "08:00",
+     "time_to": "11:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      25,
+      45,
+      15,
+      15
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 110,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "11:00",
+     "time_to": "17:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      20,
+      30,
+      10,
+      10
+     ],
+     "exclusive_pedestrian_s": 7,
+     "cycle_s": 77,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "17:00",
+     "time_to": "22:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      25,
+      45,
+      15,
+      15
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 110,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "22:00",
+     "time_to": "23:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      20,
+      30,
+      10,
+      10
+     ],
+     "exclusive_pedestrian_s": 5,
+     "cycle_s": 75,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "07:30",
+     "time_to": "22:30",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      20,
+      30,
+      10,
+      10
+     ],
+     "exclusive_pedestrian_s": 6,
+     "cycle_s": 74,
+     "sum_check": "mismatch"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": "The Sunday row adds to 76 against a printed 074 (re-read at 220 dpi); kept as printed and flagged."
+  },
+  {
+   "file": "Navarang and Rajajinagar Junctions.pdf",
+   "page": 1,
+   "junction_name": "Rajajinagar Entrance Junction",
+   "inventory_junction": "Rajajinagar",
+   "police_area": "Rajajinagar Police Station",
+   "control_mode": "VAC",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "09:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      20,
+      25,
+      20
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 65,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "09:00",
+     "time_to": "12:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      25,
+      30,
+      30
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 85,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "12:00",
+     "time_to": "16:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      25,
+      20,
+      25
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 70,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "16:00",
+     "time_to": "21:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      25,
+      35,
+      25
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 85,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "21:00",
+     "time_to": "22:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      20,
+      20,
+      20
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 60,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": "No exclusive pedestrian column."
+  },
+  {
+   "file": "R V Teachers College and Vani Vilas Roads Shan.pdf",
+   "page": 1,
+   "junction_name": "R.V. Teacher College Junction",
+   "inventory_junction": "R V Teachers College",
+   "police_area": "Basavanagudi Police Station",
+   "control_mode": "VAC",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "09:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      40,
+      25,
+      30,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 135,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "09:00",
+     "time_to": "11:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      80,
+      30,
+      35,
+      40
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 195,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "11:00",
+     "time_to": "16:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      40,
+      20,
+      20,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 120,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "16:00",
+     "time_to": "20:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      75,
+      20,
+      35,
+      40
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 180,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "20:00",
+     "time_to": "21:45",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      40,
+      20,
+      20,
+      20
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 110,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "07:30",
+     "time_to": "21:45",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      40,
+      20,
+      20,
+      20
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 110,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": ""
+  },
+  {
+   "file": "R V Teachers College and Vani Vilas Roads Shan.pdf",
+   "page": 1,
+   "junction_name": "Vani Vilas Road & Shankarmutt Road Junction",
+   "inventory_junction": "Vani Vilas Roads Shan",
+   "police_area": "Basavanagudi Police Station",
+   "control_mode": "VAC",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "08:45",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      20,
+      25,
+      15,
+      25
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 95,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "08:45",
+     "time_to": "11:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      25,
+      55,
+      20,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 140,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "11:30",
+     "time_to": "17:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      20,
+      40,
+      15,
+      25
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 110,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "17:00",
+     "time_to": "21:45",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      40,
+      50,
+      15,
+      40
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 155,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "07:30",
+     "time_to": "21:30",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      20,
+      40,
+      15,
+      25
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 110,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": ""
+  },
+  {
+   "file": "Rajajinagar 1st Block and Rajajinagar 19th Mai.pdf",
+   "page": 1,
+   "junction_name": "Rajajinagar 1st Block Junction",
+   "inventory_junction": "Rajajinagar 1st Block",
+   "police_area": "Malleshwaram Police Station",
+   "control_mode": "VAC",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "08:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      35,
+      35,
+      20,
+      45
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 145,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "08:00",
+     "time_to": "11:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      50,
+      50,
+      35,
+      60
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 205,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "11:00",
+     "time_to": "16:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      35,
+      35,
+      20,
+      45
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 145,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "16:30",
+     "time_to": "21:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      50,
+      50,
+      35,
+      60
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 205,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "21:00",
+     "time_to": "23:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      35,
+      35,
+      20,
+      45
+     ],
+     "exclusive_pedestrian_s": 5,
+     "cycle_s": 140,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "07:30",
+     "time_to": "22:30",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      50,
+      50,
+      35,
+      60
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 205,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": ""
+  },
+  {
+   "file": "Rajajinagar 1st Block and Rajajinagar 19th Mai.pdf",
+   "page": 1,
+   "junction_name": "Rajajinagar 19th Main Junction",
+   "inventory_junction": "Rajajinagar 19th Mai",
+   "police_area": "Malleshwaram Police Station",
+   "control_mode": "SYNC",
+   "amber_s_per_phase": 3,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "06:30",
+     "time_to": "08:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      22,
+      52,
+      30,
+      24
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 140,
+     "sum_check": "ok_with_stated_amber"
+    },
+    {
+     "time_from": "08:30",
+     "time_to": "11:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      33,
+      71,
+      35,
+      29
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 180,
+     "sum_check": "ok_with_stated_amber"
+    },
+    {
+     "time_from": "11:00",
+     "time_to": "16:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      22,
+      52,
+      30,
+      24
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 140,
+     "sum_check": "ok_with_stated_amber"
+    },
+    {
+     "time_from": "16:00",
+     "time_to": "21:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      33,
+      71,
+      35,
+      29
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 180,
+     "sum_check": "ok_with_stated_amber"
+    },
+    {
+     "time_from": "21:00",
+     "time_to": "23:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      22,
+      52,
+      30,
+      24
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 140,
+     "sum_check": "ok_with_stated_amber"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": "Printed note: amber = 3 s for all phases. Greens are 12 s short of the cycle = 4 phases x 3 s. No exclusive pedestrian column."
+  },
+  {
+   "file": "Shivaji Talkies and Town Hall Junctions.pdf",
+   "page": 1,
+   "junction_name": "Shivaji Talkies Junction",
+   "inventory_junction": "Shivaji Talkies",
+   "police_area": "Ulsoor Gate Police Station",
+   "control_mode": "SYNC",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "low",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "09:00",
+     "day_type": "weekdays",
+     "mode": "timed",
+     "green_s": [
+      86,
+      46,
+      18
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 150,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "07:00",
+     "time_to": "09:00",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      73,
+      34,
+      13
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 120,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "09:00",
+     "time_to": "12:00",
+     "day_type": "weekdays",
+     "mode": "timed",
+     "green_s": [
+      113,
+      66,
+      21
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 200,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "09:00",
+     "time_to": "12:00",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      93,
+      46,
+      18
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 155,
+     "sum_check": "mismatch"
+    },
+    {
+     "time_from": "12:00",
+     "time_to": "16:00",
+     "day_type": "weekdays",
+     "mode": "timed",
+     "green_s": [
+      86,
+      46,
+      18
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 150,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "12:00",
+     "time_to": "16:00",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      73,
+      34,
+      13
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 120,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "16:00",
+     "time_to": "20:00",
+     "day_type": "weekdays",
+     "mode": "timed",
+     "green_s": [
+      113,
+      66,
+      21
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 200,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "16:00",
+     "time_to": "20:00",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      93,
+      46,
+      18
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 155,
+     "sum_check": "mismatch"
+    },
+    {
+     "time_from": "20:00",
+     "time_to": "23:00",
+     "day_type": "weekdays",
+     "mode": "timed",
+     "green_s": [
+      86,
+      46,
+      18
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 150,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "20:00",
+     "time_to": "23:00",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      73,
+      34,
+      13
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 120,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": "Weekday values with Sunday in brackets. Two Sunday rows add to 157 against a printed 155; kept as printed and flagged."
+  },
+  {
+   "file": "Shivaji Talkies and Town Hall Junctions.pdf",
+   "page": 1,
+   "junction_name": "Town Hall Junction",
+   "inventory_junction": "Town Hall",
+   "police_area": "Ulsoor Gate Police Station",
+   "control_mode": "SYNC",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "09:00",
+     "day_type": "weekdays",
+     "mode": "timed",
+     "green_s": [
+      64,
+      86
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 150,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "07:00",
+     "time_to": "09:00",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      49,
+      71
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 120,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "09:00",
+     "time_to": "12:00",
+     "day_type": "weekdays",
+     "mode": "timed",
+     "green_s": [
+      74,
+      126
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 200,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "09:00",
+     "time_to": "12:00",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      54,
+      101
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 155,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "12:00",
+     "time_to": "16:00",
+     "day_type": "weekdays",
+     "mode": "timed",
+     "green_s": [
+      64,
+      86
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 150,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "12:00",
+     "time_to": "16:00",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      49,
+      71
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 120,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "16:00",
+     "time_to": "20:00",
+     "day_type": "weekdays",
+     "mode": "timed",
+     "green_s": [
+      74,
+      126
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 200,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "16:00",
+     "time_to": "20:00",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      54,
+      101
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 155,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "20:00",
+     "time_to": "23:00",
+     "day_type": "weekdays",
+     "mode": "timed",
+     "green_s": [
+      64,
+      86
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 150,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "20:00",
+     "time_to": "23:00",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      49,
+      71
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 120,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": "Weekday values with Sunday in brackets."
+  },
+  {
+   "file": "Sony World and Arbindo Circle Junctions.pdf",
+   "page": 1,
+   "junction_name": "Sony World Junction (Indiranagar 12th Main & 100 Ft. Road)",
+   "inventory_junction": "Sony World",
+   "police_area": "Indiranagar Police Station",
+   "control_mode": "VAC",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "08:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      23,
+      28,
+      13,
+      33,
+      23
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 130,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "08:30",
+     "time_to": "11:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      33,
+      43,
+      18,
+      63,
+      43
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 210,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "11:00",
+     "time_to": "16:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      23,
+      33,
+      13,
+      33,
+      33
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 145,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "16:30",
+     "time_to": "20:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      33,
+      43,
+      18,
+      63,
+      43
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 210,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "20:30",
+     "time_to": "22:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      23,
+      33,
+      13,
+      33,
+      23
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 135,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": ""
+  },
+  {
+   "file": "Sony World and Arbindo Circle Junctions.pdf",
+   "page": 1,
+   "junction_name": "Arbindo Circle Junction",
+   "inventory_junction": "Arbindo Circle",
+   "police_area": "Jayanagar Police Station",
+   "control_mode": "VAC",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "08:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      40,
+      30,
+      55
+     ],
+     "exclusive_pedestrian_s": 7,
+     "cycle_s": 132,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "08:00",
+     "time_to": "11:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      45,
+      35,
+      60
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 150,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "11:00",
+     "time_to": "16:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      40,
+      30,
+      55
+     ],
+     "exclusive_pedestrian_s": 7,
+     "cycle_s": 132,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "16:30",
+     "time_to": "21:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      55,
+      35,
+      60
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 160,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "21:00",
+     "time_to": "23:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      35,
+      30,
+      40
+     ],
+     "exclusive_pedestrian_s": 6,
+     "cycle_s": 111,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "07:00",
+     "time_to": "23:00",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      35,
+      30,
+      40
+     ],
+     "exclusive_pedestrian_s": 8,
+     "cycle_s": 113,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": ""
+  },
+  {
+   "file": "Srinivagilu and UCO Bank Junctions.pdf",
+   "page": 1,
+   "junction_name": "Srinivagilu Junction (Ejipura)",
+   "inventory_junction": "Srinivagilu",
+   "police_area": "Adugodi Traffic Police Station",
+   "control_mode": "FIXED",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "08:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      30,
+      50,
+      30,
+      20,
+      20
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 160,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "08:00",
+     "time_to": "11:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      30,
+      80,
+      30,
+      30,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 210,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "11:00",
+     "time_to": "16:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      30,
+      50,
+      30,
+      20,
+      20
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 160,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "16:00",
+     "time_to": "21:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      30,
+      40,
+      40,
+      30,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 180,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "21:00",
+     "time_to": "23:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      30,
+      30,
+      30,
+      20,
+      20
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 140,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "08:00",
+     "time_to": "22:00",
+     "day_type": "sunday",
+     "mode": "timed",
+     "green_s": [
+      30,
+      50,
+      30,
+      20,
+      20
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 160,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": ""
+  },
+  {
+   "file": "Srinivagilu and UCO Bank Junctions.pdf",
+   "page": 1,
+   "junction_name": "UCO Bank Junction (Forum)",
+   "inventory_junction": "UCO Bank",
+   "police_area": "Adugodi Police Station",
+   "control_mode": "VAC",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "08:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      40,
+      40,
+      40
+     ],
+     "exclusive_pedestrian_s": 25,
+     "cycle_s": 145,
+     "sum_check": "ok",
+     "pedestrian_phases_s": [
+      10,
+      15
+     ]
+    },
+    {
+     "time_from": "08:00",
+     "time_to": "11:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      70,
+      80,
+      70
+     ],
+     "exclusive_pedestrian_s": 30,
+     "cycle_s": 250,
+     "sum_check": "ok",
+     "pedestrian_phases_s": [
+      15,
+      15
+     ]
+    },
+    {
+     "time_from": "11:00",
+     "time_to": "16:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      60,
+      60,
+      60
+     ],
+     "exclusive_pedestrian_s": 30,
+     "cycle_s": 210,
+     "sum_check": "ok",
+     "pedestrian_phases_s": [
+      15,
+      15
+     ]
+    },
+    {
+     "time_from": "16:30",
+     "time_to": "21:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      70,
+      80,
+      70
+     ],
+     "exclusive_pedestrian_s": 40,
+     "cycle_s": 260,
+     "sum_check": "ok",
+     "pedestrian_phases_s": [
+      25,
+      15
+     ]
+    },
+    {
+     "time_from": "21:00",
+     "time_to": "23:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      40,
+      40,
+      35
+     ],
+     "exclusive_pedestrian_s": 25,
+     "cycle_s": 140,
+     "sum_check": "ok",
+     "pedestrian_phases_s": [
+      10,
+      15
+     ]
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": "Two exclusive pedestrian phases (printed phases 3 and 5); vehicle phases are printed phases 1, 2 and 4."
+  },
+  {
+   "file": "Subedhar Chatram Road and B M Shri CMH and 100.pdf",
+   "page": 1,
+   "junction_name": "Subedhar Chatram Road Junction (near Sheshadripuram PS)",
+   "inventory_junction": "Subedhar Chatram Road",
+   "police_area": "High Grounds Police Station",
+   "control_mode": "FIXED",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "08:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      40,
+      35
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 85,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "08:00",
+     "time_to": "12:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      60,
+      50
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 120,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "12:00",
+     "time_to": "16:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      50,
+      45
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 105,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "16:00",
+     "time_to": "21:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      60,
+      65
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 135,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "21:00",
+     "time_to": "23:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      40,
+      50
+     ],
+     "exclusive_pedestrian_s": 5,
+     "cycle_s": 95,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": ""
+  },
+  {
+   "file": "Subedhar Chatram Road and B M Shri CMH and 100.pdf",
+   "page": 1,
+   "junction_name": "B.M. Shri (CMH & 100 Ft. Road) Junction",
+   "inventory_junction": "B M Shri CMH",
+   "police_area": "Indiranagar Police Station",
+   "control_mode": "FIXED",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "08:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      15,
+      15,
+      30,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 100,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "08:30",
+     "time_to": "11:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      20,
+      20,
+      45,
+      45
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 140,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "11:30",
+     "time_to": "16:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      15,
+      15,
+      30,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 100,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "16:30",
+     "time_to": "20:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      20,
+      20,
+      45,
+      45
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 140,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "20:30",
+     "time_to": "23:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      15,
+      15,
+      30,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 100,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": "The inventory also lists '100' from this file name; it is part of 'CMH & 100 Ft. Road', not a separate junction."
+  },
+  {
+   "file": "Trinity Circle and Webbs Circle Junctions.pdf",
+   "page": 1,
+   "junction_name": "Trinity Circle Junction",
+   "inventory_junction": "Trinity Circle",
+   "police_area": "Ulsoor Police Station",
+   "control_mode": "SYNC",
+   "amber_s_per_phase": 4,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "00:00",
+     "time_to": "07:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      20,
+      15,
+      10,
+      15
+     ],
+     "exclusive_pedestrian_s": 5,
+     "cycle_s": 65,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "07:00",
+     "time_to": "11:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      70,
+      45,
+      25,
+      50
+     ],
+     "exclusive_pedestrian_s": 15,
+     "cycle_s": 205,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "11:30",
+     "time_to": "16:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      55,
+      35,
+      20,
+      35
+     ],
+     "exclusive_pedestrian_s": 15,
+     "cycle_s": 160,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "16:30",
+     "time_to": "20:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      70,
+      45,
+      25,
+      55
+     ],
+     "exclusive_pedestrian_s": 15,
+     "cycle_s": 210,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "20:30",
+     "time_to": "22:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      55,
+      35,
+      15,
+      30
+     ],
+     "exclusive_pedestrian_s": 10,
+     "cycle_s": 145,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "22:30",
+     "time_to": "23:59",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      20,
+      15,
+      10,
+      15
+     ],
+     "exclusive_pedestrian_s": 5,
+     "cycle_s": 65,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": "Printed note: amber is 4 s for all phases; here greens + pedestrian already equal the cycle. Small type: re-read at 220 dpi."
+  },
+  {
+   "file": "Trinity Circle and Webbs Circle Junctions.pdf",
+   "page": 1,
+   "junction_name": "Webbs Circle Junction",
+   "inventory_junction": "Webbs Circle",
+   "police_area": "Ulsoor Police Station",
+   "control_mode": "FIXED",
+   "amber_s_per_phase": 4,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "08:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      35,
+      50,
+      15
+     ],
+     "exclusive_pedestrian_s": 8,
+     "cycle_s": 120,
+     "sum_check": "ok_with_stated_amber"
+    },
+    {
+     "time_from": "08:30",
+     "time_to": "12:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      50,
+      65,
+      25
+     ],
+     "exclusive_pedestrian_s": 8,
+     "cycle_s": 160,
+     "sum_check": "ok_with_stated_amber"
+    },
+    {
+     "time_from": "12:00",
+     "time_to": "15:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      35,
+      50,
+      15
+     ],
+     "exclusive_pedestrian_s": 8,
+     "cycle_s": 120,
+     "sum_check": "ok_with_stated_amber"
+    },
+    {
+     "time_from": "15:30",
+     "time_to": "21:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      50,
+      65,
+      25
+     ],
+     "exclusive_pedestrian_s": 8,
+     "cycle_s": 160,
+     "sum_check": "ok_with_stated_amber"
+    },
+    {
+     "time_from": "21:00",
+     "time_to": "23:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      35,
+      50,
+      15
+     ],
+     "exclusive_pedestrian_s": 8,
+     "cycle_s": 120,
+     "sum_check": "ok_with_stated_amber"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": "Printed note: amber is 4 s for all phases and offset is 0 s. Greens + pedestrian are 12 s short of the cycle = 3 vehicle phases x 4 s."
+  },
+  {
+   "file": "Vijipura Cross and Devanahalli Cross Junctions.pdf",
+   "page": 1,
+   "junction_name": "Vijipura Cross - Devanahalli Cross Junction",
+   "inventory_junction": "Vijipura Cross",
+   "police_area": "Devanahalli Police Station",
+   "control_mode": "FIXED",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "07:00",
+     "time_to": "23:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      35,
+      35,
+      25,
+      25
+     ],
+     "exclusive_pedestrian_s": null,
+     "cycle_s": 120,
+     "sum_check": "ok"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": "One junction. The inventory's separate 'Devanahalli Cross' entry comes from the file name and is the same junction."
+  },
+  {
+   "file": "Vijipura Cross and Devanahalli Cross Junctions.pdf",
+   "page": 1,
+   "junction_name": "BHEL Junction",
+   "inventory_junction": null,
+   "police_area": "Electronic City Police Station",
+   "control_mode": "FIXED",
+   "amber_s_per_phase": null,
+   "extraction_method": "single_reviewer_visual_transcription",
+   "extraction_confidence": "medium",
+   "timings": [
+    {
+     "time_from": "08:00",
+     "time_to": "11:30",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      40,
+      20,
+      20
+     ],
+     "exclusive_pedestrian_s": 8,
+     "cycle_s": 88,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "11:30",
+     "time_to": "16:00",
+     "day_type": "unspecified",
+     "mode": "blinking",
+     "green_s": null,
+     "exclusive_pedestrian_s": null,
+     "cycle_s": null,
+     "sum_check": "not_applicable"
+    },
+    {
+     "time_from": "16:00",
+     "time_to": "20:00",
+     "day_type": "unspecified",
+     "mode": "timed",
+     "green_s": [
+      25,
+      30,
+      25
+     ],
+     "exclusive_pedestrian_s": 8,
+     "cycle_s": 88,
+     "sum_check": "ok"
+    },
+    {
+     "time_from": "00:00",
+     "time_to": "24:00",
+     "day_type": "saturday_sunday",
+     "mode": "blinking",
+     "green_s": null,
+     "exclusive_pedestrian_s": null,
+     "cycle_s": null,
+     "sum_check": "not_applicable"
+    }
+   ],
+   "geographic_coordinates": null,
+   "notes": "Second table on the page; not named in the file name, so it has no inventory or geocoding entry."
+  }
+ ]
+}

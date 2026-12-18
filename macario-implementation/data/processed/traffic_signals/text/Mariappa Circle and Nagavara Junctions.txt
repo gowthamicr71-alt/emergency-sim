@@ -1,0 +1,75 @@
+MARIAPPA CIRCLE (CMR CIRCLE) JUNCTION, BANASAVADI POLICE STATION - FIXED
+
+      CMR ROAD X KAMMANAHALLI MAIN RD                                                                TIMINGS DATA                                                                                                    CYCLE
+                                                                                                                                                                                                                       TIME
+                                                                                                                           PHASE
+                                                                                                                                                                                                        5
+               ROAD FROM                                                              1              2             3              4
+
+               A                                                 ORR                  RL S                         L
+
+               B                                                 KAMMANAHALLI                        RL S                         L                                                     EXCLUSIVE
+                                                                                                                                                                                           PEDESTRIAN
+      DATA
+
+               C                                                 BANASWADI                           L       RL S
+
+               D                                                 HENNUR MAIN RD       L                                           RL S
+
+               08:00                                                       11:00      35             35            45             45                                                                 10                 170
+
+      TIMINGS 11:00                                                        17:00                         BLINKING MODE
+
+               17:00                                                       21:00      35             35            45             45                                                                 10                 170
+
+               09:00                                                       11:00      25             25            35             35                                                                 10                 130
+
+      SUNDAY 11:00                                                         17:00                         BLINKING MODE
+
+               17:00                                                       21:00      25             25            35             35                                                                 10                 130
+
+                                                                 FROM ORR  A
+
+                                                                                                                                                                                     CFROM
+                                                                                                                                                                                        THANISANDRA
+                                                                                                                                                SERVICE ROAD
+FROM HENNUR D                                                                         C FROM                                               A                                                                               SERVICE ROAD
+                                                                                                                                  FROM HEBBAL
+  MAIN ROAD                                                                               BANASWADI                                                                                                                                                B
+                                                                                                                                               SERVICE ROAD                                                                                  FROM K.R.PURAM
+                                                              B                                                                                                                                                         SERVICE ROAD
+
+               FROM                                                                                                                                                                     FROM NAGAVARA
+                  KAMMANAHALLI
+
+                                                                                                                                                                                                     D
+
+      HENNUR MAIN RD X ORR                                                                TIMINGS DATA                                                                                                                  CYCLE
+                                                                                                                                                                                                                         TIME
+                                                                                                            PHASE
+                                                                                                                                                                                                                         210
+      ROAD FROM                                                                   1       2              3             4              5                                                                  6               240
+                                                                                                                                                                                                                         220
+      A        HEBBAL                                                         RL S        LS                                          L                                                                                  250
+                                                                                                                                                                                                                         220
+      B        K.R.PURAM                                                                  L SRL S                      L                                                                                 EXCLUSIVE       220
+                                                                                                                                                                                                            PEDESTRIAN
+DATA  C        THANISANDRA                                                                               L                        RL S
+
+      D        NAGAVARA                                                           L                                RL S
+
+      07:00                                                      08:00            70                     70            30             30                                                                 10
+
+      08:00                                                      12:00            50      50             70            30             30                                                                 10
+
+TIMINGS 12:00                                                    17:00            75                     75            30             30                                                                 10
+
+      17:00                                                      20:30            50      50             75            30             35                                                                 10
+
+      20:30                                                      23:00            75                     75            30             30                                                                 10
+
+SUNDAY 07:00                                                     23:00            75                     75            30             30                                                                 10
+
+      NAGAVARA JUNCTION (ORR), BANASAVADI POLICE STATION - FIXED
+                                                             30
+

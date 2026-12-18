@@ -1,0 +1,85 @@
+R.V. TEACHER COLLEGE JUNCTION, BASAVANAGUDI POLICE STATION - VAC
+
+                                                                                                             TIMINGS DATA                                                                                                                                                                  CYCLE
+                                                                                                                                                                                                                                                                                            TIME
+                                                                                                                            PHASE
+                                                                                                                                                                                                                                                                                            135
+                                                            ROAD FROM                       1                2   3                 4                                                                                                                               5                        195
+                                                              A LAL BAGH                                                                                                                                                                                                                    120
+                                                                                            LS                                     L                                                                                                                                                        180
+                                                                                                                                                                                                                                                                                            110
+                                                                          B  SOUTH END      L S RL S             L                                                                                                                                                 EXCLUSIVE                110
+                                                                                                                                                                                                                                                                      PEDESTRIAN
+DATA
+
+                                                            C                BASAVANAGUDI                        RL S
+
+                  D                                                          ASHOKA PILLAR                                         RL S
+
+               07:00                                                              09:00     40               25  30                30                                                                                                                              10
+               09:00                                                             11:00
+TIMINGS 11:00                                                                    16:00      80               30  35                40                                                                                                                              10
+               16:00                                                              20:00
+               20:00                                                              21:45     40               20  20                30                                                                                                                              10
+SUNDAY 07:30                                                                      21:45
+                                                                                            75               20  35                40                                                                                                                              10
+                                                                             B
+                                                                                            40               20  20                20                                                                                                                              10
+
+                                                                                            40               20  20                20                                                                                                                              10
+
+                                                                             FROM SOUTH
+                                                                                END
+
+                                                                                                                                                                                                                                                                   B   FROM
+                                                                                                                                                                                                                                                                          HANUMANTHANAGAR
+
+D                                                                                               FROM      C
+
+     ASHOKA PILLAR                                                                          BASAVANAGUDI
+
+                                                CONTROLLER                                                              FROM
+                                                                                                                 GANDHIBAZAR
+
+                                                                                                                                C
+
+                                                                                                                                                                                                                                                                                                  D  FROM SHANKAR
+
+                                                                                                                                                                                                                                                                                                     MUTT
+
+                                                            FROM LALBAGH     A
+                                                                                                                                                                                                                                                  A
+                                                                                                                                                                                                                                                     FROM LALBAGH
+                                                                                                                                                                                                                                                        WEST GATE
+
+                                                                                                TIMINGS DATA                                                                                                                                                                               CYCLE
+                                                                                                                                                                                                                                                                                            TIME
+                                                                                                                            PHASE
+                                                                                                                                                                                                                                                                                            095
+                                                            ROAD FROM                       1                2       3                 4                                                                                                                               5                    140
+                                                                                                                                                                                                                                                                                            110
+                                                            A                LALBAGH WEST R L S              LS      L                                                                                                                                                                      155
+                                                                                                                                                                                                                                                                                            110
+                                                                             GATE                                                                                                                                                                                     EXCLUSIVE
+                                                                                                                                                                                                                                                                         PEDESTRIAN
+                                                            B                HANUMANTNAGAR                   LS                        L
+
+DATA
+
+                                                            C                GANDHIBAZAR                         RL S
+
+                                                            D                SHANKAR MUTT   L                                      RL S
+
+                                                            07:00            08:45          20               25  15                   25                                                                                                                              10
+
+                                                            08:45            11:30          25               55  20                   30                                                                                                                              10
+
+TIMINGS 11:30                                                                17:00          20               40  15                   25                                                                                                                               10
+
+                                                            17:00            21:45          40               50  15                   40                                                                                                                               10
+
+SUNDAY 07:30                                                                 21:30          20               40  15                   25                                                                                                                               10
+
+VANI VILAS ROAD & SHANKARMUTT ROAD JUNCTION, BASAVANAGUDI POLICE STATION - VAC
+                                                                          35
+

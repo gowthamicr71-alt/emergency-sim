@@ -1,0 +1,159 @@
+{
+ "type": "FeatureCollection",
+ "name": "stations",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5838,
+     12.9301
+    ]
+   },
+   "properties": {
+    "station_id": 1,
+    "name": "Hospital A (illustrative) - 4th Block",
+    "type": "hospital",
+    "units": 2,
+    "data_status": "illustrative"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5912,
+     12.9222
+    ]
+   },
+   "properties": {
+    "station_id": 2,
+    "name": "Hospital B (illustrative) - 9th Block",
+    "type": "hospital",
+    "units": 2,
+    "data_status": "illustrative"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5801,
+     12.9395
+    ]
+   },
+   "properties": {
+    "station_id": 3,
+    "name": "Hospital C (illustrative) - 2nd Block",
+    "type": "hospital",
+    "units": 2,
+    "data_status": "illustrative"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5975,
+     12.9268
+    ]
+   },
+   "properties": {
+    "station_id": 4,
+    "name": "Hospital D (illustrative) - 7th Block",
+    "type": "hospital",
+    "units": 2,
+    "data_status": "illustrative"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.589,
+     12.9362
+    ]
+   },
+   "properties": {
+    "station_id": 5,
+    "name": "Fire Station A (illustrative) - South End Circle",
+    "type": "fire",
+    "units": 2,
+    "data_status": "illustrative"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5795,
+     12.9195
+    ]
+   },
+   "properties": {
+    "station_id": 6,
+    "name": "Fire Station B (illustrative) - 5th Block",
+    "type": "fire",
+    "units": 2,
+    "data_status": "illustrative"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.586,
+     12.9285
+    ]
+   },
+   "properties": {
+    "station_id": 7,
+    "name": "Police Station A (illustrative) - Jayanagar",
+    "type": "police",
+    "units": 2,
+    "data_status": "illustrative"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.596,
+     12.924
+    ]
+   },
+   "properties": {
+    "station_id": 8,
+    "name": "Police Station B (illustrative) - Tilak Nagar",
+    "type": "police",
+    "units": 2,
+    "data_status": "illustrative"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.577,
+     12.938
+    ]
+   },
+   "properties": {
+    "station_id": 9,
+    "name": "Police Station C (illustrative) - 3rd Block",
+    "type": "police",
+    "units": 2,
+    "data_status": "illustrative"
+   }
+  }
+ ]
+}

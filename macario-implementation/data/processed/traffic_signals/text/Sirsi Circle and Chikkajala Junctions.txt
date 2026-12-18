@@ -1,0 +1,86 @@
+                               SIRSI CIRCLE JUNCTION, CENTRAL POLICE STATION - VAC
+
+                                                                                                TIMINGS DATA                                                                                                  CYCLE
+                                                                                                                                                                                                               TIME
+                                                                                                               PHASE
+                                                                                                                                                                                                              185
+                      ROAD FROM                                              1                  2               3         4                                                               5                   225
+                                                                                                                                                                                                              215
+                            A                MYSORE ROAD                     RL S                               L                                                                                             225
+                                                                                                                                                                                                              185
+                            B                MARKET                                          RL S                                                                                         EXCLUSIVE           165
+                                                                                                                                                                                             PEDESTRIAN
+                DATA
+
+                            C             BINNY MILL                                            L       RL S              LS
+
+                            D             TR MILL                            L                                            LS
+
+                              07:00             09:00                        45                 40            40          50                                                              10
+                               09:00            12:00
+                TIMINGS 12:00                   16:00                        60                 50            40          65                                                              10
+                              16:00             21:00
+                               21:00            23:00                        60                 50            35          60                                                              10
+                SUNDAY 07:00                    23:00
+                                                                             50                 60            40          65                                                              10
+
+                                                                             45                 40            40          50                                                              10
+
+                                                                             40                 35            35          45                                                              10
+
+                                                FROM BINNY MILL
+
+                                                                                                                   A
+
+                                             C                                                          FROM
+
+                                                                                                    VIDYANAGAR
+
+                                                                                                                                                                                                                     B
+
+                                                                                                                                                                                                                        FROM BIAI
+
+FROM MYSORE
+
+ROAD         A
+
+                                                                             FROM KR MARKET
+
+                                                                             B
+
+                                                                                                                                                                             CCHIKKAJALA
+                      D
+
+                            FROM TR MILL
+
+                                                                                    TIMINGS DATA                                                                                              CYCLE
+                                                                                                                                                                                               TIME
+                                                                                                         PHASE
+                                                                                                                                                                              4
+                                          ROAD FROM                              1                  2                 3
+
+                                          A                      VIDYANAGAR  R               S          S                     EXCLUSIVE
+                                                                                                                                 PEDESTRIAN
+                      DATA                B                      BIAL                               LS                L
+
+                                 C                               CHIKKAJALA      L                                 RL
+
+                              00:00                                   07:00      10                 80                10      00                                                                         100
+                              07:00                                   08:30
+                              08:30                                   11:00      15                 50                20      10                                                                         095
+                              11:00                                   17:00
+                TIMINGS                                               20:00      20                 55                25      10                                                                         110
+                              17:00                                   22:00
+                              20:00                                   23:00      15                 50                15      08                                                                         088
+                              22:00                                   23:59
+                              23:00                                              25                 55                20      10                                                                         110
+
+                                                                                 20                 50                15      08                                                                         093
+
+                                                                                 15                 50                10      07                                                                         082
+
+                                                                                 10                 80                10      00                                                                         100
+
+                      CHIKKAJALA JUNCTION, CHIKKAJALA POLICE STATION - FIXED
+                                                                          43
+
