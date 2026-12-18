@@ -1,0 +1,77 @@
+                MARATHALLI BRIDGE JUNCTION, AIRPORT POLICE STATION - FIXED
+
+                                                                                                               TIMINGS DATA
+
+                         VATHUR RD X OUTER RING RD JN                                                                                   PHASE                                        CYCLE
+                                                                                                                                                                                       TIME
+                               ROAD FROM                                                                                        1        2
+                                                                                                                                                                        3
+
+                                 A             HAL                                                                 RL S
+
+                                 B             WHITEFIELD                                                                                RL S                           EXCLUSIVE
+                                                                                                                                                                           PEDESTRIAN
+                         DATA
+
+                               C KADUBISENAHALLI                                                                                L
+
+                                           D   K.R.PURAM                                                                                 L
+
+                                        07:00       08:00                                                                       75       70                             10             155
+                                        08:00       11:30
+                         TIMINGS 11:30              16:30                                                                       110      100                            15             225
+                                        16:30       21:30
+                                        21:30       22:30                                                                       75       70                             10             155
+                         SUNDAY 07:00               23:00
+                                                                                                                                110      100                            15             225
+
+                                                                                                                                70       65                             10             145
+
+                                                                                                                                70       55                             15             140
+
+                   TWDS                                                                                                                                                                                    FROM YEMLUR
+                      K.R.PURAM
+
+                                                                                        FROM
+                                                                                            K.R.PURAM
+                                               D
+                                                                                                                                                                                                        C
+
+      A
+FROM HAL
+
+                                                                                                               B
+                                                                                                               FROM WHITEFIELD
+
+                                                                                                                                     FROM MARATHALLI
+                                                                                                                                                                 B
+
+                         FROM                                                                                                                                                                                                  FROM HAL
+                            KADUBISENAHALLI                                                                                                                                                                                     A
+
+                C                                                                      TWDS
+                                                                                           KADUBISENAHALLI
+
+          YEMLUR RD X OLD AIRPORT RD                                                                               TIMINGS DATA                                                                                         CYCLE
+                                                                                                                                                                                                                         TIME
+                      ROAD FROM                                                                                                            PHASE
+                                                                                                                                                                                                                         100
+                                                                                                               1                     2                              3                  4                                 100
+
+                A        HAL                                                                                R      S                     S                                             EXCLUSIVE
+                                                                                                                                                                                          PEDESTRIAN
+          DATA  B        MARATHALLI                                                                                                  LS                             L
+
+                C        YEMLUR                                                                                L                                                    RL
+
+                08:00          11:30                                                                           40                    30                             20                 10
+
+          TIMINGS 11:30        16:00                                                                                                 BLINKING MODE
+
+                16:00          20:00                                                                           40                    30                             20                 10
+
+          SUNDAY 00:00         24:00                                                                                                 BLINKING MODE
+
+                         YAMALUR JUNCTION, AIRPORT POLICE STATION - FIXED
+                                                                      10
+

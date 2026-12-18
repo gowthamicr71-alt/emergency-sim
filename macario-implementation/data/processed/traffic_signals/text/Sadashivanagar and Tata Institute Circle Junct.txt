@@ -1,0 +1,75 @@
+                       SADASHIVANAGAR JUNCTION, SADASHIVA NAGAR POLICE STATION - VAC
+
+                       MEKRI CIRCLE X TATA INSTITUTE ROAD           TIMINGS DATA                                                                                                  CYCLE
+                                                                                                                                                                                   TIME
+                                                                                    PHASE
+                                                                                                                                                                                   150
+                                   ROAD FROM                  1                   2                             3              4                                                   190
+                                                                                                                                                                                   147
+                                      A RAMAIAH HOSPITAL R L L                                                                                                                     170
+                       SADASHIVNAGAR                                                                                                                                               146
+                       DATAPOLICE STATIONBMEKRI CIRCLE                       R        S                            S                                                               146
+
+                                                CONTROLLERCTATA INSTITUTEL                                      LS
+
+                                                                                         FROM MS RAMAIAH07:0009:0045504510
+                                                                                             HOSPITAL
+                                   09:00     11:00            60                  60                      60          10
+                                                                                                                    CPRI
+                       TIMINGS 11:00         17:00            45                  50                      45          07
+                                                                                                                                                 EXCLUSIVE
+                                                                                                                                                     PEDESTRIAN17:0021:0050605010
+
+                                   21:00     23:00            45                  50                      45          06
+
+                       SUNDAY 07:30          22:00            45                  50                      45          06
+
+                                                                                  FROM                                                                                      BHEL
+                                                                                   MAR CIRCLE                                                                                 D
+
+                                                                                         AMMA
+                                                                                                    A
+
+                                          A
+
+FROM TATA                                                                                  ROM NAGAR C                                                                                                                            B
+ INSTITUTE                                                                                S F HIV                                                                                                                           FROM
+                                                                                      SADA                                                                                                                         YESHWANTHPUR
+                    C
+                                                                                                                                                                                             INDIAN INSTITUTE
+                                                                 FROM MEKRI                                                                                                                      OF SCIENCE
+                                                              B CIRCLE
+                                                                                                                                                                 D
+
+                                                                                                                                                                 FROM IISC
+
+                                                           TIMINGS DATA
+
+                       CHOWDAIAH RD X CV RAMAN RD                                     PHASE                                         CYCLE
+                                                                                                                                      TIME
+                                 ROAD FROM                 1                 2                         3
+                                                                                                                      4
+
+                                   A CIRCLE MARAMMA       RL S                     S
+                                                                             LS
+                                   B      YESHWANTHPUR                                                 L
+                                                                                                       LS
+                       DATA
+
+                                   C      SADASHIVNAGAR    L
+
+                                   D      IISc / BHEL                                                              RL S
+
+                                   07:00     09:00         40 (30)           60 (50)                   45 (35)        15 (10)                                    160 (125)
+                                             11:00         50 (40)           80 (60)                   60 (45)        15 (10)                                    205 (155)
+                       TIMINGS     09:00     17:00         50 (40)           65 (55)                   50 (40)        15 (10)                                    180 (145)
+                                   11:00     21:00         60 (50)           60 (50)                   70 (60)        15 (10)                                    205 (170)
+                       weekdays    17:00     23:00         50 (30)           50 (35)                   50 (30)        10 (08)                                    160 (103)
+                        /(sunday)
+
+                                   21:00
+
+                       TATA INSTITUTE CIRCLE JUNCTION, SADASHIVA NAGAR POLICE STATION - VAC
+
+                                                                             116
+

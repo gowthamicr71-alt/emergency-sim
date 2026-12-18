@@ -1,0 +1,81 @@
+                              JBS NURSING HOME JUNCTION, BANASHANKARI POLICE STATION - FIXED
+
+                                                                                                                                  TIMINGS DATA
+
+                                                                                                                                          PHASE                                                                                                      CYCLE
+                                                                                                                                                                                                                                                      TIME
+                                 ROAD FROM                                   1                                                    2       3                                               4
+                                                                                                                                                                                                                                        5
+
+                                     A             MONO TYPE             RL                                                               L
+
+                                     B             JAYA NAGAR                                                                 RL S                                                                                                      EXCLUSIVE
+                                                                                                                                                                                                                                           PEDESTRIAN
+                                                   8TH BLOCK
+
+                        DATA
+
+                                     C             JSS CIRCLE                                                                         R       S                                              S
+
+                                     D             BANASHANKARI              L                                                                                                            LS
+
+                                                   BUS STAND
+
+                              07:00                               08:00      60                                                   20      30         40                                                                                 10                                 160
+
+                              08:00                               11:00      70                                                   25      30         70                                                                                 10                                 205
+
+                        TIMINGS 11:00                             16:00      60                                                   20      30         40                                                                                 10                                 160
+
+                              16:00                               20:00      80                                                   40      40         70                                                                                 10                                 240
+
+                              20:00                               23:00      60                                                   20      30         40                                                                                 10                                 160
+
+                        SUNDAY 07:30                              22:30      60                                                   20      30         40                                                                                 10                                 160
+
+                                                   JAYANAGAR 8TH                                                                                                                                                                                       B F A R N O A M
+                                                      BLOK                                                                                                                                                                                                SHANKARI
+
+                     C                             B                                                                                                                      FROM                                                                                          B
+                                                                                                                                                                                   J.S.S
+JSS CIRCLE                                                                                      JBS                                                                                                                                                                                                             FROM K.R.RD
+                                                                                                                                                                       C                                                                                                                                           JUNCTION
+                                                                                                               BSK BUS STAND
+                                                                                                                                            TWDS JAYANAGAR                                                                                                                                            D
+                                                                                            D
+                                                                                                                                                    E
+
+                                     A  MONO TYPE                                                                                                                                            FROM YEDIYUR
+                                                                                                                                                                                                                                  A
+
+                                                                                                                              TIMINGS DATA
+
+                                                                                                                                          PHASE                                                                                                                                 CYCLE
+                                                                                                                                                                                                                                                                                 TIME
+                              ROAD FROM                                  1                                                    2       3          4                                                         5                                                            6
+                                                                                                                                                                                                                                                                                 170
+                              A         YEDIYUR                          RL S                                                                                                                                                        L                                           215
+                                                                                                                                                                                                                                                                                 170
+                              B         BANASHANKARI                             RL S                                                            L                                                                                                     EXCLUSIVE                 215
+                                                                                                                                                                                                                                                          PEDESTRIAN             170
+                        DATA  C         J.S.S.                                                                                L       RL S                                                                                                                                       170
+
+                              D         K.R.ROAD JN                                                                                           RL S
+
+                              E         JAYANAGAR                                                                             L                                                              RL S
+
+                              07:00                08:00                 40                                                   45      15         30                                                        25                                          15
+
+                              08:00                11:00                 45                                                   65      15         40                                                        35                                          15
+
+TIMINGS 11:00                                      16:00                 40                                                   45      15         30                                                        25                                          15
+
+                              16:00                21:00                 45                                                   65      15         40                                                        35                                          15
+
+                              21:00                23:00                 40                                                   45      15         30                                                        25                                          15
+
+SUNDAY 07:30                                       22:30                 40                                                   45      15         30                                                        25                                          15
+
+                                        JSS JUNCTION, BANASHANKARI POLICE STATION - FIXED
+                                                                                      23
+

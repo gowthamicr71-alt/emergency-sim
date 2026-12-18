@@ -1,0 +1,70 @@
+                     SUBBANNA JUNCTION, UPPAR PETH POLICE STATION - VAC
+
+                                                                               TIMINGS DATA
+
+                                                                                                       PHASE                                                                                                                                              CYCLE
+                                                                                                                                                                                                                                                           TIME
+                     ROAD FROM                                                     1            2                         3                                                                                                            4
+                                                                                                                                                                                                                                                           095
+                     A                           GANDHINAGAR                   RL S             L         R                                                                                                                            EXCLUSIVE           115
+                                                                                                                                                                                                                                          PEDESTRIAN       125
+DATA                 B                           ANAND RAO                                      LS                        L                                                                                                                                092
+
+                                                 CIRCLE
+
+                     C                           RACE COURSE                       L                      RL
+
+                     07:00                                              09:00  25               35              25                                                                                                                     10
+
+                     09:00                                              16:00  35               40              30                                                                                                                     10
+
+TIMINGS              16:00                                                     45               40              30                                                                                                                     10
+
+                                                                        22:00
+
+                     22:00                                              23:00  25               35              25                                                                                                                     07
+
+                                                 TO
+                                                      MAHARANI COLLEGE
+
+FROM RACE COURSE                                                                                                                                                                                                                                                 TWDS ELITE
+            RD.
+                                                                                          A
+                  C
+                                                                                         FROM
+                                                                               GANDHINAGAR 5TH
+
+                                                                                         MAIN
+
+                                                                                                                       B
+
+                                                                                                           FROM
+                                                                                                       COTTONPET
+
+                        B   FROM                                                                                                                                                                                                           FROM
+                               ANAND RAO CIRCLE                                                                                                                                                                                               K.G.CIRCLE
+                                                                                                                                                                                                                                    A
+
+                                                                               TIMINGS DATA                                                                                                                                            CYCLE
+                                                                                                                                                                                                                                        TIME
+                                                                                                        PHASE
+
+                                                                        ROAD FROM                   1                        2
+
+                                       A                                       K.G.CIRCLE              S                     P
+                      DATA
+                                                                               COTTONPET           P         L
+                                       B
+                                                                                     08:00         30                        20                                                                                                        050
+                                    07:00                                            09:00
+                                    08:00                                            10:00         50                        20                                                                                                        070
+                     TIMINGS 09:00                                                   22:00
+                                    10:00                                            23:00         70                        30                                                                                                        100
+                                    22:00
+                                                                                                   80                        30                                                                                                        110
+
+                                                                                                   50                        20                                                                                                        070
+
+                            UPPARPETH JUNCTION, UPPAR PETH POLICE STATION - SYNC
+                                                                         136
+

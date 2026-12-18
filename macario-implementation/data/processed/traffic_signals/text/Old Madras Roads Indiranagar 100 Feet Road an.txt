@@ -1,0 +1,72 @@
+OLD MADRAS ROAD & INDIRANAGAR 100 FT. ROAD JUNCTION, INDIRANAGAR POLICE STATION - FIXED
+
+                                                                TIMINGS DATA                                                                                                                                                 CYCLE
+                                                                                                                                                                                                                              TIME
+                                                                                 PHASE
+                                                                                                                                                                                                               4
+                          ROAD FROM                       1                 2               3
+
+                          A               ULSOOR       R        S               S                                                                                                               EXCLUSIVE
+                                                                                                                                                                                                   PEDESTRIAN
+                    DATA  B               K.R.PURAM                         LS              L
+
+                          C               INDIRANAGAR     L                                 RL
+
+                          07:00           08:00           20                45              20                                                                                                  10                            095
+
+                          08:00           11:00           30                70              30                                                                                                  10                            140
+
+                    TIMINGS 11:00         16:00           20                45              20                                                                                                  08                            093
+
+                          16:00           20:30           30                75              30                                                                                                  10                            145
+
+                          20:30           22:00           15                30              15                                                                                                  06                            066
+
+                    SUNDAY 07:00          22:00           20                45              20                                                                                                  08                            093
+
+                 A                                                            FROM
+FROM ULSOOR                                                                 ULSOOR
+
+                                                                                         A
+
+                                                          B
+                                                                 FROM
+
+                                                             K.R.PURAM
+
+                                                                                                                                                                                                                                               FROM
+                                                                                                                                                                                                                                    B K.R .PURAM
+
+                          CFROM                                                                                                                                                                 FROM
+                                                                                                                                                                                             CINDIRANAGARSUDDAGUNTE
+
+                                                                                                                                                                                                       PALYA
+
+                                                                TIMINGS DATA                                                                                                                                                 CYCLE
+                                                                                                                                                                                                                              TIME
+                                                                                  PHASE
+                                                                                                                                                                                                               4
+                          ROAD FROM                       1                 2                   3
+
+                          A               ULSOOR       R        S               S                                                                                                                              EXCLUSIVE
+                                                                                                                                                                                                                  PEDESTRIAN
+                    DATA  B               K.R.PURAM                         LS              L
+
+                                      C   SUDDAGUNTE         L                              RL
+                                               PALYA
+                                   07:00                  20                60              20                                                                                                                 10             110
+                                   08:00       08:00
+                    TIMINGS 11:00              11:00      20                70              30                                                                                                                 10             130
+                                   17:00       17:00
+                                   20:00       20:00      20                60              20                                                                                                                 10             110
+                    SUNDAY 07:30                22:00
+                                                22:00     30                70              20                                                                                                                 10             130
+
+                                                          20                60              20                                                                                                                 05             105
+
+                                                          20                60              20                                                                                                                 10             110
+
+OLD MADRAS ROAD & SUDDAGUNTE PALYA JUNCTION, INDIRANAGAR POLICE STATION - FIXED
+
+                                                                        70
+

@@ -1,0 +1,82 @@
+                      29TH BTM ROAD JUNCTION, MICO LAYOUT POLICE STATION - FIXED
+
+             100 FT RING ROAD X 29TH MAIN ROAD                     TIMINGS DATA                                                                                                                          CYCLE
+                                                                                                                                                                                                          TIME
+                                                                                  PHASE
+                                                                                                                                                                                                           145
+                   ROAD FROM                                  1                                                          2       3                   4                   5                6                185
+                                                                                                                                                                                                           140
+                          A     SILK BOARD                RL S                                                           LS                                              L                                 185
+                                                                                                                                                                                                           120
+                          B     BTM 16TH MAIN                                                                         L S RL S                       L                                    EXCLUSIVE        135
+                                                                                                                                                                                             PEDESTRIAN
+             DATA
+
+                      C         TAVAREKERE                   L                                                                                 RL S
+
+                          D     29TH MAIN                                                                                        L                       RL S
+
+                   07:00                   08:00          15                                                          70         15                  10     25                            10
+
+                   08:00                   10:30             20                                                       90         25                  15     25                            10
+
+             TIMINGS 10:30                 17:00             20                                                       60         15                  10     25                            10
+
+                   17:00                   21:30             25                                                       90         20                  15     25                            10
+
+                   21:30                   23:00          15                                                          50         15                  10     20                            10
+
+             SUNDAY 07:00                  23:00          15                                                          65         15                  10     20                            10
+
+                                           FROM BTM 16TH                                                                                                                    FROM AREKERE
+                                              MAIN                                                                                                                             MICO LYT
+
+FROM 29TH D                                               B                                                                                                                               A
+    MAIN                                                                                                                                                                                                                RELIANCE
+                                                                                                     FROM TAVAREKERE                                                                                                       MART
+                                                                                                                                       FROM
+                                                                                                   C                                HULIMAVU                                                                                    B FROM
+                                                                                                                                                                                                                                       BILEKAHALLI
+                                                                                                                                            D
+
+                             A  FROM SILK
+                                   BOARD
+
+                                                                                                                                          HIGH MAST      C
+
+                                                                                                                                                         FROM
+                                                                                                                                                            AREKERE
+                                                                                                                                                                VILLAGE
+
+BANNERUGHATTA RD X ARAKERE RD                                      TIMINGS DATA                                                                                                                          CYCLE
+                                                                                                                                                                                                          TIME
+                                                                                  PHASE
+
+                   ROAD FROM                              1                                                           2          3                   4                   5                6
+
+                   A AREKERE MICO LYT R L S L                                                                                                                                             EXCLUSIVE
+                                                                                                                                                                                             PEDESTRIAN
+                   B         BILEKAHALLI                           RL S                                                          L                                       LS
+
+DATA
+
+                   C         AREKERE VILLAGE                                                                                 RL S                    L
+
+                   D         HULIMAVU                     L                                                                                    RL S                      LS
+
+                   07:00                   08:00          20       25                                                            20                  05      40                           10 (7)         120 (117)
+                                           11:00                                                                                                             60                            10            195 (160)
+TIMINGS      08:00                         17:00          40 (25)  45 (30)                                                       30 (25)             10      60                           10 (8)         155 (153)
+             11:00                         20:30                                                                                                            75 (70)                        10            225 (190)
+WEEKDAYS /   17:00                         22:00          25       30                                                            20                  10      45                           10 (7)         135 (127)
+(SATURDAY
+ & SUNDAY)
+
+                                                          40 (25)  60 (45)                                                       25                  15
+
+                   20:30                                  20       30 (25)                                                       20                  10
+
+                                ARAKERE GATE JUNCTION, MICO LAYOUT POLICE STATION - FIXED
+
+                                                                                                                             98
+

@@ -1,0 +1,47 @@
+{
+  "data_source": "ryan-engine",
+  "engine": "Ryan SimulationEngine (sim/, core/) from RYAN_REPO, unmodified",
+  "map": {
+    "bounding_box": {
+      "north": 13.14,
+      "south": 12.83,
+      "east": 77.78,
+      "west": 77.46
+    },
+    "junctions": 199287,
+    "roads": 496809
+  },
+  "stations_csv": "stations.csv",
+  "seeds": 8,
+  "rates_per_hour": [
+    6.0,
+    25.0
+  ],
+  "simulated_hours_per_run": 8.0,
+  "strategies": [
+    "naive",
+    "smart"
+  ],
+  "incident_mix": {
+    "MEDICAL": 0.3,
+    "TRAFFIC_ACCIDENT": 0.35,
+    "FIRE": 0.15,
+    "CRIME": 0.2
+  },
+  "mean_service_minutes": {
+    "MEDICAL": 20.0,
+    "TRAFFIC_ACCIDENT": 25.0,
+    "FIRE": 40.0,
+    "CRIME": 15.0
+  },
+  "peak_multiplier": 2.0,
+  "trips_written": 3286,
+  "runs_written": 32,
+  "eta_hook_fallbacks": 0,
+  "limitations": [
+    "Simulation starts at midnight of day 0; no weekday or weekend traffic is simulated.",
+    "Ryan's traffic model has no traffic signals; n_signals is 0 for every row.",
+    "actual_eta_s is arrived_at minus assigned_at, in simulation seconds."
+  ],
+  "generated_at": "2026-12-07T06:20:26+00:00"
+}

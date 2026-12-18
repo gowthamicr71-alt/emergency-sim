@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Secrets and local config: never commit real credentials
+.env
+backend/.env
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Large generated data (regenerate with scripts/run_headless.py)
+# Keep trips.csv, incidents.csv, hotspots.geojson and eta.joblib: they are small and the team uses them.

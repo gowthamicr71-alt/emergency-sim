@@ -1,0 +1,12 @@
+[project]
+name = "emergency-sim-macario"
+version = "1.0.0"
+description = "Macario's part of the Emergency Dispatch & Traffic Routing Simulator: entities, traffic, signals, FastAPI server and engine adapter"
+requires-python = ">=3.11"
+readme = "README.md"
+
+[tool.pytest.ini_options]
+testpaths = ["backend/tests"]
+pythonpath = ["backend"]
+addopts = "-q"
+filterwarnings = ["error::pytest.PytestUnraisableExceptionWarning"]

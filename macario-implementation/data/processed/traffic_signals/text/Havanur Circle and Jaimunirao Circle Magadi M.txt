@@ -1,0 +1,78 @@
+HAVANUR CIRCLE (BASAVESHWARANAGAR) JUNCTION, VIJAYA NAGAR POLICE STATION - FIXED
+
+                                                                                                                   TIMINGS DATA                                                                 CYCLE
+                                                                                                                                                                                                 TIME
+                                                                                                                                    PHASE
+                                                                                                                                                                                   5
+      ROAD FROM                                                                                     1              2     3                 4
+
+      A                                                           W.O.C ROAD            RL S                       L
+
+      B                                                           KHB                                              RL S  L                                    EXCLUSIVE
+                                                                                                                                                                 PEDESTRIAN
+DATA
+
+      C                                                           SHARADA                                                RL S              L
+
+                                                                  COLONY
+
+      D                                                           SHANKAR MUTT                 L                                           RL S
+
+      07:00                                                            08:00                   30                  50    30                45                 10                                        165
+
+      08:00                                                            11:00                   50                  80    30                70                 10                                        240
+
+TIMINGS 11:00                                                          16:00                   30                  50    30                45                 10                                        165
+
+      16:00                                                            21:00                   60                  60    30                70                 10                                        230
+
+      21:00                                                            23:00                   30                  50    30                45                 07                                        162
+
+SUNDAY 07:00                                                           22:00                   30                  50    30                45                 10                                        165
+
+                                                                       D  FROM SHANKAR
+                                                                             MUTT
+
+                                                                                                                                                                                   FROM
+                                                                                                                                                                                      VIJAYANAGAR
+                                                                                                                                                                                   A
+FROM SHARADA                                                                                           FROM CHORD        TWDS TOLL GATE
+  COLONY BUS                                                                                                 ROAD                                                                                                               B
+                                                                                                                                                                                                                                            FROM
+     STAND C                                                                                           A                                                                                                                                    KHB MAGADI RD
+
+                                                               B
+
+         FROM KHB
+
+                                                                                                                                                              TWDS
+                                                                                                                                                                  AGARAHARA
+                                                                                                                                                                      DASARAHALLI
+
+                                                                                                       TIMINGS DATA                                           CYCLE
+                                                                                                                                                               TIME
+                                                                                                                           PHASE
+                                                                                                                                                 3
+                   ROAD FROM                                                                                       1         2
+
+                                                                  A                     VIJAYNAGAR         RLS               L                 EXCLUSIVE
+                                                                                                                             LS                   PEDESTRIAN
+DATA
+
+                                                                  B                     K.H.B / MAGADI RD
+
+                   07:00                                                                08:00                      30        30                15                                                  075
+
+                   08:00                                                                11:00                      50        40                15                                                  105
+
+TIMINGS 11:00                                                                           16:00                      30        30                15                                                  075
+
+                   16:00                                                                21:00                      50        40                15                                                  105
+
+                   21:00                                                                23:00                      30        30                15                                                  075
+
+SUNDAY 07:00                                                                            22:30                      30        30                10                                                  070
+
+JAIMUNIRAO CIRCLE-MAGADI MAIN ROAD JUNCTION, VIJAYA NAGAR POLICE STATION - FIXED
+                                                                            138
+

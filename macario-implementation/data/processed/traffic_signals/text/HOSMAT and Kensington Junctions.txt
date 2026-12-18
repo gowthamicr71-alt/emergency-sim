@@ -1,0 +1,85 @@
+                  HOSMAT JUNCTION, ULSOOR POLICE STATION - BWSSB WORK
+
+                  LOWER AGRAM RD X MAGRATH RD                               TIMINGS DATA                                         CYCLE
+                                                                                                                                  TIME
+                                                                                              PHASE
+                                                                                                                                  103
+                        ROAD FROM                                           1                     2               3               118
+                                                                                                                                  101
+                        A        GARUDA MALL                                RL S                  L               EXCLUSIVE       118
+                                                                                                  LS                 PEDESTRIAN   100
+                  DATA                                                                                                            101
+
+                        B        TRINITY CIRCLE                             P
+
+                        07:00    08:30                                      70                    25              08
+
+                        08:30    11:30                                      80                    30              08
+
+                  TIMINGS 11:30  16:00                                      70                    25              06
+
+                        16:00    21:30                                      80                    30              08
+
+                        21:30    23:00                                      70                    25              05
+
+                  SUNDAY 07:00   22:30                                      70                    25              06
+
+                                                                      GRAM
+                                                                ER A A D
+                                                           LOW RO
+                                                                                                                                                                                                                                                                                                                                       FROM WAR
+                                                                                                                                                                                                                                                                                                                                    MEMORIAL
+
+                          DS AR
+                      TW NAG
+                  VIVEK
+
+                                                                                                      ULSOOR LAKE
+                                                                                                                                                                            B
+
+                                                                            TWDS D'SOUZA
+
+         TRINITY                                                                                         BEGUM A
+FROMCIRCLE                                                                                        FRO MM AHAL
+
+          B
+
+                                                           FROM G                                                                                                                                                                                                                                                                                        FROM OLD
+                                                                 MA ARUD                                                                                                                                                                                                                                                                         C MADRAS ROAD
+                                                                     LL A
+
+                                                           A
+
+                                 HOSMAT
+                                             HOSPIT
+                                                       AL
+
+                  MURPHY RD X KENSINGTON RD                                 TIMINGS DATA                                         CYCLE
+                                                                                                                                  TIME
+                                                                                                 PHASE
+
+                        ROAD FROM                                                         1       2               3
+
+                           A     BEGUM MAHAL                                              LS                      EXCLUSIVE
+                                                                                                                     PEDESTRIAN
+                  DATA     B     WAR MEMORIAL                                                     L
+
+                           C     OLD MADRAS                                                   SR      S
+
+                                 ROAD
+
+                        07:00                              08:00                          40      30              08             078
+
+                        08:00    12:00                                                    60      50              08             118
+
+                  TIMINGS 12:00  16:00                                                    40      30              06             076
+
+                        16:00                              20:00                          60      50              08             118
+
+                        20:00                              23:00                          40      30              00             070
+
+                  SUNDAY 07:00                             22:30                          40      30              06             076
+
+                  KENSINGTON JUNCTION, ULSOOR POLICE STATION - VAC
+                                                                     126
+

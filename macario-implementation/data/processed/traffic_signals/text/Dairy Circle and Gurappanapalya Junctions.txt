@@ -1,0 +1,79 @@
+                  DAIRY CIRCLE JUNCTION, MICO LAYOUT POLICE STATION - FIXED
+
+                                                                                                         TIMINGS DATA
+
+                                                                   DR.MARIGOWDA RD X BANNERGHATTA RD                    PHASE                                  CYCLE
+                                                                                                                                                                TIME
+                                                                            ROAD FROM                       1           2
+                                                                                                                                                   3
+
+                                                                            A           JAYADEVA         RL
+
+                                                                            B           MADIWALA         RL             RL                         EXCLUSIVE
+                                                                                                              35        RL                            PEDESTRIAN
+                                                                   DATA                                       50
+                                                                                                              35              30
+                                                                            C           NIMHANS               50              40
+                                                                                                              35              30
+                                                                                    D   ADUGODI               35              40                   10                                                                                           075
+                                                                                                                              30
+                                                                                07:00       08:00                             30                   10                                                                                           100
+                                                                                08:00       11:00
+                                                                  TIMINGS 11:00             16:30                                                  10                                                                                           075
+                                                                                16:30       21:00
+                                                                                 21:00       23:00                                                 10                                                                                           100
+                                                                  SUNDAY 07:30               22:30
+                                                                                                                                                   10                                                                                           075
+
+                                          FROM NIMHANS                                                                                             10                                                                                           075
+
+                                       C
+
+                                                                                                                                                                  MARICHINNAPPA KALYANA
+                                                                                                                                                                              MANTAPA
+
+FROM JAYADEVA                                                                                                     A     FROM SAGAR
+
+               A
+
+                                                                                                                        APOLLO
+
+                                                                      FROM ADUGODI                                                                                                                                                                   B FROM
+
+                                                                      B                                                                                                                                                                                   JAYADEVA
+
+                                                                                                                                                                                                                                      MASJID-EFROM MADIWALA
+                                                                                                                                                                                                                                       -EIDGAH
+
+                        D
+                                                                                                                                                                                                                     C
+                                                                                                                                                                     FROM
+                                                                                                                                                                  JAYANAGAR
+
+                  BANNERGHATTA RD X 39TH                                    TIMINGS DATA                                                         CYCLE
+                     CROSS JAYANAGAR RD                                                                                                            TIME
+                                                                                                 PHASE
+                          ROAD FROM                                                                                                 4
+                                                                            1                       2                3
+
+                        A                               SAGAR APOLLO     R              S                S                          EXCLUSIVE
+                                                                                                                                       PEDESTRIAN
+                  DATA  B                               JAYADEVA                                    LS            L
+
+                        C                               JAYANAGAR              L                            RL
+
+                                07:00                   08:00               20                      50            20                10                            100
+                                08:00                   11:00
+                  TIMINGS 11:00                         17:00               30                      120           30                10                            190
+                                17:00                   21:00
+                                21:00                   22:30               25                      80            20                10                            135
+                  SUNDAY 07:00                          22:00
+                                                                            30                      120           30                10                            190
+
+                                                                            15                      50            15                07                                       083
+
+                                                                            20                      50            20                07                                       097
+
+                  GURAPPANAPALYA JUNCTION, MICO LAYOUT POLICE STATION - FIXED
+                                                                               100
+

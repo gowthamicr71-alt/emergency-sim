@@ -1,0 +1,81 @@
+SONY WORLD JUNCTION (Indiranagar 12th Main & 100 Ft. Road), INDIRANAGAR POLICE STATION - VAC
+
+ULSOOR ROAD X DOMLUR ROAD                                                                          TIMINGS DATA                                                                                                                                                                   CYCLE
+                                                                                                                                                                                                                                                                                   TIME
+                                                                                                                         PHASE
+                                                                                                                                                                                                                                                                                   130
+      ROAD FROM                                                                     1                        2         3            4   5                                                                                                                          6               210
+                                                                                                                                                                                                                                                                                   145
+      A        BM SHRI                                                              RL S                     LS                     L                                                                                                                                              210
+                                                                                                                                                                                                                                                                                   135
+      B        DOMLUR                                                                                        L SRL S                    L                                                                                                                          EXCLUSIVE
+                                                                                                                                                                                                                                                                      PEDESTRIAN
+DATA  C JEEVAN BHEEMA
+
+                 NAGAR                                                                                                 L     RL S
+
+      D        ULSOOR                                                               L                                                   RL S
+
+      07:00                                            08:30                        23             28                  13           33  23                                                                                                                         10
+
+      08:30                                            11:00                        33             43                  18           63  43                                                                                                                         10
+
+TIMINGS 11:00                                          16:30                        23             33                  13           33  33                                                                                                                         10
+
+      16:30                                            20:30                        33             43                  18           63  43                                                                                                                         10
+
+      20:30                                            22:00                        23             33                  13           33  23                                                                                                                         10
+
+                                                                              FROM
+                                                                          ULSOOR
+                                                                       D
+                                                                                                                                                                                                                                                                D
+                                                                                                                                                                                                          FROM
+                                                                                                                                                                                                       BANASHANKARI
+
+ FROM B                                                                                             FROM BM                   FROM
+DOMLUR                                                                                              SHREE                    PUTTENAHALLI
+                                                                                                A
+                                                    C                                                                                             B
+                                                                                                                                                                                                                                                                                  C      FROM
+                                                                                                                                                                                    A
+                                                                                                                                                                                                                                                                                         JAYANAGAR
+
+                                                                                                                                                                                                                                                                                         3RD BLOCKI
+
+                                                          FROM JEEVAN                                                                                                                  FROM
+                                                       BHEEMANAGAR                                                                                                                         SILK BOARD
+
+                                                                                                             TIMINGS DATA
+
+                                                       BANASHANKARI RD X                                                     PHASE                                                                     CYCLE
+                                                       JAYANAGAR 3RD BLOCK                                                                                                                              TIME
+
+                                                                       ROAD FROM                                1         2         3   4                                                               132
+                                                                                                                                                                                                        150
+                                                                       A            SILK BOARD     RL S                                                                                                 132
+                                                                                                                                                                                                        160
+                                                                       B            PUTTENA HALLI                      LS           L   EXCLUSIVE                                                       111
+                                                                                                                                           PEDESTRIAN                                                   113
+               DATA
+
+                                                                       C            JAYANAGAR                L         LS
+
+                                                                       D            BANASHANKARI                             RL S
+
+                                                                       07:00        08:00                    40        30           55  07
+
+                                                                       08:00        11:00                    45        35           60  10
+
+               TIMINGS 11:00                                                        16:30                    40        30           55  07
+
+                                                                       16:30        21:00                    55        35           60  10
+
+                                                                       21:00        23:00                    35        30           40  06
+
+               SUNDAY 07:00                                                         23:00                    35        30           40  08
+
+               ARBINDO CIRCLE JUNCTION, JAYANAGAR POLICE STATION - VAC
+
+                                                                                                                   71
+

@@ -42,3 +42,29 @@ coverage.xml
 *.swp
 .DS_Store
 Thumbs.db
+
+# --- Merged site and team implementations (feature/merged-site) ---
+# Never commit: dependencies, builds, local caches and databases, packages, licence-unclear PDFs.
+node_modules/
+.next/
+.vercel/
+maps-cache/
+pgdata*/
+cleancopy*/
+recovered/
+*.zip
+.claude/
+macario-implementation/backend/cache/
+macario-implementation/data/raw/opencity_signal_pdfs/
+*.pdf
+# The 67 MB development ETA model is over the 50 MB limit; regenerate it with `python -m app.ml.train_eta`.
+gowthami-implementation/backend/models/eta.joblib
+# The rules above ignore every data/ folder and *.csv. The two implementations keep small, needed data
+# files under version control, so re-include them here (later rules win).
+!macario-implementation/data/
+!macario-implementation/frontend/public/data/
+!macario-implementation/frontend/src/landing/data/
+!gowthami-implementation/data/
+!gowthami-implementation/backend/data/
+!macario-implementation/**/*.csv
+!gowthami-implementation/**/*.csv

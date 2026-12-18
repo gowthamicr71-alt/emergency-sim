@@ -1,0 +1,8 @@
+REFERENCE NOTE — EMERGENCY DISPATCH JOURNEY
+
+External source: https://rasa.com/mantle
+Consulted: 14 December 2026
+
+Observed design principle relevant to the brief: the public page frames a product explanation as a sequence of numbered stages that unfold with the reader's progression. The emergency-dispatch page borrows only this broad information-architecture idea: one response told step by step. It does not copy the reference's text, imagery, code, trademarks, UI, illustrations or signature transition.
+
+Project-specific translation: four dispatch steps (incident intake, unit assignment, route selection, run review) update one map visualization using the project's synthetic study graph and explicitly illustrative markers. Scrolling remains native and the stage can also be selected directly for keyboard, touch and reduced-motion users.

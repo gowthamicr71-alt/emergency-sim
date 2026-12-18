@@ -1,0 +1,76 @@
+                                     HUDSON CIRCLE JUNCTION, ULSOOR GATE POLICE STATION - SYNC
+
+                                              RRMR RD X KASTURABA RD                                                                                 TIMINGS DATA                                                                                                                                                                                                                                       CYCLE
+                                                                                                                                                                                                                                                                                                                                                                                                         TIME
+                                                     ROAD FROM                                                                                                       PHASE
+
+                                                                                                                                                     1            2                    3
+
+                                                    A                                  RRMR ROAD                                                     LS           P                         P
+
+                                     DATA           B                                  POLICE CORNER                                                 P         RL                      RL
+
+                                                    C                                  SIDDALINGAIAH JN                                                  L           P                       L
+                                                                                                                                                                                         87 (72)
+                                                 07:00                                 09:00                                                         45 (35)      18 (13)                112 (92)                                                                                                                                                                                                       150 (120)
+                                                                                       12:00                                                         70 (50)      18 (13)                87 (72)                                                                                                                                                                                                        200 (155)
+                                     TIMINGS     09:00                                 16:00                                                         45 (35)      18 (13)                73 (53)                                                                                                                                                                                                        150 (120)
+                                                 12:00                                 20:00                                                         109 (89)     18 (13)                87 (72)                                                                                                                                                                                                        200 (155)
+                                      weekdays   16:00                                 23:00                                                         45 (35)      18 (13)                                                                                                                                                                                                                               150 (120)
+                                      /(sunday)
+
+                                                 20:00
+
+         CO FROM P R O N L E IC R EPETROL                                                         C
+                                      BUNK
+             B                                                                      C             TWDS IAH JN
+                                                                                                                                                                                                                                                                                                                                                                                         TWDSINGA
+   TWDS                                                                                                                                                                                                                                                                                                                                                                                     DEVANGA JNSIDDALBANGALORE
+TOWNHALL                                                                                                                                                                         CITY
+                                                                                                                                                                                                                                                                                                                                                                                                                   UNITY BUILDING
+                                                                                                                                                                          CORPORATION
+                                                                                                                                                                                                                                                                                                                                                                                                                                      FROM TOWN HALL
+                                     B                                                            KANTEERAVA                                                                                                                                                                                                                                                                                                                              A
+                                                                                                      INDOOR
+                                                                             TOWER                   STADIUM
+
+                                                                                                                                                                  FROM    C
+
+                                                                                                                                                                  HUDSON
+
+                                                                                                                                               FROM
+
+                                                                                       A RRMR ROAD
+
+                                        TWDS                                                  PALLAVI
+                                     URVASHI                                                  THEATRE
+
+                                                                                                                                                                                                                                                                                                                                                                                                               B MARFROM
+                                                                                                                                                                                                                                                                                                                                                                                                                          KET
+
+                                                                                                  TIMINGS DATA
+
+                                              N.R.ROAD X P.KALINGARAO ROAD                                                                                     PHASE                   CYCLE
+                                                                                                                                                                                        TIME
+
+                                                       ROAD FROM                                                                                        1                 2
+
+                                                                                    A  TOWN HALL                                                               S          P
+
+                                              DATA                                  B  MARKET                                                           P         RL S
+
+                                                                                    C  HUDSON                                                               LS             P
+                                                                                                                                                        86 (71)
+                                                       07:00                                9:00                                                        126 (96)        64 (49)        150 (120)
+                                                                                            12:00                                                       86 (71)         74 (59)        200 (155)
+                                     TIMINGS        09:00                                   16:00                                                       126 (96)        64 (49)        150 (120)
+                                                    12:00                                   20:00                                                       86 (71)         74 (59)        200 (120)
+                                     weekdays       16:00                                   23:00                                                                       64 (49)        150 (120)
+                                      /(sunday)
+
+                                                       20:00
+
+                                     N.R. SQUARE JUNCTION, ULSOOR GATE POLICE STATION - SYNC
+
+                                                                                                                                                        130
+

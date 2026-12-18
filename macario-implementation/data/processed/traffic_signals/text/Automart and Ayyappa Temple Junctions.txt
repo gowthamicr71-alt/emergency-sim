@@ -1,0 +1,73 @@
+                                 AUTOMART JUNCTION, MADIWALA POLICE STATION - FIXED
+
+                           SARJAPUR RD X 14TH MAIN HSR LYT          TIMINGS DATA                                                                                                                                                    CYCLE
+                                                                                                                                                                                                                                      TIME
+                                                                                             PHASE
+                                                                                                                                                                                                                      4
+                                 ROAD              FROM             1                 2                   3
+
+                                 A             KORAMANGALA       R         S             S                                                                                                                            EXCLUSIVE
+                                                                                                                                                                                                                         PEDESTRIAN
+                           DATA  B             AGARA                                  LS                  L
+
+                                 C             HSR LAYOUT           L                                 RL
+
+                                 07:00             08:00            50             10                     15                                                                                                          00             075
+
+                                 08:00             11:00            80             15                     20                                                                                                          10             125
+
+                           TIMINGS 11:00           16:00            60             10                     20                                                                                                          10             100
+
+                                 16:00             21:00            80             15                     20                                                                                                          10             125
+
+                                 21:00             23:00            35             10                     10                                                                                                          00             055
+
+                           SUNDAY 07:00            22:00            50             10                     15                                                                                                          00             075
+
+                        A                                                                                     MARUTHINAGAR
+
+       FROM
+KORAMANGALA
+
+                                                                    B FROM AGARA                   A
+
+                                                                                         FROM SILK                                                                                                                                          TWDS CHECK
+                                                                                           BOARD                                                                                                                                                  POST
+
+                                 CFROM HSR
+                                                                                                                                                                                                                   BLAYOUT
+                                                                                                                            FROM
+                                                                                                                               KORAMANGALA
+
+                                                                                                                                   WATER TANK
+
+                                                                    TIMINGS DATA
+
+                                 HOSUR RD X INNER RING RD                                PHASE                                            CYCLE
+                                                                                                                                           TIME
+                                         ROAD FROM                            1                       2
+                                                                                                                            3
+
+                                            A      SILK BOARD           R          S                  P       EXCLUSIVE
+                                                                                                                 PEDESTRIAN
+                           DATA
+
+                                            B      KORAMANGALA                           R                S
+
+                                                   WATER TANK
+
+                                            07:00         08:30               90                      20      10                                                                                                                     120
+                                            08:30         11:00
+                                                                              120                     30      10                                                                                                                     160
+
+                           TIMINGS 11:00                  16:30               90                      20      10                                                                                                                     120
+                                          16:30           20:30
+                                          20:30           23:00               120                     30      10                                                                                                                     160
+
+                                                                              90                      20      10                                                                                                                     120
+
+                           SUNDAY 07:00                   22:30               90                      20      10                                                                                                                     120
+
+                                 AYYAPPA TEMPLE JUNCTION, MADIWALA POLICE STATION - FIXED
+                                                                                       84
+

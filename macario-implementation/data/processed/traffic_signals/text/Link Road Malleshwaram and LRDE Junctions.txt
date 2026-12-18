@@ -1,0 +1,70 @@
+                LINK ROAD-MALLESHWARAM JUNCTION, HIGH GROUNDS POLICE STATION - VAC
+
+                      LINK ROAD X S.C.ROAD             TIMINGS DATA                                                                                             CYCLE
+                                                                                                                                                                 TIME
+                            ROAD FROM                                     PHASE
+
+                                                                    1                                          2             3
+
+                                 A      MALLESHWARAM R L                                                       L             EXCLUSIVE
+                                                                                                                                PEDESTRIAN
+                DATA
+
+                                 B SHESHADRIPURAM                                                                     S
+
+                                 07:00  08:00                       50                                         20            15                                 085
+
+                                 08:00  12:00                       80                                         30            15                                 125
+
+                TIMINGS 12:00           16:00                       70                                         20            15                                 105
+
+                                 16:00  21:00                       70                                         30            15                                 115
+
+                                 21:00  23:00                       40                                         20            10                                 070
+
+                SUNDAY 07:00            23:00                       50                                         20            10                                 080
+
+           B                            PETROL BUNK                                                                                         FROM CHANDRIKA   B
+                                                                                          TWDS CENTRAL                                         HOTEL
+          FROM                                                                                                                                                                                   INDIRA GANDHI
+SHESHADRIPURAM                                                                                                                                                                                       MUSICAL
+                                                                                                                                                                                                    FOUNTIAN
+
+                                                                                                           FROM HIGH                                                                                                                                                                                                       C
+                                                                                                           GROUNDS
+                                                                                                                                                                                                                                                                                                                       TWDS COP
+                                                                                                                 A
+
+                FROM             A
+                   MALLESHWARAM
+                                                                                                                                                                                                                                                                                                          PLANETORIUM
+
+                                                                                                                                            TWDS             D
+                                                                                                                                               BASAWESHWARA
+
+                                                       TIMINGS DATA
+
+                                   NEHRU PLANETORIUM RD X                                                      PHASE                        CYCLE
+                                 BASAVESHWARA CIRCLE ROAD                                                                                    TIME
+
+                                        ROAD FROM                                                          1             2
+
+                                                   A   HIGH                                             R      S         P
+                                  DATA                 GROUNDS
+                                                                                                           P             LS
+                                                   B   CHANDRIKA
+                                                       HOTEL                                               70            20                 090
+                                                07:00                                                      80
+                                                08:00       08:00                                          70            30                 110
+                                 TIMINGS 11:00              11:00                                          60
+                                                16:00       16:00                                          50            25                 095
+                                                21:00       21:00                                          50
+                                 SUNDAY 07:00                23:00                                                       25                 085
+                                                             23:00
+                                                                                                                         20                 070
+
+                                                                                                                         20                 070
+
+                                 LRDE JUNCTION, HIGH GROUNDS POLICE STATION - FIXED
+                                                                             63
+

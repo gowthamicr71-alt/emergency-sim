@@ -1,0 +1,94 @@
+PUTTAMMA CHOULTRY JUNCTION-NAGARABHAVI ROAD, VIJAYA NAGAR POLICE STATION - FIXED
+
+                                                              TIMINGS DATA                                                                                    CYCLE
+                                                                                                                                                               TIME
+                                                                                    PHASE
+                                                                                                                                                               180
+                        ROAD FROM                             1                          2             3                  4                                    120
+                                                                                                                                                                150
+                        A                  VIJAYNAGAR RD      LS                         L
+
+                        B PATTEGAR PALYA                                            RL S                                  EXCLUSIVE
+                        C RAHEJA                                                                                             PEDESTRIAN
+                  DATA
+                                    APARTMENT
+                                                              LS                                       L
+
+                        D                  NAGARBHAVI                                                  RL S
+
+                       07:00                  11:00           60                    50                 60                 10
+         TIMINGS 11:00                        16:00
+                                              22:00           50                    30                 30                 10
+                       16:00
+                                                              60                         40            40                 10
+
+                                           FROM                                                                                          C  FROM
+                                              PATTEGAR                                                                                         KURUBARAHALLI
+
+                                                  PALYA
+                                           B
+
+FROM  A
+
+VIJAYANAGAR ROAD
+
+                                                                                             FROM  A
+
+                                                                                    BASAWESHWARANAGAR
+
+                                                          C
+
+                                                               FROM RAHEJA
+                                                             APARTMENT ,MAGADI
+
+                                                                                                                                                                               B FROM
+                                                                                                                                                                                   MAHALAKSHMI
+                                                                                                                                                                                        LAYOUT
+
+                                                                                                                                                                   CONTROLLER
+
+                                        D
+
+                        FROM
+                           NAGARABHAVI
+
+                                                                                                             D
+                                                                                                             FROM MODI
+                                                                                                                HOSPITAL
+
+                                                                                TIMINGS DATA                                           CYCLE
+                                                                                                                                        TIME
+                                                                                               PHASE
+                                                                                                                          5
+                        ROAD FROM                         1                     2            3         4
+
+                        A BASAWESHWAR R L S                                     LS           L
+
+                                   NAGAR
+
+                        B                  MAHALAKSHMI                          LS                     L                  EXCLUSIVE
+                                                                                                                             PEDESTRIAN
+                                           LAYOUT
+
+                  DATA
+
+                        C                  KURUBARAHALLI                                 RL S
+
+                        D                  MODI HOSPITAL  L                                            RL S
+
+                        07:00                 08:00       40                    20           20        30                 10                                  120
+
+                        08:00                 11:00       80                    30           30        40                 10                                  190
+
+                  TIMINGS 11:00               16:00       60                    20           20        30                 10                                  140
+
+                        16:00                 21:00       80                    30           30        50                 10                                  200
+
+                        21:00                 23:00       40                    20           20        25                 07                                  112
+
+                  SUNDAY 07:00                22:00       40                    20           20        30                 08                                  118
+
+      SHANKAR MUTT CIRCLE (VIJAYANAGAR) JUNCTION, VIJAYA NAGAR POLICE STATION - VAC
+
+                                                                                    141
+

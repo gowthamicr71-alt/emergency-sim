@@ -1,0 +1,77 @@
+LEPROSY HOSPITAL CIRCLE (HUNSEMARA) JUNCTION, MAGADI ROAD POLICE STATION - VAC
+
+                                                                                              TIMINGS DATA
+
+                                                                                                                     PHASE                         CYCLE
+                                                                                                                                                     TIME
+               ROAD FROM                                                                  1                      2          3
+                                                                                                                                     4
+
+               A      PRASANNA                                                            LS                                L        EXCLUSIVE
+                                                                                                                                        PEDESTRIAN
+DATA           B      BINNY MILL                                                              SR                     S
+
+               C      KARNATAKA                                                                                  L         RL
+                         BHAVAN
+              07:00                                                                       60                     60         50       10                                                                                                        180
+               08:00       08:00
+TIMINGS 11:00              11:00                                                          90                     90         60       10                                                                                                        250
+              16:00        16:00
+               21:00       21:00                                                          60                     60         50       10                                                                                                        180
+SUNDAY 07:00               23:00
+                           22:00                                                          90                     90         60       10                                                                                                        250
+
+                                                                                          60                     60         50       10                                                                                                        180
+
+                                                                                          60                     60         50       10                                                                                                        180
+
+                              FROM BINNY MILL
+                                                                                   B                                                                                                                                            FROM
+                                                                                                                                                                                                                                    MAGADI
+BH FROM KARN AV A A TA N KA                                                                                                                                                                                                             ROAD
+                  C
+                                                                                                                                                                                                                   B
+
+                                                                                                                          FROM D
+                                                                                                                     VIJAYNAGAR
+
+                                                                                                                         UNDERPASS
+
+                             AFROM                                                                                                                                                                                                                                                          UNDERPASS
+                                                                                                                                                                                                                         APRASANNA JN                                        FROM W.O.C
+                                                                                                                                                                                                                                                                                C
+                                                                                                                                     FROM
+                                                                                                                                        PRASANNA                                                                                                    CYCLE
+                                                                                                                                                                                                                                                     TIME
+KR MARKET X BAASAVANAGUDI PS                                                              TIMINGS DATA
+                                                                                                                                                                                                                                                      70
+                                                                                                                PHASE                                                                                                                                 95
+                                                                                                                                                                                                                                                      75
+      ROAD FROM                                                                       1       2                         3       4                                                                                           5                         95
+                                                                                                                                                                                                                                                      70
+      A MAGADI ROAD                                                                   L SR                                      L                                                                                                                     80
+
+      B PRASANNA JN                                                                   L SR                              L       L                                                                                           EXCLUSIVE
+      C VIJAJNAGAR                                                                                        L                                                                                                                    PEDESTRIAN
+DATA                                                                                                                                                                                                                               ON REQUEST
+
+                                                                                                                     RL S
+
+      D W.O.C. ROAD                                                                   L       L                                RL S
+
+      07:00           08:00                                                           20      20                     15         15                                                                                          10
+
+      08:00           11:00                                                           45      20                     15         15                                                                                          10
+
+TIMINGS 11:00         16:00                                                           30      15                     15         15                                                                                          10
+
+      16:00           21:00                                                           45      20                     15         15                                                                                          10
+
+      21:00           23:00                                                           20      20                     15         15                                                                                          10
+
+SUNDAY 07:30          23:00                                                           30      20                     15         15                                                                                          10
+
+      M.C.CIRCLE, MAGADI ROAD POLICE STATION - FIXED
+
+                                                                                                             90
+

@@ -1,0 +1,65 @@
+      BUTCHERY JUNCTION, ASHOK NAGAR POLICE STATION - FIXED
+
+                                                                                                                                                                                          TIMINGS DATA
+
+NEELASANDRA RD X LOWER AGRAM RD                                                                                                                                                                      PHASE                                                     CYCLE
+                                                                                                                                                                                                                                                                TIME
+              ROAD FROM                                                                                                                                                                   1      2          3
+                                                                                                                                                                                                                                                 4
+
+               A                                                                  EJIPURA                                                                                              R      S      S                                           EXCLUSIVE
+                                                                                                                                                                                                                                                    PEDESTRIAN
+DATA           B                                                                  NEELSANDRA                                                                                                     LS
+
+               C                                                                  INDIA GARAGE                                                                                            L             RL
+
+         07:00                                                                       08:30                                                                                                40     20         25                                   10                 095
+
+         08:30                                                                       11:00                                                                                                55     25         30                                   10                 120
+
+TIMINGS 11:00                                                                        17:30                                                                                                40     20         25                                   10                 095
+
+         17:30                                                                       20:30                                                                                                55     25         30                                   10                 120
+
+         20:30                                                                       23:00                                                                                                40     20         25                                   10                 095
+
+SUNDAY 07:30                                                                         22:00                                                                                                40     20         25                                   10                 095
+
+                                                                                  A  FROM EJIPURA                                                                                                                                                                   TWDS AIR
+                                                                                                                                                                                                                                                                          PORT
+
+FROM INDIA                                                                                                                                                              CONTROLLER                  FROM MOTHER                                                                      A
+  GARAGE C                                                                                                                                                                                            THERESA
+                                                                                   FROM                                                                                                                                                                                                      FROM
+                                                                               BNEELASANDRA                                                                                                                      B                                                                     NEELSANDRA
+
+                                                                                                                                                                                                                                              C
+                                                                                                                                                                                                            FROM
+                                                                                                                                                                                                                MA JO RK HNS
+                                                                                                                                                                                                                     ET ON
+
+MOTHER THERESA RD X                                                                                                                                                                       TIMINGS DATA                                                                       CYCLE
+     CAMPBELL RD JN                                                                                                                                                                                                                                                            TIME
+                                                                                                                                                                                                                   PHASE
+      ROAD FROM                                                                                                                                                                                                                                                 4
+                                                                                                                                                                                          1      2                        3
+
+      A                                                                         NEELASANDRA                                                                                         R         S      S                                               EXCLUSIVE
+                                                                                                                                                                                                                                                        PEDESTRIAN
+DATA  B                                                                         MOTHER THERESA                                                                                                   LS
+
+      C           JOHNSON MARKET                                                                                                                                                          P      P      RL S
+
+      07:00                                                                       11:00                                                                                                   20     40         40                                       10                         135
+
+      11:00                                                                       16:00                                                                                                   15     30            40                                    10                         110
+
+TIMINGS 16:00                                                                     20:00                                                                                                   20     40             40                                   10                         135
+
+      20:00                                                                       22:00                                                                                                   15     30            30                                    10                         090
+
+SUNDAY 07:30                                                                      22:00                                                                                                   15     30            30                                    10                         090
+
+CAMPBELL ROAD JUNCTION, ASHOK NAGAR POLICE STATION - FIXED
+                                                        13
+

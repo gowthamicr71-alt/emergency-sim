@@ -1,0 +1,5042 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5941775,
+     13.0952244
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 17327420,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 17327420,
+    "junction_lat": 13.0952244,
+    "junction_lon": 77.5941775,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6019168,
+     12.9599337
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 60952294,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 60952294,
+    "junction_lat": 12.9599337,
+    "junction_lon": 77.6019168,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6202156,
+     12.952415
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 61748553,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 61748553,
+    "junction_lat": 12.952415,
+    "junction_lon": 77.6202156,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5043062,
+     12.960517
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 62053503,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 62053503,
+    "junction_lat": 12.960517,
+    "junction_lon": 77.5043062,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5043695,
+     12.960513
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 62053645,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 62053645,
+    "junction_lat": 12.960513,
+    "junction_lon": 77.5043695,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5497383,
+     12.937997
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 176470763,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 176470763,
+    "junction_lat": 12.937997,
+    "junction_lon": 77.5497383,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5821331,
+     12.9577464
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 246171016,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 246171016,
+    "junction_lat": 12.9577464,
+    "junction_lon": 77.5821331,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6005936,
+     12.9284001
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 247991553,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 247991553,
+    "junction_lat": 12.9284001,
+    "junction_lon": 77.6005936,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5955342,
+     12.9459107
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 248181114,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 248181114,
+    "junction_lat": 12.9459107,
+    "junction_lon": 77.5955342,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5913354,
+     12.9538564
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 248525409,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 248525409,
+    "junction_lat": 12.9538564,
+    "junction_lon": 77.5913354,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.610479,
+     12.8929011
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 248552486,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 248552486,
+    "junction_lat": 12.8929011,
+    "junction_lon": 77.610479,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5427034,
+     12.9057665
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 248679505,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 248679505,
+    "junction_lat": 12.9057665,
+    "junction_lon": 77.5427034,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5612616,
+     12.9266364
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 248679597,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 248679597,
+    "junction_lat": 12.9266364,
+    "junction_lon": 77.5612616,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.566296,
+     12.9288776
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 248679644,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 248679644,
+    "junction_lat": 12.9288776,
+    "junction_lon": 77.566296,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5736196,
+     12.9294201
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 248680036,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 248680036,
+    "junction_lat": 12.9294201,
+    "junction_lon": 77.5736196,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5738183,
+     12.9369042
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 248776663,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 248776663,
+    "junction_lat": 12.9369042,
+    "junction_lon": 77.5738183,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5736802,
+     12.9437041
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 248808777,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 248808777,
+    "junction_lat": 12.9437041,
+    "junction_lon": 77.5736802,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5678527,
+     12.9436325
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 248808932,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 248808932,
+    "junction_lat": 12.9436325,
+    "junction_lon": 77.5678527,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.571568,
+     12.9390574
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 248809814,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 248809814,
+    "junction_lat": 12.9390574,
+    "junction_lon": 77.571568,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5666834,
+     12.9393825
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 248838859,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 248838859,
+    "junction_lat": 12.9393825,
+    "junction_lon": 77.5666834,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5736454,
+     12.916966
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 248839215,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 248839215,
+    "junction_lat": 12.916966,
+    "junction_lon": 77.5736454,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5972262,
+     12.9284545
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 249074049,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 249074049,
+    "junction_lat": 12.9284545,
+    "junction_lon": 77.5972262,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5761739,
+     12.9309078
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 249074386,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 249074386,
+    "junction_lat": 12.9309078,
+    "junction_lon": 77.5761739,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5951629,
+     12.9205437
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 249075247,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 249075247,
+    "junction_lat": 12.9205437,
+    "junction_lon": 77.5951629,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5341001,
+     12.9577314
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 249084423,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 249084423,
+    "junction_lat": 12.9577314,
+    "junction_lon": 77.5341001,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5447325,
+     12.9741233
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 249084482,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 249084482,
+    "junction_lat": 12.9741233,
+    "junction_lon": 77.5447325,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5685496,
+     12.9605005
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 249086438,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 249086438,
+    "junction_lat": 12.9605005,
+    "junction_lon": 77.5685496,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6203284,
+     12.9666398
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 251146209,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 251146209,
+    "junction_lat": 12.9666398,
+    "junction_lon": 77.6203284,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6029061,
+     12.9807434
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 254665681,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 254665681,
+    "junction_lat": 12.9807434,
+    "junction_lon": 77.6029061,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6038622,
+     12.9804068
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 254665683,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 254665683,
+    "junction_lat": 12.9804068,
+    "junction_lon": 77.6038622,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5722241,
+     12.985094
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 294082867,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 294082867,
+    "junction_lat": 12.985094,
+    "junction_lon": 77.5722241,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5742634,
+     12.9878262
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 294083863,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 294083863,
+    "junction_lat": 12.9878262,
+    "junction_lon": 77.5742634,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5739571,
+     12.9890267
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 294084044,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 294084044,
+    "junction_lat": 12.9890267,
+    "junction_lon": 77.5739571,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6002099,
+     12.9205751
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 303926963,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 303926963,
+    "junction_lat": 12.9205751,
+    "junction_lon": 77.6002099,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6226225,
+     12.9314922
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 304771894,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 304771894,
+    "junction_lat": 12.9314922,
+    "junction_lon": 77.6226225,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5284231,
+     12.9571527
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 308063843,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 308063843,
+    "junction_lat": 12.9571527,
+    "junction_lon": 77.5284231,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5207425,
+     13.0258594
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 308072410,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 308072410,
+    "junction_lat": 13.0258594,
+    "junction_lon": 77.5207425,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5183596,
+     13.0398882
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 308072451,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 308072451,
+    "junction_lat": 13.0398882,
+    "junction_lon": 77.5183596,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5486862,
+     13.0059429
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 308188550,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 308188550,
+    "junction_lat": 13.0059429,
+    "junction_lon": 77.5486862,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5486635,
+     13.006118
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 308188640,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 308188640,
+    "junction_lat": 13.006118,
+    "junction_lon": 77.5486635,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5603705,
+     13.0684068
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 308231592,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 308231592,
+    "junction_lat": 13.0684068,
+    "junction_lon": 77.5603705,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5537592,
+     13.049637
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 308231837,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 308231837,
+    "junction_lat": 13.049637,
+    "junction_lon": 77.5537592,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5447396,
+     12.9742803
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 308232847,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 308232847,
+    "junction_lat": 12.9742803,
+    "junction_lon": 77.5447396,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5339714,
+     12.9576812
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 308233404,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 308233404,
+    "junction_lat": 12.9576812,
+    "junction_lon": 77.5339714,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5769552,
+     12.9273387
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 308807795,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 308807795,
+    "junction_lat": 12.9273387,
+    "junction_lon": 77.5769552,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5932544,
+     12.910223
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 309595499,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 309595499,
+    "junction_lat": 12.910223,
+    "junction_lon": 77.5932544,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6002543,
+     13.1036366
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 331665381,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 331665381,
+    "junction_lat": 13.1036366,
+    "junction_lon": 77.6002543,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6850038,
+     13.0051531
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 343459489,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 343459489,
+    "junction_lat": 13.0051531,
+    "junction_lon": 77.6850038,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6054044,
+     12.981552
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 343594553,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 343594553,
+    "junction_lat": 12.981552,
+    "junction_lon": 77.6054044,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5659978,
+     13.0370077
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 374217314,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 374217314,
+    "junction_lat": 13.0370077,
+    "junction_lon": 77.5659978,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6407745,
+     13.066368
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 410605177,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 410605177,
+    "junction_lat": 13.066368,
+    "junction_lon": 77.6407745,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5197034,
+     13.0285308
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 419638282,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 419638282,
+    "junction_lat": 13.0285308,
+    "junction_lon": 77.5197034,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5184224,
+     13.0400737
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 426823702,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 426823702,
+    "junction_lat": 13.0400737,
+    "junction_lon": 77.5184224,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5605923,
+     13.0171281
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 426835306,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 426835306,
+    "junction_lat": 13.0171281,
+    "junction_lon": 77.5605923,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.575415,
+     12.9919113
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 427531037,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 427531037,
+    "junction_lat": 12.9919113,
+    "junction_lon": 77.575415,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5699962,
+     13.0036714
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 427593076,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 427593076,
+    "junction_lat": 13.0036714,
+    "junction_lon": 77.5699962,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5637883,
+     13.0056979
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 427593098,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 427593098,
+    "junction_lat": 13.0056979,
+    "junction_lon": 77.5637883,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5653044,
+     13.0036936
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 427593100,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 427593100,
+    "junction_lat": 13.0036936,
+    "junction_lon": 77.5653044,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5667143,
+     13.0056226
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 427593103,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 427593103,
+    "junction_lat": 13.0056226,
+    "junction_lon": 77.5667143,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5667685,
+     13.0036878
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 427593300,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 427593300,
+    "junction_lat": 13.0036878,
+    "junction_lon": 77.5667685,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5681646,
+     13.0055491
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 427593301,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 427593301,
+    "junction_lat": 13.0055491,
+    "junction_lon": 77.5681646,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5712126,
+     13.0054364
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 427593305,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 427593305,
+    "junction_lat": 13.0054364,
+    "junction_lon": 77.5712126,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5681969,
+     13.0036822
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 427593398,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 427593398,
+    "junction_lat": 13.0036822,
+    "junction_lon": 77.5681969,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.591425,
+     12.9538291
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 428457171,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 428457171,
+    "junction_lat": 12.9538291,
+    "junction_lon": 77.591425,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5680475,
+     12.968816
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 429726441,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 429726441,
+    "junction_lat": 12.968816,
+    "junction_lon": 77.5680475,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6284718,
+     12.9817204
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 431524344,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 431524344,
+    "junction_lat": 12.9817204,
+    "junction_lon": 77.6284718,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5536152,
+     13.0356131
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 431530258,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 431530258,
+    "junction_lat": 13.0356131,
+    "junction_lon": 77.5536152,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5032893,
+     13.0666836
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 433833664,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 433833664,
+    "junction_lat": 13.0666836,
+    "junction_lon": 77.5032893,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6744956,
+     13.0199989
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 442438288,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 442438288,
+    "junction_lat": 13.0199989,
+    "junction_lon": 77.6744956,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5397483,
+     13.019036
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 446782731,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 446782731,
+    "junction_lat": 13.019036,
+    "junction_lon": 77.5397483,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5542881,
+     12.9875488
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 446860594,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 446860594,
+    "junction_lat": 12.9875488,
+    "junction_lon": 77.5542881,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5544114,
+     12.9899503
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 446860595,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 446860595,
+    "junction_lat": 12.9899503,
+    "junction_lon": 77.5544114,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.536744,
+     12.968756
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 447113035,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 447113035,
+    "junction_lat": 12.968756,
+    "junction_lon": 77.536744,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5365875,
+     12.9688104
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 447113036,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 447113036,
+    "junction_lat": 12.9688104,
+    "junction_lon": 77.5365875,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5249854,
+     12.9708147
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 447114405,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 447114405,
+    "junction_lat": 12.9708147,
+    "junction_lon": 77.5249854,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5945171,
+     13.0015048
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 465232495,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 465232495,
+    "junction_lat": 13.0015048,
+    "junction_lon": 77.5945171,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6547867,
+     12.9899972
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 481750173,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 481750173,
+    "junction_lat": 12.9899972,
+    "junction_lon": 77.6547867,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5111135,
+     13.0250957
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 483412094,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 483412094,
+    "junction_lat": 13.0250957,
+    "junction_lon": 77.5111135,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5056432,
+     13.0164967
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 483412558,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 483412558,
+    "junction_lat": 13.0164967,
+    "junction_lon": 77.5056432,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6000653,
+     12.920579
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 494238032,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 494238032,
+    "junction_lat": 12.920579,
+    "junction_lon": 77.6000653,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6004325,
+     12.9284072
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 494238035,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 494238035,
+    "junction_lat": 12.9284072,
+    "junction_lon": 77.6004325,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5611722,
+     12.9264741
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 503180914,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 503180914,
+    "junction_lat": 12.9264741,
+    "junction_lon": 77.5611722,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5282455,
+     12.9452272
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 514452399,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 514452399,
+    "junction_lat": 12.9452272,
+    "junction_lon": 77.5282455,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.518236,
+     12.9364154
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 560642468,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 560642468,
+    "junction_lat": 12.9364154,
+    "junction_lon": 77.518236,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5989711,
+     12.8927588
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 560654632,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 560654632,
+    "junction_lat": 12.8927588,
+    "junction_lon": 77.5989711,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5699161,
+     12.9642875
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 570758310,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 570758310,
+    "junction_lat": 12.9642875,
+    "junction_lon": 77.5699161,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5146845,
+     13.0424606
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 571438265,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 571438265,
+    "junction_lat": 13.0424606,
+    "junction_lon": 77.5146845,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5069451,
+     13.0110014
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 574543671,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 574543671,
+    "junction_lat": 13.0110014,
+    "junction_lon": 77.5069451,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5924649,
+     13.0207682
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 582575956,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 582575956,
+    "junction_lat": 13.0207682,
+    "junction_lon": 77.5924649,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5735873,
+     12.9169544
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 699576768,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 699576768,
+    "junction_lat": 12.9169544,
+    "junction_lon": 77.5735873,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5734508,
+     12.9178047
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 699576794,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 699576794,
+    "junction_lat": 12.9178047,
+    "junction_lon": 77.5734508,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5335195,
+     12.9384949
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 699684299,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 699684299,
+    "junction_lat": 12.9384949,
+    "junction_lon": 77.5335195,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5185663,
+     12.9363437
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 699704164,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 699704164,
+    "junction_lat": 12.9363437,
+    "junction_lon": 77.5185663,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5182544,
+     12.9363084
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 699704182,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 699704182,
+    "junction_lat": 12.9363084,
+    "junction_lon": 77.5182544,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5184589,
+     13.0400432
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 701736119,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 701736119,
+    "junction_lat": 13.0400432,
+    "junction_lon": 77.5184589,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5223197,
+     13.0379678
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 774662327,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 774662327,
+    "junction_lat": 13.0379678,
+    "junction_lon": 77.5223197,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5297388,
+     13.0347707
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 858946512,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 858946512,
+    "junction_lat": 13.0347707,
+    "junction_lon": 77.5297388,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5147035,
+     13.0425321
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 1054665120,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 1054665120,
+    "junction_lat": 13.0425321,
+    "junction_lon": 77.5147035,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4991442,
+     12.9070942
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 1145362952,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 1145362952,
+    "junction_lat": 12.9070942,
+    "junction_lon": 77.4991442,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.634728,
+     12.9825502
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 1213632636,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 1213632636,
+    "junction_lat": 12.9825502,
+    "junction_lon": 77.634728,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4852963,
+     12.9247495
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 1285970595,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 1285970595,
+    "junction_lat": 12.9247495,
+    "junction_lon": 77.4852963,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5988361,
+     12.8927681
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 1419475678,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 1419475678,
+    "junction_lat": 12.8927681,
+    "junction_lon": 77.5988361,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6134432,
+     12.9318314
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 1472269371,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 1472269371,
+    "junction_lat": 12.9318314,
+    "junction_lon": 77.6134432,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5130713,
+     12.9356158
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 1487973952,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 1487973952,
+    "junction_lat": 12.9356158,
+    "junction_lon": 77.5130713,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5550879,
+     12.9948866
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 1521036326,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 1521036326,
+    "junction_lat": 12.9948866,
+    "junction_lon": 77.5550879,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.622498,
+     12.9315406
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 1620344798,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 1620344798,
+    "junction_lat": 12.9315406,
+    "junction_lon": 77.622498,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5711205,
+     12.9801453
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 1636820456,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 1636820456,
+    "junction_lat": 12.9801453,
+    "junction_lon": 77.5711205,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5709964,
+     12.9799466
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 1636820490,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 1636820490,
+    "junction_lat": 12.9799466,
+    "junction_lon": 77.5709964,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5207969,
+     13.0258942
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 1794666983,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 1794666983,
+    "junction_lat": 13.0258942,
+    "junction_lon": 77.5207969,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5496116,
+     12.9739005
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 1820431143,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 1820431143,
+    "junction_lat": 12.9739005,
+    "junction_lon": 77.5496116,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6011014,
+     12.9021347
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 1827480124,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 1827480124,
+    "junction_lat": 12.9021347,
+    "junction_lon": 77.6011014,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5695788,
+     12.915517
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 1835344809,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 1835344809,
+    "junction_lat": 12.915517,
+    "junction_lon": 77.5695788,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5716461,
+     12.9605382
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 1836940343,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 1836940343,
+    "junction_lat": 12.9605382,
+    "junction_lon": 77.5716461,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6958894,
+     13.008328
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 1837297484,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 1837297484,
+    "junction_lat": 13.008328,
+    "junction_lon": 77.6958894,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7085867,
+     13.0192839
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 1837297544,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 1837297544,
+    "junction_lat": 13.0192839,
+    "junction_lon": 77.7085867,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7085208,
+     13.0193822
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 1837297545,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 1837297545,
+    "junction_lat": 13.0193822,
+    "junction_lon": 77.7085208,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.708454,
+     13.0194832
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 1837297546,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 1837297546,
+    "junction_lat": 13.0194832,
+    "junction_lon": 77.708454,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5472159,
+     12.9306069
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 1837378093,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 1837378093,
+    "junction_lat": 12.9306069,
+    "junction_lon": 77.5472159,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6637949,
+     13.028675
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 1837693718,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 1837693718,
+    "junction_lat": 13.028675,
+    "junction_lon": 77.6637949,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6118464,
+     13.0010386
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 1837823400,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 1837823400,
+    "junction_lat": 13.0010386,
+    "junction_lon": 77.6118464,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5450151,
+     12.9675272
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 1931853240,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 1931853240,
+    "junction_lat": 12.9675272,
+    "junction_lon": 77.5450151,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5563917,
+     13.0455588
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 1952787489,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 1952787489,
+    "junction_lat": 13.0455588,
+    "junction_lon": 77.5563917,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5723829,
+     12.984492
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 2014710915,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 2014710915,
+    "junction_lat": 12.984492,
+    "junction_lon": 77.5723829,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5860545,
+     12.9307629
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 2014870742,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 2014870742,
+    "junction_lat": 12.9307629,
+    "junction_lon": 77.5860545,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6407645,
+     13.0368318
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 2125916065,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 2125916065,
+    "junction_lat": 13.0368318,
+    "junction_lon": 77.6407645,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6416555,
+     13.0395254
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 2125916087,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 2125916087,
+    "junction_lat": 13.0395254,
+    "junction_lon": 77.6416555,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5521321,
+     12.957379
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 2221301505,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 2221301505,
+    "junction_lat": 12.957379,
+    "junction_lon": 77.5521321,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5333355,
+     12.9382696
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 2224183005,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 2224183005,
+    "junction_lat": 12.9382696,
+    "junction_lon": 77.5333355,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6499056,
+     12.9246483
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 2387385680,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 2387385680,
+    "junction_lat": 12.9246483,
+    "junction_lon": 77.6499056,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5277866,
+     12.9451458
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 2402241110,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 2402241110,
+    "junction_lat": 12.9451458,
+    "junction_lon": 77.5277866,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.554974,
+     12.895065
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 2416186869,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 2416186869,
+    "junction_lat": 12.895065,
+    "junction_lon": 77.554974,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5483393,
+     13.0815132
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 2447233119,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 2447233119,
+    "junction_lat": 13.0815132,
+    "junction_lon": 77.5483393,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5482279,
+     13.0815752
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 2447233120,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 2447233120,
+    "junction_lat": 13.0815752,
+    "junction_lon": 77.5482279,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5482495,
+     13.08168
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 2447233122,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 2447233122,
+    "junction_lat": 13.08168,
+    "junction_lon": 77.5482495,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5483847,
+     13.0816898
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 2447233127,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 2447233127,
+    "junction_lat": 13.0816898,
+    "junction_lon": 77.5483847,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5484245,
+     13.0816038
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 2447233128,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 2447233128,
+    "junction_lat": 13.0816038,
+    "junction_lon": 77.5484245,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5482869,
+     13.081704
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 2447233134,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 2447233134,
+    "junction_lat": 13.081704,
+    "junction_lon": 77.5482869,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5942859,
+     13.0953061
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 2451336631,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 2451336631,
+    "junction_lat": 13.0953061,
+    "junction_lon": 77.5942859,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6000901,
+     13.1037498
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 2451336634,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 2451336634,
+    "junction_lat": 13.1037498,
+    "junction_lon": 77.6000901,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6337558,
+     13.0675577
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 2460236929,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 2460236929,
+    "junction_lat": 13.0675577,
+    "junction_lon": 77.6337558,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6066899,
+     12.9643955
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 2890442001,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 2890442001,
+    "junction_lat": 12.9643955,
+    "junction_lon": 77.6066899,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6195948,
+     12.9716577
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 2999494951,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 2999494951,
+    "junction_lat": 12.9716577,
+    "junction_lon": 77.6195948,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6099455,
+     12.9650689
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 3268824710,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 3268824710,
+    "junction_lat": 12.9650689,
+    "junction_lon": 77.6099455,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6284605,
+     12.9817896
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 3304182912,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 3304182912,
+    "junction_lat": 12.9817896,
+    "junction_lon": 77.6284605,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6374502,
+     12.9828791
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 3352035441,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 3352035441,
+    "junction_lat": 12.9828791,
+    "junction_lon": 77.6374502,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5451089,
+     12.9674905
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 3664134386,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 3664134386,
+    "junction_lat": 12.9674905,
+    "junction_lon": 77.5451089,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6201616,
+     12.9524384
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 3740962156,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 3740962156,
+    "junction_lat": 12.9524384,
+    "junction_lon": 77.6201616,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5709223,
+     12.9803996
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 3755576616,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 3755576616,
+    "junction_lat": 12.9803996,
+    "junction_lon": 77.5709223,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5716383,
+     12.9606189
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 3770161990,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 3770161990,
+    "junction_lat": 12.9606189,
+    "junction_lon": 77.5716383,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6099001,
+     12.965037
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 4044110261,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 4044110261,
+    "junction_lat": 12.965037,
+    "junction_lon": 77.6099001,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.57359,
+     12.9177361
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 4582284826,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 4582284826,
+    "junction_lat": 12.9177361,
+    "junction_lon": 77.57359,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5551716,
+     12.9949102
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 4703663956,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 4703663956,
+    "junction_lat": 12.9949102,
+    "junction_lon": 77.5551716,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5042836,
+     12.9604572
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 4798470955,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 4798470955,
+    "junction_lat": 12.9604572,
+    "junction_lon": 77.5042836,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5043336,
+     12.9604312
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 4798470956,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 4798470956,
+    "junction_lat": 12.9604312,
+    "junction_lon": 77.5043336,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4852147,
+     12.9246881
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 4813269388,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 4813269388,
+    "junction_lat": 12.9246881,
+    "junction_lon": 77.4852147,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5131021,
+     12.9610932
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 4814847103,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 4814847103,
+    "junction_lat": 12.9610932,
+    "junction_lon": 77.5131021,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5715098,
+     12.9391503
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 4830093913,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 4830093913,
+    "junction_lat": 12.9391503,
+    "junction_lon": 77.5715098,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5222791,
+     13.0376885
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 4843481807,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 4843481807,
+    "junction_lat": 13.0376885,
+    "junction_lon": 77.5222791,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5223884,
+     13.0378545
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 4843481808,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 4843481808,
+    "junction_lat": 13.0378545,
+    "junction_lon": 77.5223884,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5224241,
+     13.0379108
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 4843481809,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 4843481809,
+    "junction_lat": 13.0379108,
+    "junction_lon": 77.5224241,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5221843,
+     13.0377403
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 4843481817,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 4843481817,
+    "junction_lat": 13.0377403,
+    "junction_lon": 77.5221843,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5222885,
+     13.0379095
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 4843481818,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 4843481818,
+    "junction_lat": 13.0379095,
+    "junction_lon": 77.5222885,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5736748,
+     12.9294146
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 4867634826,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 4867634826,
+    "junction_lat": 12.9294146,
+    "junction_lon": 77.5736748,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5612493,
+     12.9264594
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 4872113219,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 4872113219,
+    "junction_lat": 12.9264594,
+    "junction_lon": 77.5612493,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5696524,
+     12.9155276
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 4872132537,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 4872132537,
+    "junction_lat": 12.9155276,
+    "junction_lon": 77.5696524,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6004298,
+     12.9283242
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 5346843765,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 5346843765,
+    "junction_lat": 12.9283242,
+    "junction_lon": 77.6004298,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5972251,
+     12.9283762
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 5346843768,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 5346843768,
+    "junction_lat": 12.9283762,
+    "junction_lon": 77.5972251,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5971606,
+     12.9283778
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 5346843769,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 5346843769,
+    "junction_lat": 12.9283778,
+    "junction_lon": 77.5971606,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5932548,
+     12.9101641
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 5354313548,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 5354313548,
+    "junction_lat": 12.9101641,
+    "junction_lon": 77.5932548,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5659323,
+     13.0369592
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 5392852814,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 5392852814,
+    "junction_lat": 13.0369592,
+    "junction_lon": 77.5659323,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.521822,
+     13.0379385
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 6033543910,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 6033543910,
+    "junction_lat": 13.0379385,
+    "junction_lon": 77.521822,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5146345,
+     13.0422722
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 6033543943,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 6033543943,
+    "junction_lat": 13.0422722,
+    "junction_lon": 77.5146345,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6006481,
+     13.1036285
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 6131746732,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 6131746732,
+    "junction_lat": 13.1036285,
+    "junction_lon": 77.6006481,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.512996,
+     12.9355069
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 6144112170,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 6144112170,
+    "junction_lat": 12.9355069,
+    "junction_lon": 77.512996,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6228196,
+     13.0345791
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 6197117882,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 6197117882,
+    "junction_lat": 13.0345791,
+    "junction_lon": 77.6228196,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5943951,
+     13.0014697
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 6457608221,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 6457608221,
+    "junction_lat": 13.0014697,
+    "junction_lon": 77.5943951,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.566273,
+     12.9287775
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 6681243367,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 6681243367,
+    "junction_lat": 12.9287775,
+    "junction_lon": 77.566273,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6374258,
+     12.9829593
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 6901551440,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 6901551440,
+    "junction_lat": 12.9829593,
+    "junction_lon": 77.6374258,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5185469,
+     12.9364416
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 6932109139,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 6932109139,
+    "junction_lat": 12.9364416,
+    "junction_lon": 77.5185469,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5944124,
+     13.0014174
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 6949633168,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 6949633168,
+    "junction_lat": 13.0014174,
+    "junction_lon": 77.5944124,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5945315,
+     13.0014563
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 6949633169,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 6949633169,
+    "junction_lat": 13.0014563,
+    "junction_lon": 77.5945315,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5736757,
+     12.9294684
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 7180450199,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 7180450199,
+    "junction_lat": 12.9294684,
+    "junction_lon": 77.5736757,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.576133,
+     12.9308255
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 7287984425,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 7287984425,
+    "junction_lat": 12.9308255,
+    "junction_lon": 77.576133,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5762084,
+     12.9308245
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 7287984426,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 7287984426,
+    "junction_lat": 12.9308245,
+    "junction_lon": 77.5762084,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5761017,
+     12.9309086
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 7287984441,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 7287984441,
+    "junction_lat": 12.9309086,
+    "junction_lon": 77.5761017,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4852728,
+     12.9246736
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 7289130033,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 7289130033,
+    "junction_lat": 12.9246736,
+    "junction_lon": 77.4852728,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5837206,
+     12.930819
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 7290547276,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 7290547276,
+    "junction_lat": 12.930819,
+    "junction_lon": 77.5837206,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5971622,
+     12.9284569
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 7290764570,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 7290764570,
+    "junction_lat": 12.9284569,
+    "junction_lon": 77.5971622,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6005903,
+     12.9283223
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 7291335557,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 7291335557,
+    "junction_lat": 12.9283223,
+    "junction_lon": 77.6005903,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6637365,
+     13.0287432
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 7404474556,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 7404474556,
+    "junction_lat": 13.0287432,
+    "junction_lon": 77.6637365,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6104465,
+     12.8928284
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 7466248765,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 7466248765,
+    "junction_lat": 12.8928284,
+    "junction_lon": 77.6104465,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5736204,
+     12.9294738
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 7484168009,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 7484168009,
+    "junction_lat": 12.9294738,
+    "junction_lon": 77.5736204,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5435419,
+     12.9305792
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 9339539331,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 9339539331,
+    "junction_lat": 12.9305792,
+    "junction_lon": 77.5435419,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5072593,
+     13.0566128
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 9691908049,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 9691908049,
+    "junction_lat": 13.0566128,
+    "junction_lon": 77.5072593,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5640809,
+     13.0393364
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 9817001114,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 9817001114,
+    "junction_lat": 13.0393364,
+    "junction_lon": 77.5640809,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5943934,
+     13.0952044
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 9880815311,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 9880815311,
+    "junction_lat": 13.0952044,
+    "junction_lon": 77.5943934,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5698151,
+     12.9641286
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 9939398569,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 9939398569,
+    "junction_lat": 12.9641286,
+    "junction_lon": 77.5698151,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5696055,
+     12.9640617
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 9939398599,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 9939398599,
+    "junction_lat": 12.9640617,
+    "junction_lon": 77.5696055,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5695538,
+     12.9641751
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 9939407828,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 9939407828,
+    "junction_lat": 12.9641751,
+    "junction_lon": 77.5695538,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6218381,
+     13.03192
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 10187842628,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 10187842628,
+    "junction_lat": 13.03192,
+    "junction_lon": 77.6218381,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5033502,
+     13.0666816
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 10274940012,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 10274940012,
+    "junction_lat": 13.0666816,
+    "junction_lon": 77.5033502,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5659484,
+     13.0370702
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 10684982315,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 10684982315,
+    "junction_lat": 13.0370702,
+    "junction_lon": 77.5659484,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5658846,
+     13.0370192
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 10684982316,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 10684982316,
+    "junction_lat": 13.0370192,
+    "junction_lon": 77.5658846,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5641214,
+     13.039395
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 10687622732,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 10687622732,
+    "junction_lat": 13.039395,
+    "junction_lon": 77.5641214,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5613573,
+     12.9266231
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 10783997175,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 10783997175,
+    "junction_lat": 12.9266231,
+    "junction_lon": 77.5613573,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6228731,
+     13.0345607
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 10786947292,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 10786947292,
+    "junction_lat": 13.0345607,
+    "junction_lon": 77.6228731,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6006196,
+     13.103509
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 10975890137,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 10975890137,
+    "junction_lat": 13.103509,
+    "junction_lon": 77.6006196,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5927832,
+     13.0738288
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 11212228043,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 11212228043,
+    "junction_lat": 13.0738288,
+    "junction_lon": 77.5927832,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6210916,
+     13.0303934
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 11385066517,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 11385066517,
+    "junction_lat": 13.0303934,
+    "junction_lon": 77.6210916,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5813058,
+     12.9729405
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 11420343302,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 11420343302,
+    "junction_lat": 12.9729405,
+    "junction_lon": 77.5813058,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5929181,
+     13.0738237
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 11449187227,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 11449187227,
+    "junction_lat": 13.0738237,
+    "junction_lon": 77.5929181,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5604202,
+     12.9217167
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 11846423573,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 11846423573,
+    "junction_lat": 12.9217167,
+    "junction_lon": 77.5604202,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6071815,
+     12.9934405
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 12139153728,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 12139153728,
+    "junction_lat": 12.9934405,
+    "junction_lon": 77.6071815,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5837174,
+     12.930726
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 12351736608,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 12351736608,
+    "junction_lat": 12.930726,
+    "junction_lon": 77.5837174,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5296348,
+     13.0345719
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 12353375375,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 12353375375,
+    "junction_lat": 13.0345719,
+    "junction_lon": 77.5296348,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5551648,
+     12.8949652
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 12635606375,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 12635606375,
+    "junction_lat": 12.8949652,
+    "junction_lon": 77.5551648,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5367643,
+     12.968814
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 13930728384,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 13930728384,
+    "junction_lat": 12.968814,
+    "junction_lon": 77.5367643,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5366083,
+     12.9688622
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 13930728385,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 13930728385,
+    "junction_lat": 12.9688622,
+    "junction_lon": 77.5366083,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5574181,
+     13.0348833
+    ]
+   },
+   "properties": {
+    "kind": "traffic_signal",
+    "state": "real_location_timing_not_simulated",
+    "source": "OpenStreetMap",
+    "osm_id": 14334602754,
+    "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+    "junction_node": 14334602754,
+    "junction_lat": 13.0348833,
+    "junction_lon": 77.5574181,
+    "distance_to_junction_m": 0.0,
+    "associated": true,
+    "retrieved": "2026-12-06"
+   }
+  }
+ ]
+}

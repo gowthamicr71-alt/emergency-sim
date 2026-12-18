@@ -1,0 +1,83 @@
+FIRE FORCE JUNCTION (WCR 72ND CROSS JN) RAJAJINAGAR - KAMAKSHIPALYA POLICE STATION
+
+                                                                                                                     TIMINGS DATA
+
+                                                                                                                             PHASE                                                    CYCLE
+                                                                                                                                                                                       TIME
+
+                    ROAD FROM                                                  1                                         2       3             4                                5
+
+                       A                           YESWANTHPUR             RL S                                          LS                    L
+
+                       B                           VIJAYA NAGAR                                                          L S RL S                                    EXCLUSIVE
+                                                                                                                                                                        PEDESTRIAN
+              DATA
+
+                       C                           RAJAJI NAGAR                                                                  L         RL S
+
+                                                   72ND CROSS
+
+                       D                           5TH CROSS
+
+                                                                    WOC
+
+                    07:00                                           08:00      15                                        35      15            25                    10                                                                                                                                                         100
+
+                    08:00                                           10:30      20                                        40      20            30                    10                                                                                                                                                         120
+
+              TIMINGS 10:30                                         16:00      15                                        35      15            20                    10                                                                                                                                                         095
+
+                    16:00                                           20:00      20                                        40      20            30                    10                                                                                                                                                         120
+
+                    20:00                                           22:00      15                                        35      15            20                               00                                                                                                                                              085
+
+              SUNDAY 08:00                                          22:00      15                                        35      15            20                    10                                                                                                                                                         095
+
+                                                   FROM                                                                                                              FROM
+                                                      VIJAYA NAGAR                                                                                                      KOTTIGEPALYA
+
+          C                                        B                                                                                                             A
+
+ 72ND CROSS                                                                                       5TH CROSS WEST OF                                                                                                     FROM
+RAJAJI NAGAR                                                                                            CHORD ROAD                                                                                                 NAGARABAVI
+
+                                                                                                                                FROM                                                                         C
+                                                                                                                             KENGUNTE D
+
+                    SERVICE ROAD                                                                                                                                                                                                                                                                                         NOTE:FROM KENGERI
+                                   FROM          A
+                                      YESHWANTPUR
+                                                                                                                                                                                                                                      B
+
+                                                                                                                     TIMINGS DATA                                                     CYCLE
+                                                                                                                                                                                       TIME
+                                                                                                                                    PHASE
+                                                                                                                                                                                       135
+                    ROAD FROM                                              1                                         2       3             4                     5                     145
+                                                                                                                                                                                       135
+                    A                              KOTTIGEPALYA            RL S                                              L                                                         148
+                                                                                                                                                                                       132
+                    B                              KENGERI                                                           RLS                   L                     EXCLUSIVE             135
+                                                                                                                                                                    PEDESTRIAN
+              DATA
+
+                    C                              NAGARBAVI                                                         L       RL S
+
+                    D                              KENGUNTTE               L                                                             RLS
+
+                    07:00                          09:00                   40                                        40      30            15                    10
+
+                    09:00                          12:00                   45                                        45      30            15                    10
+
+              TIMINGS 12:00                        17:00                   40                                        40      30            15                    10
+
+                    17:00                          20:00                   50                                        43      30            15                    10
+
+                    20:00                          22:00                   40                                        40      30            15                    07
+
+              SUNDAY 07:00                         09:00                   40                                        40      30            15                    10
+
+              RING ROAD NEAR KENGUNTE JUNCTION, KAMAKSHIPALYA POLICE STATION - FIXED
+
+                                                                                                                        77
+

@@ -1,0 +1,63 @@
+            HESARAGATTA CROSS JUNCTION, PEENYA POLICE STATION - FIXED
+
+                                                                                               TIMINGS DATA                                                  OFFSET                  CYCLE
+                                                                                                                                                                                      TIME
+                                                                                                              PHASE
+
+         ROAD FROM                                                                     1       2                  3                    4
+
+         A         TUMKUR                                                              LS                         L
+
+         B         YESHWANTPUR                                                             SR      S                                EXCLUSIVE
+                                                                                                                                       PEDESTRIAN
+         C         HESARGHATTA                                                                 L              RL
+
+DATA
+
+         PED CONCURRENT
+
+         07:00                                                           23:00         70      30                 50                15                                               165
+
+TIMINGS
+
+                                                                                                                                                                     D  FROM PEENYA
+                                                                                                                                                             C
+                 B                                                                             A FROM TUMKUR          FROM B
+       FROM
+YESHWANTPUR                                                                                                           YESHWANTHPUR
+
+                                                                      C                                                                                                                     A FROM TUMKUR
+
+                FROM                                                                                                                               FROM HMT
+                   HESARGHATTA
+
+                                                                                                   TIMINGS DATA                                                                                   CYCLE
+                                                                                                                                                                                                   TIME
+                                                                                                                    PHASE
+                                                                                                                                                                                     5
+            ROAD FROM                                                                      1                  2       3             4
+
+                A                                                        TUMKUR            RL S               LS      L
+
+                B                                                        YESHWANTHPUR                         LS                    L                        EXCLUSIVE
+                                                                                                                                                                PEDESTRIAN
+DATA
+
+                C                                                        HMT                                          RL S
+
+                D                                                        PEENYA            L                                        RL S
+
+         06:30                                                                08:00        15                 70      30            30                                  10           155
+                                                                                                                                                                                     165
+         08:00                                                                10:00        15                 60      40            35                                  15           170
+                                                                                                                                                                                     175
+TIMINGS 10:00                                                                 17:00        15                 60      35            45                                  15            160
+
+         17:00                                                                20:30        15                 60      35            50                                  15
+
+         20:30                                                                23:00        15                 75      25            30                                  15
+
+JALAHALLI CROSS (SM CIRCLE) JUNCTION, PEENYA POLICE STATION - FIXED
+
+                                                                                                              105
+

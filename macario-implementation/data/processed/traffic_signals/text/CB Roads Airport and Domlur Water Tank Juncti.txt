@@ -1,0 +1,80 @@
+      CB ROAD AIRPORT JUNCTION, ULSOOR POLICE STATION - FIXED
+
+AIRPORT RD X CAMBRIDGE RD                                                    TIMINGS DATA                                                                                                     CYCLE
+                                                                                                                                                                                               TIME
+         ROAD FROM                                                                                PHASE
+                                                                                                                                                                               4
+                                                                             1                                  2                    3
+
+                   A                                       ASC CENTRE        LS                                                      L                         EXCLUSIVE
+                                                                                                                                                                  PEDESTRIAN
+DATA               B                                       HAL AIRPORT              SR                              S
+
+                   C                                    ULSOOR                                                  L                 RL
+
+              07:00                                            08:00         60                                 40                30                           05                   135
+              08:00                                            11:00
+TIMINGS 11:00                                                  17:00         100                                40                30                           08                   178
+              17:00                                            21:00
+              21:00                                            23:00         60                                 40                30                           07                   137
+SUNDAY 07:00                                                   22:30
+                                                                             100                                40                30                           08                   178
+
+                                                                             50                                 30                30                           00                   110
+
+                                                                             60                                 40                30                           06                   136
+
+                                                                                                                                                           C   FROM
+                                                                                                                                                                  SHANTISAGAR
+
+FROM                                                                                                    A                      B
+AIRP HAL                                                                     FROM ASC CENTRE
+                                                                                                                    FROM HAL
+      ORT                                                                                                            AIRPORT
+           B
+                                                                                                                                                                                           FROM CB
+       HOSP COMMAND IT O AL                                                                                                                                                                JUNCTION
+                                                     C                                                                                                                                  A
+
+                                                                                                                                                                                    WATER
+                                                                                                                                                                                     TANK
+
+      FROM ULSOOR                                                                                                                 DOMLUR     D
+
+                                                                                                                                  BUS STAND     FROM
+                                                                                                                                                   DOMLUR
+
+      OLD AIRPORT RD X DOMLUR RD                                                TIMINGS DATA                                                                             CYCLE
+                                                                                                                                                                           TIME
+                 ROAD FROM                                                                              PHASE
+                                                                                                                                                           4
+                                                                                 1                              2                 3
+
+                                                        A      CB ROAD              S                                             L
+
+                                                        B      HAL AIRPORT       LS                             L                                          EXCLUSIVE
+                                                                                                                                                              PEDESTRIAN
+      DATA
+
+                                                        C      SHANTI SAGAR                                RL
+
+                                                        D      DOMLUR BUS                                                         RL S
+
+                                                               STAND
+
+                                                        07:00   08:00           60                              25                25                       10                  120
+
+                                                        08:00   11:00           90                              25                30                       10                  155
+
+      TIMINGS 11:00                                             16:00           70                              25                30                       10                  135
+
+                                                        16:00   20:30           90                              25                30                       10                  155
+
+                                                        20:30   23:00           60                              25                25                       07                  117
+
+      SUNDAY 07:00                                              22:30           60                              25                25                       10                  120
+
+      DOMLUR WATER TANK JUNCTION, ULSOOR POLICE STATION - FIXED
+
+                                                                                                           125
+

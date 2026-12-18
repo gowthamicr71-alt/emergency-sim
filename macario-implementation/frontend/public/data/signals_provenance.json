@@ -1,0 +1,36 @@
+{
+  "layer": "traffic_signals",
+  "sources": [
+    {
+      "name": "OpenCity Bengaluru traffic signal data",
+      "url": "https://data.opencity.in/dataset/bengaluru-city-traffic-signal-data",
+      "status": "attempted; HTTP 403 on automated access; NOT used",
+      "note": "Not bypassed. Supply the dataset files manually to replace the OSM fallback. Licence not verified because the dataset page could not be read."
+    },
+    {
+      "name": "OpenStreetMap highway=traffic_signals",
+      "source_file": "maps-cache/signals/osm_signal_nodes_city.json",
+      "status": "used (fallback and supplement)",
+      "retrieved": "2026-12-06",
+      "licence": "ODbL 1.0",
+      "attribution": "Map data (c) OpenStreetMap contributors, ODbL 1.0",
+      "method": "extracted from the cached city road graph, no live Overpass query"
+    }
+  ],
+  "signals_in_source": 219,
+  "signals_written": 219,
+  "rejected": {
+    "duplicate_osm_id": 0,
+    "non_finite": 0,
+    "outside_city_box": 0
+  },
+  "associated_within_m": 50.0,
+  "associated": 219,
+  "unassociated": 0,
+  "distance_to_junction_m": {
+    "median": 0.0,
+    "max": 0.0
+  },
+  "coverage_caveat": "OSM tags are incomplete; this is not a complete census of signals in Bengaluru.",
+  "generated_at": "2026-12-06T13:02:40+00:00"
+}

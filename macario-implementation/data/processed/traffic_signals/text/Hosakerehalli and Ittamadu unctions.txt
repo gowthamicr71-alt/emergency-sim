@@ -1,0 +1,66 @@
+         HOSAKEREHALLI JUNCTION, BANASHANKARI POLICE STATION - VAC
+
+OLD AIRPORT RD X DOMLUR RD                                                                                 TIMINGS DATA                                                                                                                                                                     CYCLE
+                                                                                                                                                                                                                                                                                              TIME
+           ROAD FROM                                                                                                              PHASE
+                                                                                                                                                                                                                                                                               4
+                                                                                                           1      2                         3
+
+                     A                   NCERT                                                          R      S      S                                                                                                                                                        EXCLUSIVE
+                                                                                                                                                                                                                                                                                  PEDESTRIAN
+DATA                 B                   NAYANDAHALLI                                                             LS                        L
+
+                     C                   BYTARAYANAPURA                                                    L                                RL
+
+         07:00                           09:00                                                             20     20                       15                                                                                                                                  10                  065
+
+         09:00                           11:00                                                             40     40                       30                                                                                                                                  10                  120
+
+TIMINGS  11:00                           17:00                                                             30     30                       20                                                                                                                                  10
+
+                                                                                                                                                                                                                                                                                                   090
+
+         17:00                           21:00                                                             40     40                       30                                                                                                                                  10                  120
+
+SUNDAY 08:00                             21:00                                                             30     30                       20                                                                                                                                  10                  090
+
+                           FROM          B
+                        NAIYANDANAHALLI                                                                                                                                                                                                                                     B
+
+                                                                                                                                                                          FROM
+                                                                                                                                                                       KATRIGUPPE
+
+                                                                                                  FROM                                         CONTROLLER                                                                                         FROM ITAMADU
+                                                                                 HOSKEREHALLI C                                                                                                                                                                C
+
+      A                                                                                                                                                                A
+
+         FROM NCERT                                                                                                                                        FROM NCERT
+
+ITTAMADU MAIN RD X NEAR NCERT JN                                                                           TIMINGS DATA                                                             CYCLE
+                                                                                                                                                                                      TIME
+                                                                                                                                 PHASE
+                                                                                                                                                                       4
+                        ROAD FROM                                                                          1      2                     3
+
+                        A                NCERT                                                          R      S      S                                                EXCLUSIVE
+                                                                                                                                                                          PEDESTRIAN
+DATA                    B                KATRIGUPPE                                                               LS                    L
+
+                        C                ITAMADU                                                           L             RL
+
+               07:00                            08:00                                                      30     50                    20                             10                                                                                                                     110
+               08:00                            11:00
+TIMINGS 11:00                                   16:00                                                      30     70                    25                             10                                                                                                                     135
+               16:00                            21:00
+               21:00                            23:00                                                      30     50                    20                             10                                                                                                                     110
+SUNDAY 07:30                                    22:30
+                                                                                                           30     70                    25                             10                                                                                                                     135
+
+                                                                                                           30     50                    20                             10                                                                                                                     110
+
+                                                                                                           30     50                    20                             10                                                                                                                     110
+
+                     ITTAMADU JUNCTION, BANASHANKARI POLICE STATION - VAC
+                                                                       22
+

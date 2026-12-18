@@ -1,0 +1,76 @@
+                       HOPE FARM JUNCTION, WHITE FIELD POLICE STATION - FIXED
+
+                ITPL RD X CHANNASANDRA                               TIMINGS DATA                                                                                                                                                    CYCLE
+                                                                                                                                                                                                                                       TIME
+                                                                                    PHASE
+                                                                                                                                                                                                                       5
+                ROAD FROM                          1                 2     3                4
+
+                   A        ITPL                   RL S                                     L
+
+                   B        CHANNASANDRA                             RL S  L                                                                                                                                           EXCLUSIVE
+                                                                                                                                                                                                                          PEDESTRIAN
+          DATA
+
+                   C        WHITEFIELD             L                       RL S
+
+                   D        KADUGODI                                 L                      RL S
+
+                07:00             08:00            40                30    40               40                                                                                                                         10                            160
+
+                08:00             12:00            80                50    40               40                                                                                                                         10                            220
+
+          TIMINGS 12:00           16:00            50                40    40               40                                                                                                                         08                            178
+
+                16:00             21:00            80                50    40               40                                                                                                                         10                            220
+
+                21:00             22:00            40                30    40               40                                                                                                                         07                            157
+
+          SUNDAY 07:00            21:30            40                30    40               40                                                                                                                         08                            158
+                                  FROM
+                            B        CHANNASANDRA                                                                                                                                                                                     FROM SAINAGAR
+                                                                                                                                                                                                                       D
+
+     D                                                                                   A
+                                                                           FROM VARTHUR
+   FROM
+KADUGODI
+
+                                                   FROM WHITE FIELD
+
+                                                    C
+
+                                                                                                                                                                                                                                                          B FROM MARATHALLI
+
+                   FROM     A                                                                                                                                                                               FROM ITPL
+                      ITPL                                                                                                                                                                                 C
+
+          MARATHAHALLI RD X VARTHUR RD                               TIMINGS DATA                                                                                                                                                                    CYCLE
+                                                                                                                                                                                                                                                      TIME
+                                                                                    PHASE
+                                                                                                                                                                                                                                                      210
+                ROAD FROM                          1                 2     3                4                                                                                                                          5                              145
+                                                                                                                                                                                                                                                      210
+                A           VARTHUR                RL S              LS                                                                                                                                                                               132
+                                                                                                                                                                                                                                                      132
+                B           MARATHALLI                               LS    L                L                                                                                                                          EXCLUSIVE
+                                                                                                                                                                                                                          PEDESTRIAN
+          DATA
+
+                C           ITPL                   L                       RL S
+
+                D           SAI NAGAR                                                       RL S
+
+                07:00             11:00            30                70    70               30                                                                                                                         10
+
+                11:00             16:00            30                50    45               10                                                                                                                         10
+
+          TIMINGS 16:00 21:00 30                                     50    90               30                                                                                                                         10
+
+                21:00             23:00            25                45    45               10                                                                                                                         07
+
+          SATURDAY & SUNDAY 07:00 22:00 25                           45    45               10                                                                                                                         07
+
+                KUNDENAHALLI GATE JUNCTION, WHITE FIELD POLICE STATION - FIXED
+                                                                        144
+

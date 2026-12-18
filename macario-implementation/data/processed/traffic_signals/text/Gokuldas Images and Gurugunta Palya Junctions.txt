@@ -1,0 +1,58 @@
+GOKULDAS IMAGES JUNCTION, YESHVANTAPUR POLICE STATION - ROAD WIDENING
+
+                                                                               TIMINGS DATA                                                             CYCLE
+                                                                                                                                                         TIME
+                                                                                              PHASE
+                                                                                                                                           5
+                               ROAD FROM                      1                   2                           3         4
+                                                             LS
+                               A  GURGUNTEPALYA                                   LS                                    L                  EXCLUSIVE
+                                                             10                                                                               PEDESTRIAN
+DATA                           B  JALAHALLI CROSS            15                      SR                              S
+                                                             15
+                 C                KANTEERAVA                                                                  L         RL
+                                  STUDIO
+              07:00                                                            50                             40        30                 10                  140
+TIMINGS 08:00                          08:00
+                                       21:00                                   75                             50        60                 10                  210
+              21:00                    23:00
+                                                                               50                             40        30                 10                  145
+
+                            B
+
+FROM JALAHALLI
+       CROSS
+
+                                                             A   FROM                                      A
+
+                                                                GURGUNTEPALYA               FROM
+                                                                                     YESHWANTPUR
+
+                                                                                                                                                                    FROM TUMKUR
+
+                                                                                                                                                                           ROAD
+                                                                                                                                                                                          B
+
+                                     C
+                                  FROM
+                                     KANTEERAVA                                                                             FROM BEL
+                                                                                                                               CIRCLE
+                                         STUDIO
+
+                                                             TIMINGS DATA                                                   C
+
+                                                                                         PHASE                                              CYCLE
+                                                                                                                                             TIME
+                                  ROAD FROM                                    1                                  2            3
+
+                                  A              YESHWANTHPUR                        S                                      EXCLUSIVE
+                                                                                                                               PEDESTRIAN
+DATA                              B              TUMKUR                        LS                                 L
+
+                 C                               BEL CIRCLE                             RL
+TIMINGS 07:00
+                                                      23:00            60                                        60         15                            135
+
+GURUGUNTA PALYA JUNCTION, YESHVANTAPUR POLICE STATION - ROAD WIDENING
+                                                                        152
+

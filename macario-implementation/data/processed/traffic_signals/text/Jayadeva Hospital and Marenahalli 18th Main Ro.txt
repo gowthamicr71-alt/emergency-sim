@@ -1,0 +1,76 @@
+                   JAYADEVA HOSPITAL (BTM LAYOUT), MICO LAYOUT POLICE STATION - FIXED
+
+                   100FT RING RD X BANNERUGHATTA RD                                      TIMINGS DATA                                                                                                       CYCLE
+                                                                                                                                                                                                              TIME
+                                 ROAD FROM                                                                   PHASE
+                                                                                                                                                                                               4
+                                                                                      1      2                                                                             3
+
+                                               A            16TH MAIN     RL S
+
+                                               B GURAPANNAPALYA                       L      RL S                                                                          L   EXCLUSIVE
+                                                                                                                                                                                  PEDESTRIAN
+                         DATA
+
+                                               C            EAST END                                                                                                       RL
+
+                                               D            G.D.MARA                         UL                                                                            L
+
+                                               07:00        08:00                     50     20                                                                            20  10                             100
+
+                                               08:00        11:00                     70     25                                                                            40  10                             145
+
+                   TIMINGS 11:00                            16:00                     50     30                                                                            30  08                             118
+
+                                               16:00        21:00                     80     30                                                                            40  10                             160
+
+                                               21:00        23:00                     40     20                                                                            10  07                             077
+
+                   SUNDAY 07:00                             22:30                     50     20                                                                            20  07                             097
+
+                                               FROM
+                                                  G.D.MARA
+                                               D
+                A                                                                                                                                               PAI HOTEL
+
+FROM BTM 16TH                                                                                                                                      FROM RAGI
+        MAIN                                                                                                                                           GUDDA
+                                                                                                                                                                    A
+
+                                                                       C                                                                                                                                                                         FROM
+                                                                                                                                                                                                                                            ARVINDA JN
+                                                                       FROM EAST END                                                                                                                                                   B
+
+                                                                                                                                                                                                                        PETROL BUNK
+
+                         B  FROM                                                                                                                                               FROM JAYANAGAR  C
+                               GURAPPANAPALYA                                                                                                                                     'T' BLOCK
+
+                                                                          TIMINGS DATA
+
+                   RING RD X 18TH MAIN JAYANAGAR                                                 PHASE                                                                                                         CYCLE
+                                                                                                                                                                                                                 TIME
+                            ROAD FROM                                     1                  2                                                                             3
+                                                                                                                                                                                                  4
+
+                               A                  RAGI GUDDA           R                  S      S                                                                                             EXCLUSIVE
+                                                                                                                                                                                                  PEDESTRIAN
+                   DATA        B                  ARVINDA JN                                 LS                                                                            L
+
+                                    C              JAYANAGAR 'T'          L                         RL
+                                                         BLOCK
+                                 07:00                                    25                 30                                                                            20                  10                  085
+                                 08:00                 08:00
+                   TIMINGS 11:00                       11:00              40                 60                                                                            30                  10             140
+                                 17:00                 17:00
+                                  21:00                21:00              30                 40                                                                            25                  07             102
+                   SUNDAY 07:00                         23:00
+                                                       22:00              50                 40                                                                            30                  10             130
+
+                                                                          25                 30                                                                            15                  07                  077
+
+                                                                          25                 30                                                                            20                  07                  082
+
+                   MARENAHALLI 18TH MAIN PETROL BUNK JUNCTION, MICO LAYOUT POLICE STATION -
+                                                                                  102
+

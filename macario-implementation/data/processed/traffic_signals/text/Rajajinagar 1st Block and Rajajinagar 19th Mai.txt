@@ -1,0 +1,86 @@
+RAJAJINAGAR 1ST BLOCK JUNCTION, MALLESHWARAM POLICE STATION - VAC
+
+                                                                                                              TIMINGS DATA                                                                  CYCLE
+                                                                                                                                                                                             TIME
+                                                                                                                                  PHASE
+                                                                                                                                                                                             145
+      ROAD FROM                                                                                         1               2            3     4                        5                         205
+                                                                                                                                                                                             145
+      A                                                                            NAVRANG              RL S                         L                                                        205
+                                                                                                                                                                                             140
+      B                                                                            YESHWANTHPUR                         RL S               L                        EXCLUSIVE                 205
+                                                                                                                                                                       PEDESTRIAN
+DATA
+
+      C                                                                            KURUBARAHALLI                        L     RL S
+
+      D                                                                            DR.RAJKUMAR          L                                  RL S
+
+                                                                                      ROAD
+
+      07:00                                                                           08:00             35              35           20    45                       10
+
+      08:00                                                                           11:00             50              50           35    60                       10
+
+TIMINGS 11:00                                                                         16:30             35              35           20    45                       10
+
+      16:30                                                                           21:00             50              50           35    60                       10
+
+      21:00                                                                           23:00             35              35           20    45                       05
+
+SUNDAY 07:30                                                                          22:30             50              50           35    60                       10
+
+                                                                                   D  FROM DR.
+                                                                                         RAJKUMAR ROAD
+                                                                                                                                                                          FROM
+                                                                                                                                                                             RAJAJINGR ESI
+
+                                                                                                                                                                                 HOSPITAL
+
+                                                                                                                                                                       C
+
+              FROM                                                                                      FROM NAVRANG A        NAVRANG A
+
+B YESHWANTHPUR                                                                                                                                                                                                         FROM MODI HOSPITAL
+                                                              C
+                                                                                                                                                                                                                  B
+
+                                                                                                                                                                                            CONTROLLER
+
+                                                                 FROM
+                                                                    KURUBARAHALLI
+
+                                                                                                                                                 DFROM
+                                                                                                                                                     RAJAJINGR 1ST
+
+                                                                                                                                                         BLOCK
+
+                                                                                                        TIMINGS DATA                                        CYCLE
+                                                                                                                                                              TIME
+                                                                                                                              PHASE
+                                                                                                                                              4
+      ROAD FROM                                                                                         1               2               3
+
+                                                                 A                 NAVRANG              RL S            LS
+
+                 B                                                                 MODI HOSPITAL                        LS
+ DATA
+                                                                                   RAJAJINGR                                  RL S
+                 C                                                                 ESI HOSPITAL
+                                                                                   RAJAJINGR                                               RL S
+                 D                                                                 1ST BLOCK
+                                                                                                        22              52           30    24                       140
+              06:30                                                                      08:30
+              08:30                                                                     11:00           33              71           35    29                       180
+TIMINGS 11:00                                                                           16:00
+              16:00                                                                      21:00          22              52           30    24                       140
+              21:00                                                                      23:00
+                                                                                                        33              71           35    29                       180
+
+                                                                                                        22              52           30    24                       140
+
+                                                                                                                                           NOTE: AMBER = 3 SEC. FOR ALL THE PHASES
+
+RAJAJINAGAR 19TH MAIN JUNCTION, MALLESHWARAM POLICE STATION - SYNC
+                                                                    96
+

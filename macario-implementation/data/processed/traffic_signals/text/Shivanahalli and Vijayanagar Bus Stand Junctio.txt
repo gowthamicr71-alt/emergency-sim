@@ -1,0 +1,83 @@
+                  SHIVANAHALLI JUNCTION, WOC ROAD, VIJAYA NAGAR POLICE STATION - FIXED
+
+                                                                        TIMINGS DATA                                                                    CYCLE
+                                                                                                                                                         TIME
+                                                                                                   PHASE
+                                                                                                                                                          115
+                        ROAD FROM                                   1                    2          3                     4                  5            130
+                                                                                                                                                          117
+                           A              VIJAYNAGAR                RL S                 LS         L                                                     145
+                                                                                                                                                          112
+                           B              YESHWANTHPUR                                   LS                               L              EXCLUSIVE        113
+                                                                                                                                            PEDESTRIAN
+                  DATA
+
+                           C              SHIVANAHALLI                                           RL S
+
+                           D              ESI HOSPITAL              L                                     RL S
+
+                        07:00                08:30                  20                   45         15                    25             10
+
+                        08:30                11:30                  25                   50         20                    25             10
+
+                  TIMINGS 11:30              16:00                  25                   45         15                    25                 07
+
+                        16:00                                20:30  25                   65         15                    30             10
+
+                        20:30                                23:00  20                   45         15                    25             07
+
+                  SUNDAY 07:00               22:30                  20                   45         15                    25                 08
+
+                                          B  FROM
+                                                YESHWANTPUR
+
+                                                                                                                                   OM
+                                                                                                                                FR UPPE
+                                                                                                                              ATTIG
+
+       FROM                                                                                                                   B
+SHIVANAHALLI
+                                                                                                                                                                                                                                      TWDS
+               C                                                                                                                                                                                                                NAGARABHAVI
+
+                                                                     D
+
+                                                                         FROM
+                                                                    ESI HOSPITAL
+
+                        A  FROM
+                              VIJAYNAGAR
+                                                                                                              A                                                C
+
+                                                                                                            FROM CH                                            FROM MURAL
+                                                                                                                 ROA ORD                                            PALYA
+                                                                                                                   D
+
+                                                                                  TIMINGS DATA
+
+                                                                                                 PHASE                                                CYCLE
+                                                                                                                                                       TIME
+                           ROAD FROM                                              1          2            3
+                                                                                                                                         4
+
+                              A              CHORD ROAD             R                 S          S                            EXCLUSIVE
+                                                                                                                                 PEDESTRIAN
+                  DATA        B              ATTIGUPPE                                       LS
+
+                              C              MURAL PALYA                          L                     RL
+
+                                 07:00                       08:00                40         50           50                  10                        150
+                                 08:00                       12:00
+                  TIMINGS 12:00                              16:00                50         50           50                  10                        160
+                                 16:00                       22:00
+                                 22:00                       23:00                40         40           40                  10                        130
+                  SUNDAY 07:00                               22:30
+                                                                                  50         50           50                  10                        160
+
+                                                                                  40         40           40                  06                        126
+
+                                                                                  40         40           40                  10                        130
+
+                  VIJAYANAGAR BUS STAND JUNCTION, VIJAYA NAGAR POLICE STATION -
+                                                                              142
+

@@ -1,0 +1,83 @@
+MYSORE ROAD NEAR MADHU PETROL BUNK, BYATARAYANAPURA POLICE STATION - FIXED
+
+                                                                                                             TIMINGS DATA                                                                      CYCLE
+                                                                                                                                                                                                TIME
+                                                                                                                            PHASE
+                                                                                                                                                                                               090
+                       ROAD FROM                                 1                                           2            3                           4                            5           115
+                                                                                                                                                                                               090
+                          A                  MYSORE           RL S                                           LS                                       L                                        115
+                                                                                                                                                                                               090
+                          B BANGALORE                                                                        LS           L                                                     EXCLUSIVE      090
+                                                                                                                                                                                   PEDESTRIAN
+                                     CITY
+
+DATA
+
+                       C                     UTTARAHALLI         L                                                     RL S
+
+                          D                  KENGERI VILLAGE                                                                                          RL S
+
+                       07:00                 08:00               20                                          30           15                          15                        10
+
+                       08:00                 11:00               30                                          45           15                          15                        10
+
+TIMINGS 11:00                                16:00               20                                          30           15                          15                        10
+
+                       16:00                 21:00               30                                          45           15                          15                        10
+
+                       21:00                 23:00               20                                          30           15                          15                        10
+
+SUNDAY 07:00                                 23:00               20                                          30           15                          15                        10
+
+                                             FROM MYSORE  A
+                                                                                                  D
+FRO                                                                                              KENGERI                                           A
+    M
+                                                                                        FROMVILLAGE                               FROM
+C UTTAR                                                                                                             RAJARAJESHWARINAGAR
+              AH
+                 ALLI
+
+                                                                                                                                                                                                        FROM BHEL
+
+                                                                                                                                                                                                         JUNCTION
+                                                                                                                                                                                                      B
+
+MADHU PETROL              FROM BANGALORE
+                             C ITY
+BUNK
+
+                                          B                                                                                                                    FROM             C
+                                                                                                                                                                  HOSKEREHALLI
+
+                                                                                                          TIMINGS DATA                                                       CYCLE
+                                                                                                                                                                              TIME
+                                                                                                                          PHASE
+                                                                                                                                                               4
+                       ROAD FROM                                     1                                              2         3
+
+                       A                     RAJA             R                                           S            S                                    EXCLUSIVE
+                                                                                                                                                               PEDESTRIAN
+                                             RAJESHWARINGR
+
+DATA                   B                     BHEL                                                                   LS        L
+
+                       C                     HOSKEREHALLI            L                                                       RL
+
+                       06:00                 08:30                   35                                          60           25                            5                                  125
+
+                       08:30                 11:00                   55                                          90           35                            5                                  185
+
+TIMINGS 11:00                                16:00                   35                                          60           25                            5                                  125
+
+                       16:00                 21:00                   55                                          90           35                            5                                  185
+
+                       21:00                 23:00                   35                                          60           25                            5                                  125
+
+SUNDAY 07:00                                 23:00                   35                                          60           25                            5                                  125
+
+MYSORE ROAD - RING ROAD JUNCTION, BYATARAYANAPURA POLICE STATION - FIXED
+
+                                                                                                                39
+

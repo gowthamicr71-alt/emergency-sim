@@ -1,0 +1,76 @@
+             KUVEMPU CIRCLE JUNCTION - HAL MAIN GATE, AIRPORT POLICE STATION - FIXED
+
+OLD AIRPORT RD X SURJANDAS RD                                      TIMINGS DATA                                                              CYCLE
+                                                                                                                                              TIME
+                                                                                  PHASE
+                                                                                                                                5
+             ROAD FROM                                1            2     3                     4
+
+             A         ISRO JUNCTION R L S                         LS    L                                                      EXCLUSIVE
+                                                                                                                                   PEDESTRIAN
+DATA         B         MARATHALLI                                  LS                          RL S
+
+             C         SURJANDAS                                         RL S                  L
+
+                       ROAD
+
+             07:00                  07:30             10           70    40                    40                               15             175
+
+             07:30                  10:30             10           80    45                    50                               20             205
+
+TIMINGS 10:30                       16:30             10           70    40                    40                               15             175
+
+             16:30                  20:00             10           80    45                    50                               20             205
+
+             20:00                  22:00             10           70    40                    40                               15             175
+
+SUNDAY 08:00                        22:00             10           50    30                    30                               10             130
+
+                    HAL MAIN
+                       GATE
+
+                                                                                                              MANIPAL HOSPITAL
+
+B FROM
+ MARATHALLI
+
+                                                                                            A
+                                                                         FROM HAL
+
+                                                      FROM ISRO A
+                                                       JUNCTION
+
+                                                                                                                                                    B
+                                                                                                                                                          FROM DOMLUR
+
+                    C  SURANJANDAS
+                          ROAD
+                                                                                                              FROM J.B.NAGAR
+
+                                    OLD AIRPORT ROAD      TIMINGS DATA                                                        CYCLE
+                                                                                                                               TIME
+                                                                               PHASE
+                                                                                                                               138
+                                    ROAD FROM                      1     2                     3                               193
+                                                                                                                               138
+                                           A  HAL                        LS                    EXCLUSIVE                       193
+                                                                                                  PEDESTRIAN                   138
+                       DATA                B  DOMLUR               RL S               S                                        138
+
+                                           C  J.B.NAGAR            L     L
+
+                                    07:00          08:30           50    73                    15
+
+                                    08:00          11:00           70    103                   20
+
+                                    11:00          16:30           48    70                    20
+
+                    TIMINGS 16:30 20:30 70 103 20
+
+                                    20:30          23:00           48    70                    20
+
+                    SUNDAY 07:00                   23:00           50    73                    15
+
+                MANIPAL HOSPITAL JUNCTION, AIRPORT POLICE STATION - VAC
+                                                                    9
+

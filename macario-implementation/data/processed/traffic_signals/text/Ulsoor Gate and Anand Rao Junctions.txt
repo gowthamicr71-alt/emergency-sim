@@ -1,0 +1,78 @@
+                                             ULSOOR GATE JUNCTION, ULSOOR GATE POLICE STATION - SYNC
+
+                                                CUBBONPET RD X OTC ROAD                          TIMINGS DATA                                                                                                                                               CYCLE
+                                                                                                                                                                                                                                                             TIME
+                                                         ROAD FROM                                               PHASE
+
+                                                                                                 1                               2          3
+
+                                                   A            N.R.SQUARE                           LS        P                            P
+
+                                             DATA  B            CUBBONPET                            P         L                            P
+                                                                MAIN ROAD
+                                                                                                     P         P
+                                                   C            HUDSON CIRCLE                     96 (79)   16 (12)                  R                                                                                                                   S
+                                                                                                 131 (104)  18 (13)
+                                                   07:00        09:00                             96 (79)   16 (12)                     38 (29)                                                                                                             150 (120)
+                                                                12:00                            131 (104)  18 (13)                     51 (38)                                                                                                             200 (155)
+                              TIMINGS              09:00        16:00                             96 (79)   16 (12)                     38 (29)                                                                                                             150 (120)
+                                                   12:00        20:00                                                                   51 (38)                                                                                                             200 (155)
+                              weekdays             16:00        23:00                                                                   38 (29)                                                                                                             150 (120)
+                              /(sunday)
+
+                                                   20:00
+
+                                                                                                                                                  FROM                                                                                                   C
+                                                                                                                                               MALLESWARAM
+
+                                                                                                                                                                                                                                                                           S TO HIV AR W
+                                                                                                                                                                                                                                                                                  ANANDS
+                                                                                                                                                                                                                                                                                        D
+
+                     B                                  HUDSON MEMORIAL                                    FROM MAJESTIC /                                                                                                                                                       A FROM SUBBANNA
+CUBBONPET                                                       CHURCH                                     RLY STATION B
+MAIN ROAD                                                                                                                                                                                                                                                                  CYCLE
+                                                                                C                                             D                                                                                                                                             TIME
+           ULSOOR                                                       HUDSO                              FROM MAJESTIC /
+              GATE                                                                                         BUS STAND                                                                                                                                                        090
+            POLICE                                                                 N CIRC                                                                                                                                                                                   165
+                                                                                             LE                                                                                                                                                                             150
+           STATION                                                                                                                                                                                                                                                          170
+                                                                                                                                                                                                                                                                            110
+                              FROM              A
+                                 N.R.SQUARE
+                                                                                                                                                                                                                                         TOWARDS KAPALI
+                                                                                                                                                                                                                                         THEATER
+
+                                                                                                 TIMINGS DATA
+
+                                                                                                                      PHASE
+
+                                             ROAD FROM                 1                         2                               3      4                                                                                                                   5
+
+                                             A     SUBBANNA     RL                               L                               L      L
+
+                                             B MAJESTIC / RLY R                                  RLS                             L      L                                                                                                                   EXCLUSIVE
+                                                                                                                                                                                                                                                               PEDESTRIAN
+                                                       STATION
+
+                        DATA
+
+                                             C     MALLESWARAM                                                                   LS
+
+                                         D         MAJESTIC /   R                                R                                   R LS
+                                                   BUS STAND
+                                      07:00                           15                               15                        30     15                                                                                                                  15
+                                      08:00              08:00        30                               40
+                        TIMINGS 12:00                    12:00        30                               35                        50     30                                                                                                                  15
+                                      16:00              16:00        40                               30
+                                      22:00              22:00        25                               20                        45     25                                                                                                                  15
+                                                         23:00
+                                                                                                                                 55     30                                                                                                                  15
+
+                                                                                                                                 30     20                                                                                                                  15
+
+                                             ANAND RAO JUNCTION, UPPAR PETH POLICE STATION - FIXED
+
+                                                                                                 133
+

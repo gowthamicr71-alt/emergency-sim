@@ -1,0 +1,77 @@
+      ELECTRONIC CITY GATE - 2 JUNCTION, ELECTRONIC CITY POLICE STATION - FIXED
+
+                                                                                   TIMINGS DATA
+
+                                                                                                                   PHASE                                                                 CYCLE
+                                                                                                                                                                                          TIME
+            ROAD FROM                                                     1                               2                         3      4
+                                                                                                                                                                          5
+
+            A         MADIWALA                                            RLS                             LSR                                                             EXCLUSIVE
+                                                                                                                                                                             PEDESTRIAN
+DATA        B                                              HOSUR                                          LS R                             L
+
+            C         ELE. CITY (ENT 2)                                                                                                 RL
+
+            07:00                                          08:00          25                              40                        10     20                             10                                                                                                                                          105
+                                                           11:00          30 (25)                                                                                                                                                                                                                                  125 (110)
+            08:00                                          17:00          25 (20)                         50 (45)                   10     25 (20)                        10                                                                                                                                       110 (100)
+            11:00                                          21:00          25 (20)                                                                                                                                                                                                                                  125 (105)
+TIMINGS     17:00                                          23:00          20                              45 (40)                   10     20                             10
+            21:00                                                                                                                                                                                                                                                                                                      100
+WEEKDAYS /                                                                                                50 (45)                   10     30 (20)                        10
+(SATURDAY
+& SUNDAY)
+
+                                                                                                          40                        10     20                             10
+
+SERVICE ROAD                                                                       SERVICE ROAD
+
+                  A                                                                                                                 CENTRAL JAIL
+       FROM                                                                                                                                                              SERVICE ROAD
+  BANGALORE
+                                                                                                                                                                                                                                                      FROM HOSUR
+  SERVICE ROAD                                                                                                                                                                                                                                                                                       SERVICE ROAD
+                                                                                                                                                                                       A
+                                                        C                                FROM                                    C                                                                                                                 B FROM
+                                                                                        HOSUR                                                                                                                                                                                          BASAPURA
+                                                                                B                                           FROM
+                                                                                                                   NAGANATHAPURA                    D
+                                                                                            SERVICE ROAD
+
+                      ELECTRONIC                                                                                                        SERVICE ROAD
+                         CITY                                                                                                                                          FROM
+                                                                                                                                                                          MADIWALA
+
+                                                                                                                                                                                                                                                                    SERVICE ROAD
+
+                                                                                   TIMINGS DATA                                                                                           CYCLE
+                                                                                                                                                                                           TIME
+                                                                                                        PHASE
+                                                                                                                                                                                         125 (105)
+               ROAD FROM                                                     1                            2                         3   4              5                                 170 (140)
+                                                                                                                                                                                         140 (125)
+                   A                                       HOSUR          RLS                             L                                         15 (10)                              160 (130)
+                                                                                                                                                      15                                 115 (090)
+                   B                                       BASAPURA                RLS                                                  L                  EXCLUSIVE
+                                                                                                                                                    15 (10)   PEDESTRIAN
+      DATA                                                                                                                                            15
+                                                                                                                                                      10
+                   C                                       NAGANATHAPURA     L                                     RLS
+
+                   D                                       MADIWALA                                                    L                RLS
+
+               07:00                                            08:00        30                           20 (15)  30 (20)                    30
+                                                                11:00     50 (40)                         25 (20)  30 (25)                 50 (40)
+TIMINGS 08:00                                                   17:00                                     20 (15)  25 (20)
+                                                                21:00        40                           20 (15)  25 (20)                    40
+WEEKDAYS /     11:00                                            23:00     60 (45)                         15 (10)  20 (15)                 40 (35)
+               17:00                                                      40 (30)                                                          30 (25)
+(SATURDAY
+& SUNDAY)
+
+               21:00
+
+            NAGANATHAPURA JUNCTION, ELECTRONIC CITY POLICE STATION - FIXED
+                                                                     55
+

@@ -1,0 +1,69 @@
+MOSQUE CIRCLE (MOSQUE RD - MM RD)JUNCTION, FRAZER TOWN POLICE STATION - FIXED
+
+MOSQUE RD X MM ROAD                                                                             TIMINGS DATA                                                                                                                                   CYCLE
+                                                                                                                                                                                                                                                 TIME
+           ROAD FROM                                                                                                   PHASE
+                                                                                                                                                                                                                                  4
+                                                                                                1                   2                           3
+
+             A                       COX TOWN                                                  RL S                 L                                                                                                             EXCLUSIVE
+                                                                                                                                                                                                                                     PEDESTRIAN
+DATA         B                       COLES PARK                                                                     RL S                        L
+
+                  C                  ASHOKA                                                                                             RL S
+                                     THEATRE
+              18:00                                                                             45                  40                          30                                                                                10                  125
+TIMINGS                                   18:30
+                                          20:00                                                 50                  45                          35                                                                                10                  140
+               18:30
+
+                                                                   TWDS CLARANCED
+                                                               CIRCLE
+                                                                                                                                                                                                                                  FROM TANARY
+             MOSQUE                                                                                                                                                                                                                  ROAD
+
+FROM ASHOKA                                                                                                                                                                                                                       A
+    THEATRE
+                                                                                                                                                                                                                                                                                          FROM
+         C
+                                                                                                                                                                                                                                                                     C CLARANCE
+                                                                                                FROM COX                FROM BENSON
+                                                                                                   TOWN                       TOWN                                                                                                                                                       CIRCLE
+
+                                                                                                          A                          B
+
+                      B  FROM COLES
+                      PARK
+                                                                                                                                                                                                                    RAILWAY LINE
+                                                                                                                                                    FROM NETAJI
+                                                                                                                                                                                                          DROAD
+
+                TANNERY RD X NETAJI RD                                                                          TIMINGS DATA                                                  CYCLE
+                                                                                                                                                                                TIME
+                       ROAD FROM                                                                                                     PHASE
+                                                                                                                                                                 4
+                                                                                                             1      2                       3
+
+                                        A                                         TANNERY ROAD                   S
+
+                                        B                                         BENSON TOWN                       RL                              EXCLUSIVE
+                                                                                                                                                       PEDESTRIAN
+             DATA
+
+                                        C                                         CLARENCE RD                P      P     RL S
+
+                                        D                                         NETAJI ROAD                LS     L
+
+                                     08:30                                        10:00             75              50                      75      10                                                                                           210
+
+                                     10:00                                        17:30             50              30                      40      10                                                                                           130
+
+             TIMINGS 17:30 18:30 90 40 40 10 180
+
+                                     18:30                                        22:00             50              30                      30      10                                                                                           120
+
+             SUNDAY 08:30                                                         22:00                      45     25                      30      10                                                                                           110
+
+                POTTERY CIRCLE JUNCTION, FRAZER TOWN POLICE STATION - FIXED
+                                                                    58
+

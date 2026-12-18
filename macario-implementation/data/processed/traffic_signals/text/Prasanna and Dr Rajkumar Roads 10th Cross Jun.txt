@@ -1,0 +1,80 @@
+      PRASANNA JUNCTION, MAGADI ROAD POLICE STATION - VAC
+
+                                                                                                                       TIMINGS DATA                                             CYCLE
+                                                                                                                                                                                 TIME
+                                                                                                                                            PHASE
+                                                                                                                                                                 4
+               ROAD FROM                                                                                               1         2                       3
+
+               A           LEPROSY JN                                                                               R      S        S                            EXCLUSIVE
+                                                                                                                                                                    PEDESTRIAN
+      DATA     B           MAGADI ROAD                                                                                        LS                         L
+
+               C           RAJAJINAGAR                                                                                 L               RL
+
+                    07:00       08:00                                                                                  25     45                         40      15                                                         125
+                    08:00       11:00
+      TIMINGS 11:00             16:00                                                                                  35     70                         60      15                                                         180
+                    16:00       20:00
+                    20:00       23:00                                                                                  25     45                         45      15                                                         130
+      SUNDAY 07:00              22:00
+                                                                                                                       35     60                         70      15                                                         180
+
+                                                                                                                       25     40                         40      15                                                         120
+
+                                                                                                                       25     45                         40      15                                                         125
+
+                                                                                    AFROM J L U E NCTION PROSY                                                                                           D  FROM
+C FROM                                                                                                                                                                                                         NAVARANG JN
+                                                                                                                                                     KEROSENE PUMP
+  RAJAJINAGAR
+
+                                                                                                                                  A FROM
+
+                                                                                                                                 SUBRAMANYANAGAR
+
+                                                                                                                                                                                                                                        FROM RAJAJINAGAR
+                                                                                                                                                                                                                                                 1ST BLK
+
+                                                                                                                                                                                                                                                              B
+
+                                FROM MAGADI                                          B
+                                    ROAD
+
+                                                                                                                                                                 FROM             C
+                                                                                                                                                                    YESHWANTHPUR
+
+DR.RAJKUMAR RD X 10 TH CROS RD                                                                                         TIMINGS DATA                                                                                              CYCLE
+                                                                                                                                                                                                                                  TIME
+                                                                                                                                              PHASE
+                                                                                                                                                                                                                                  140
+      ROAD FROM                                                                                                 1      2      3                      4       5                                              6                     200
+                                                                                                                                                                                                                                  175
+      A SUBRAMANYA R L S L                                                                                                                                                           EXCLUSIVE                                    200
+                                                                                                                                                                                        PEDESTRIAN                                135
+                  NAGAR                                                                                                                                                                                                           140
+
+      B        RAJAJINAGAR                                                                                          RL S      L
+
+DATA
+
+      C        YESHWANTPUR                                                                                                    RL S                           LS
+
+      D        NAVRANG                                                                                                 L               RL S                  LS
+
+      07:00    08:00                                                                                            15     25     45                     10      35                                             10
+
+      08:00    11:00                                                                                            20     35     80                     10      40                                             15
+
+TIMINGS 11:00  16:00                                                                                            20     30     60                     10      40                                             15
+
+      16:00    21:00                                                                                            20     35     80                     10      40                                             15
+
+      21:00    23:00                                                                                            15     25     45                     10      35                                             05
+
+SUNDAY 07:00   22:00                                                                                            15     25     45                     10      35                                             10
+
+DR. RAJKUMAR ROAD, 10TH CROSS JUNCTION, MALLESHWARAM POLICE STATION - FIXED
+
+                                                                                                                              91
+

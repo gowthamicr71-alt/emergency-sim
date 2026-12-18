@@ -1,0 +1,73 @@
+RAMAIAH CIRCLE-ULSOOR POLICE STATION JUNCTION, ULSOOR POLICE STATION - SYNC
+
+                           BAZAAR STREET X S V ROAD                  TIMINGS DATA                                                     CYCLE
+                                                                                                                                       TIME
+                                                                                         PHASE
+
+                                    ROAD FROM                               1          2                            3
+
+                                    A                INDIRANAGAR            LS                                      EXCLUSIVE
+                                                                                                                       PEDESTRIAN
+                           DATA     B                BEGUM MAHAL                    R      S
+
+                                    C                HAL AIRPORT                       L
+
+                                    07:00            08:00                  75         60                           08                143
+
+                                    08:00            12:00                  80         70                           10                160
+
+                     TIMINGS 12:00                   16:00                  75         60                           08                143
+
+                                    16:00            22:00                  80         70                           10                160
+
+                                    22:00            23:00                  75         60                           05                145
+
+                     SUNDAY 07:00                    22:00                  75         60                           07                142
+
+                                       TWDS TRINITY
+                                          CIRCLE
+
+                                                                                                              A
+
+                                                                                    FROM ULSOOR /
+                                                                                        M.G.ROAD
+
+FROM HAL AIRPORT                                                     FROM BEGUM                                                                             B
+          ROAD
+                                                                  B                                                                                          FROM ANJANEYA
+                  C                                                                                                                                                     JN
+
+                                                                     MAHAL
+
+                                    FROM                                                                                              TWDS
+                                       INDIRANAGAR                                                                                       ADARSHA JN
+
+                           A
+
+                     MURPHY RD X KENSINGTON RD                       TIMINGS DATA                                                                    CYCLE
+                                                                                                                                                      TIME
+                                                                                           PHASE
+                                                                                                                                                      088
+                           ROAD FROM                                        1          2                                           3                  143
+                                                                                                                                                      087
+                                 A                  ULSOOR           R           S                               S     EXCLUSIVE                      143
+                                                                                                                          PEDESTRIAN                  085
+                     DATA                                                                                                                             086
+
+                                 B                  ANJANEYA JN                        LS
+
+                           07:00                     08:00                  30         50                               08
+
+                           08:00                     12:00                  55         80                               08
+
+                     TIMINGS 12:00                   16:00                  30         50                               07
+
+                           16:00                     20:00                  55         80                               08
+
+                           20:00                     23:00                  30         50                               05
+
+                     SUNDAY 07:00                    22:30                  30         50                               06
+
+                           TAMARI KANNAN JUNCTION, ULSOOR POLICE STATION - FIXED
+                                                                           127
+

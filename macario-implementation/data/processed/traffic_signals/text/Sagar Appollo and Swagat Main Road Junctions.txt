@@ -1,0 +1,79 @@
+                           SAGAR APPOLLO JUNCTION, MICO LAYOUT POLICE STATION - FIXED
+
+                                                                   TIMINGS DATA
+
+                     BANNERUGHATTA RD X TILAK NAGR RD                                      PHASE                                  CYCLE
+                                                                                                                                   TIME
+                                    ROAD FROM                   1               2                     3
+                                                                                                                  4
+
+                           A              DAIRY CIRLCE    R        S        EXCLUSIVE                      S
+                                                                               PEDESTRIAN
+                     DATA  B              JAYADEVA                                                    LS          L
+                                          HOSPITAL
+
+                           C              TILAKNAGAR            L                                             RL
+
+                                   07:00  08:00              35 (25)        10 (7)                45 (40)       25 (20)                                                                                                                                                  115 (092)
+                                          11:00              50 (35)        10 (8)                95 (75)       30 (25)                                                                                                                                                  185 (143)
+                     TIMINGS 08:00        17:00              50 (35)        10 (8)                50 (40)       25 (20)                                                                                                                                                  135 (103)
+                     weekdays 11:00       21:00              110 (75)       10 (8)                75 (55)       30 (25)                                                                                                                                                  225 (163)
+                     /(sunday)            23:00              60 (35)        08 (6)                40 (30)       20 (15)                                                                                                                                                  128 (086)
+
+                                   17:00
+
+                                   21:00
+
+                  A                                                                                                                                                                                                                                           D FROM
+FROM DAIRY
+                                                                                                                                                                                                                                                                             KRISHNAPPA
+    CIRCLE                                                                                                                                                                                                                                                                      GARDEN
+
+                                                             B                                 B                                                                                                                                                                                                    C
+
+                                                             FROM JAYADEVA             FROM                                                                                                                                                                                                                           FROM SAGAR
+                                                                  HOSPITAL                                                                                                                                                                                                                                                APOLLO
+                                                                                TILAKNAGAR PS
+
+                                                                                                                                                                                                                                               FROM EAST
+                                                                                                                                                                                                                                           END ROAD
+
+                              FROM
+                           TILAKNAGAR
+                           C
+                                                                                                                                                                                      A
+
+                     TILAKNAGAR MAIN RD X EAST END RD                  TIMINGS DATA                                                                                                                                                                                    CYCLE
+                                                                                                                                                                                                                                                                         TIME
+                                                                                            PHASE
+                                                                                                                                                                                                                                                          5
+                              ROAD FROM                      1              2                     3           4
+
+                              A           EAST END ROAD R L                 L
+
+                              B           TILAK NAGAR PS               R           S                  S                                                                                                                                                   EXCLUSIVE
+                                                                                                                                                                                                                                                             PEDESTRIAN
+                     DATA
+
+                              C           SAGAR APOLLO       L                                    LS
+
+                              D KRISHNAPPA                                                                 RL
+
+                                               GARDENS
+
+                           07:00          08:00              35             25                    30          15                                                                                                                                          05             110
+
+                           08:00          11:00              50             30                    40          15                                                                                                                                          10             145
+
+                     TIMINGS 11:00        17:00              30             25                    50          15                                                                                                                                          10             130
+
+                           17:00          21:00              35             30                    90          15                                                                                                                                          10             180
+
+                           21:00          23:00              20             20                    40          10                                                                                                                                          05             095
+
+                     TIMINGS 07:00        22:30              35             25                    30          10                                                                                                                                          05             105
+
+                     SWAGAT MAIN ROAD JUNCTION, MICO LAYOUT POLICE STATION - FIXED
+
+                                                                            103
+

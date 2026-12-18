@@ -1,0 +1,75 @@
+{
+  "data": "Ryan's SimulationEngine on the OSM map of the stations' area (see provenance.json)",
+  "n_trips": 1648,
+  "n_seeds": 8,
+  "train_trips": 1240,
+  "test_trips": 408,
+  "chosen_model": "random_forest",
+  "features": [
+    "route_km",
+    "n_junctions",
+    "hour",
+    "is_weekend",
+    "mean_congestion",
+    "n_signals",
+    "astar_eta_s",
+    "unit_type_ambulance",
+    "unit_type_fire_engine",
+    "unit_type_patrol_car"
+  ],
+  "target": "correction_s",
+  "cv": [
+    {
+      "model": "linear_regression",
+      "cv_mae_s_mean": 39.790011570734286,
+      "cv_mae_s_sd": 4.526477920661943
+    },
+    {
+      "model": "random_forest",
+      "cv_mae_s_mean": 30.751149499041095,
+      "cv_mae_s_sd": 4.109224826446518
+    },
+    {
+      "model": "gradient_boosting",
+      "cv_mae_s_mean": 34.459573815760464,
+      "cv_mae_s_sd": 6.74551074059813
+    }
+  ],
+  "test": [
+    {
+      "model": "astar_only",
+      "test_mae_s": 320.835987126135,
+      "test_rmse_s": 366.40483693223615,
+      "test_r2": 0.35318580163233204
+    },
+    {
+      "model": "engine_estimate",
+      "test_mae_s": 15.583045603250563,
+      "test_rmse_s": 84.20322317391636,
+      "test_r2": 0.9658402581344717
+    },
+    {
+      "model": "linear_regression",
+      "test_mae_s": 35.13392272685975,
+      "test_rmse_s": 82.84394110417384,
+      "test_r2": 0.9669342292216598
+    },
+    {
+      "model": "random_forest",
+      "test_mae_s": 25.603449881516777,
+      "test_rmse_s": 84.39605128967828,
+      "test_r2": 0.9656836251557115
+    },
+    {
+      "model": "gradient_boosting",
+      "test_mae_s": 27.091214475534198,
+      "test_rmse_s": 85.71731737493248,
+      "test_r2": 0.9646007313224711
+    }
+  ],
+  "linear_math_check": {
+    "max_abs_diff_ne_vs_sklearn": 3.1313618364947615e-11,
+    "max_abs_diff_gd_vs_sklearn": 4.547473508864641e-12
+  },
+  "model_file": "X:\\gowthami-implementation\\backend\\models\\city_wide\\eta.joblib"
+}

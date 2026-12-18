@@ -1,0 +1,86 @@
+                 GEETA CIRCLE JUNCTION, JAYANAGAR POLICE STATION - FIXED
+
+                       JAYANAGAR 3RD BLOCK X T BLOCK                                                                             TIMINGS DATA                                 CYCLE
+                                                                                                                                                                                TIME
+                                                                                                                                                    PHASE
+                                                                                                                                                                4
+                                                ROAD FROM                                                                    1       2       3
+
+                                                               A  JAYANAGAR Tth                                              LS              L                  EXCLUSIVE
+                                                                  BLOCK                                                                                            PEDESTRIAN
+                       DATA                                    B  JAYANAGAR 3RD                                              L   RL S        P
+                                                                  BLOCK
+                                         C                                                                                               RL
+                                                                   ARBINDO
+                                      07:30                        CIRCLE                                                    30      20      40                 10                                                         100
+                                      09:00
+                       TIMINGS 11:00                                   09:00                                                 45      25      60                 10                                                         140
+                                      17:00                            11:00
+                                      20:30                            17:00                                                 35      20      45                 10                                                         110
+                                      07:30                            20:30
+                       SUNDAY 17:00                                    22:00                                                 45      25      60                 10                                                         140
+                                      20:30
+                                                                       17:00                                                 30      20      40                 10                                                         100
+                                                                       20:30
+                                                                       22:00                                                 30      25      40                 10                                                         105
+
+                                                                                                                             45      30      60                 10                                                         145
+
+                                                                                                                             30      20      40                 10                                                         100
+
+                                                JAYANAGAR 3RD
+                                                   BLOCK
+
+                                                               B                                                                                                                                             B  FROM R.V.
+                                                                                                                                                                                                                   ROAD
+                                                                                                     JBS                                                                   TEMPLE
+
+                                                                                                                JAYANAGAR T                            A
+                                                                                                                     BLOCK
+                                                                                                                                         FROM YEDIYUR
+                                                                                              A
+PUTTANNA CIRCLE
+
+                                                                                                                                                                                                                                               FROM 4TH BLOCK
+
+                                                                                                                                                                                                                                          C JAYANAGAR
+
+                          C     ARBINDO CIRCLE
+                                                                                                                                                                                                   D
+                                                                                                                                                                FROM
+                                                                                                                                                                   J.P.NAGAR
+
+                                                                                                                                TIMINGS DATA                                                                                            CYCLE
+                                                                                                                                                                                                                                         TIME
+                                                                                                                                                     PHASE
+                                                                                                                                                                                                                           5
+                       ROAD FROM                                                 1                                               2       3                  4
+
+                       A                        YEDIYUR                  RL S
+
+                       B                        R.V.ROAD                                                                         RL S                                                                                      EXCLUSIVE
+                                                                                                                                                      RL S                                                                    PEDESTRIAN
+                 DATA
+
+                       C                        4TH BLOCK
+
+                       D                        J.P.NAGAR                                                                                                   RL S
+
+                       07:00                                      08:00          15                                              20      15                 15                                                             10             075
+
+                       08:00                                      11:00          30                                              50      20                 40                                                             10             150
+
+                 TIMINGS 11:00                                    16:00          15                                              40      20                 25                                                             10             110
+
+                       16:00                                      21:00          30                                              85      25                 35                                                  10                        185
+
+                       21:00                                      23:00          15                                              25      15                 20                                                  10                        085
+
+                 SUNDAY 07:00                                     22:00          30                                              60      30                 30                                                             10             160
+
+                                                                                                                                                            NOTE: FREE LEFT REMOVED DUE TO METRO WORK
+
+JAYANAGAR 27TH CROSS JUNCTION (JAYANAGAR 4TH MAIN), JAYANAGAR POLICE STATION - FIXED
+
+                                                                                                                                 73
+

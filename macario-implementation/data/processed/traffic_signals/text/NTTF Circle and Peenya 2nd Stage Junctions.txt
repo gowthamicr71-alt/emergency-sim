@@ -1,0 +1,70 @@
+                                            NTTF CIRCLE JUNCTION, PEENYA POLICE STATION - FIXED
+
+                                                                                                                  TIMINGS DATA                                                                                                CYCLE
+                                                                                                                                                                                                                               TIME
+                                                                                                                                 PHASE
+                                                                                                                                                                                                                               170
+      ROAD FROM                                                   1                                               2         3           4                                                                 5                    120
+                                                                                                                                                                                                                               170
+      A 14TH CROSS R L S                                                                                                                                                                                  EXCLUSIVE
+              PEENYA                                                                                                                                                                                         PEDESTRIAN
+
+      B TVS CROSS                                                         RL S
+
+DATA  C DYNAMITE
+               FACTORY
+                                                                                                                           RL S
+      D                                 NTTF                                                                                                   RL S
+
+      07:00                                 11:00                 60                                              50       30           20                                                                10
+
+TIMINGS 11:00                               16:00                 40                                              40       20           10                                                                10
+
+      16:00                                 22:00                 50                                              60       35           15                                                                10
+
+                                                   FADY FNAM ROM                                                                                     OPAL
+                                                         C                                                                                      RA A JG R
+                                                         TORYITE                                                                           FROM NAG
+
+FROM NTTF                                          C                                                                                                                                 C
+
+      D                                                                                           FROM TVS CROSS                                  A
+                                                                                                                            FROM PEENYA
+                                  A                                                 B
+                                                                                                                              1ST STAGE
+
+                                                                                                                                                                                                                                      FROM
+                                                                                                                                                                                                                                  HEGGANAHALLI
+
+                                                                                                                                                                                                                              B
+
+      CR FR O O SS PM 14TH                                                                                                                                                                  TO BUS STAND
+             EENYA
+
+                                                                         TIMINGS DATA
+
+                                                                                                                           PHASE                                                                       CYCLE
+                                                                                                                                                                                                        TIME
+                                     ROAD FROM                        1                                               2           3
+                                                                                                                                                                                        4
+
+                                     A PEENY 1ST STAGE R L S                                                                      L                                                     EXCLUSIVE
+                                                                                                                                                                                           PEDESTRIAN
+DATA                                 B        HEGGANAHALLI                                                            RL S
+
+                                     C      RAJAGOPALNGR                                                              L        RL S
+
+                                     07:00         08:30              35                                              25          15                                                    10                               085
+
+                                     08:30         11:00              50                                              30          15                                                    10                               105
+
+TIMINGS 11:00                                      17:00              30                                              25          15                                                    10                               080
+
+                                     17:00         20:00              60                                              40          20                                                    10                               130
+
+                                     20:00         22:00              30                                              20          10                                                    10                               070
+
+                                     PEENYA 2ND STAGE JUNCTION, PEENYA POLICE STATION - FIXED
+
+                                                                                                                      106
+

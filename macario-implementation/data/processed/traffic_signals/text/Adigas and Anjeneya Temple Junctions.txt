@@ -1,0 +1,80 @@
+ADIGAS JUNCTION (ULSOOR RD. - DICKENSON RD.), ULSOOR POLICE STATION - SYNC
+
+                                                                    TIMINGS DATA
+
+                           HALASOORU RD X DICKENSON RD                                          PHASE                                                                                                                                                                                              CYCLE
+                                                                                                                                                                                                                                                                                                    TIME
+                                 ROAD FROM                          1                       2                     3
+                                                                                                                                                                                                                                                                                     4
+
+                                             A      COMMERCIAL      LS                                            L
+
+                                                    STREET                                                                                                                                                                                                                    EXCLUSIVE
+                                                                                                                                                                                                                                                                                 PEDESTRIAN
+                           DATA              B      MANIPAL CENTRE         SR                   S
+
+                                            C       BEGUM MAHAL JN                          L      RL
+
+                                         07:00           08:30      25                      60                    15                                                                                                                                                          08             120
+                                         08:30           12:00
+                           TIMINGS 12:00                 15:30      40                      80                    20                                                                                                                                                          08             160
+                                         15:30           21:00
+                                         21:00           23:00      25                      60                    15                                                                                                                                                          08             120
+
+                                                                    40                      80                    20                                                                                                                                                          08             160
+
+                                                                    25                      60                    15                                                                                                                                                          08             120
+
+                                                                                        NOTE: AMBER IS 04 SECONDS FOR ALL PHASES & OFFSET IS 25 SECONDS
+
+                        B                                                                                                    OR
+                                                                                                                        ULSO
+        FROM                                                                                                          M
+MANIPAL CENTRE                                                                                                    FRO
+
+                                                                                                                                                                                                                                                                              P C HY
+                                                                                                                                                                                                                                                                                                                                                                                   M T U IR ON
+
+                                                                                                                                                                                                                                                                                                                                                                              OM NC
+                                                                                                                                                                                                                                                                                                                                                                           FR JU
+                                                                                                                                                                                                                                                                                                                                                                A
+
+                                                                       FROM COMMERCIAL
+                                                                                STREET
+
+                                                                A
+
+                                 FROM BEGUM                                                                                                                                                                                                                                BFR P O URAM M KR
+                                    MAHAL                                                                                                                        AN TEMJANEY
+                                 C
+                                                                                                                                                                         PLE A
+
+                                 OM ROAD X S V ROAD             TIMINGS DATA                                                                                                                                                                                                  CYCLE
+                                                                                                                                                                                                                                                                               TIME
+                                                                                       PHASE
+                                                                                                                                                                                                                                                                               115
+                                             ROAD FROM              1                   2          3                                                                                                                                                                          135
+                                                                                                                                                                                                                                                                               115
+                                                A   MURPHY              S                                                                                                                                                                                                      135
+                                                                                                                                                                                                                                                                               090
+                                                    JUNCTION                                       EXCLUSIVE                                                                                                                                                                   090
+                                                                                                      PEDESTRIAN
+                           DATA                 B   KR PURAM        LS                  L
+
+                                             C      ULSOOR                              RL
+
+                                             07:00  08:00           80                  30         5
+
+                                             08:00  12:00           90                  40         5
+
+                           TIMINGS 12:00            16:00           80                  30         5
+
+                                             16:00  20:00           90                  40         5
+
+                                             20:00  23:00           60                  25         5
+
+                           SUNDAY 07:00             22:00           60                  25         5
+
+                           ANJENEYA TEMPLE JUNCTION, ULSOOR POLICE STATION - FIXED
+                                                                              123
+

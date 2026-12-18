@@ -1,0 +1,82 @@
+YELAHANKA BYPASS JUNCTION, YELAHANKA POLICE STATION - FIXED
+
+                                                                                                                TIMINGS DATA                                                                                                                 CYCLE
+                                                                                                                                                                                                                                              TIME
+                                                                                                                                       PHASE
+                                                                                                                                                                                                                                              111
+                                ROAD FROM                                                                 1           2        3              4                        5                                                                      105
+                                                                                                                                                                                                                                              125
+                                A    HEBBAL                                                            RLS            LS                                                                                                                      105
+                                                                                                                                                                                                                                              130
+                                B    KOGILU                                                                                 SRL S                                      EXCLUSIVE                                                              105
+                                                                                                                                                       RL S               PEDESTRIAN                                                          090
+           DATA                                                                                                                                                                                                                               111
+
+                                C    YELAHANKA
+
+                                D    SERVICE ROAD                                                               S           S      S                 S
+
+                    00:00               07:00                                                             08       80          08             15                       00
+                    07:00               08:30
+                    08:30               11:00                                                             15       30          10             40                       10
+                    11:00               17:00
+      TIMINGS                           20:00                                                             20       35          10             45                       15
+                    17:00               22:00
+                    20:00               23:00                                                             15       30          10             40                       10
+                    22:00               23:59
+                    23:00                                                                                 20       35          15             45                       15
+
+                                                                                                          15       30          10             40                       10
+
+                                                                                                          10       30          10             35                       05
+
+                                                                                                          08       80          08             15                       00
+
+    FROM                                    FROM KOGILU                                                                                                                                                                         FROM GOKULA
+YELAHANKA                                                   SERVICE ROAD
+                                                             B
+
+                                                                                                                                                                                                                             B
+           C
+
+CONTROLLER                                                                                                                     FROM KUVEMPU                                                                                                               FROM MES ROAD
+                                                                                                                                                                                                                                                        C
+                         SERVICE ROAD                                                                                               CIRCLE A
+                                                 FROM HEBBAL
+                                                                                         SERVICE ROAD                                                                                              D
+D
+                             A
+
+                                                                                                                                                             FROM BEL
+
+                                                                                                                   TIMINGS DATA                                                                                       CYCLE
+                                                                                                                                                                                                                        TIME
+                                                                                                                                  PHASE
+                                                                                                                                                                                                      5
+           ROAD FROM                                                                                   1           2           3                  4
+
+           A                    MES ROAD           RL S                                                                        LS
+
+           B                    KUVEMPU CIRCLE                                                                     RL S        LS
+                                                                                                                                             RL S
+DATA
+
+           C                    GOKULA
+
+           D                    BEL                                                                                                                                    RL S
+
+           07:00                     08:00                                                             25 (20)     60 (40)     30             40 (35)                  40 (30)                                                               195 (155)
+
+              08:00                  11:00                                                             30 (20)     70 (50)     30             60 (45)                  50 (35)                                                               240 (180)
+TIMINGS
+
+weekdays 11:00                       16:00                                                             25 (20)     60 (45)     30             40 (35)                  40 (30)                                                               195 (160)
+
+/(sunday) 16:00 21:00 30 (20) 80 (65) 30 60 (50) 50 (40) 250 (205)
+
+           21:00                     23:00                                                             25 (15)     50 (45)     30             40 (30)                  40 (25)                                                               185 (145)
+
+           BEL CIRCLE JUNCTION, YESHVANTAPUR POLICE STATION - VAC
+
+                                                                                                                         151
+

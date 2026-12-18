@@ -1,0 +1,75 @@
+               RAJARAJESHWARI JUNCTION, BYATARAYANAPURA POLICE STATION - FIXED
+
+                                                             TIMINGS DATA                                                                         CYCLE
+                                                                                                                                                   TIME
+                                                                                     PHASE
+                                                                                                                                     4
+                     ROAD FROM                               1                  2                             3
+
+                     A BANGALORE                         R       S                  S                                                EXCLUSIVE
+                                                                                                                                        PEDESTRIAN
+                                UNIVERSITY
+
+               DATA  B                    BHEL                                  LS                            L
+
+                     C RAJESHWARINAGAR RAJA                  L                                            RL
+
+                              07:00          09:00           25                 45                            30                     10             110
+                              09:00          11:00
+               TIMINGS 11:00                 14:00           45                 60                            35                     10             150
+                              14:00          20:00
+                              20:00          22:00           30                 45                            30                     10             115
+               SUNDAY 07:30                  22:00
+                                                             45                 60                            35                     10             150
+
+                                                             25                 45                            30                     10             110
+
+                                                             25                 45                            30                     10             110
+
+FROM        A
+
+BANGALORE
+
+UNIVERSITY                                                                                             A
+                                                                                FROM MYSORE
+
+                                                                FROM BHEL                                                                                  B FROM MAJESTIC /
+                                                                  JUNCTION                                                                                          MARKET
+                                                             B
+
+                     FROM RAJA         C                                                                         TW
+                        RAJESHWARINGR                                                                               DS
+                                                                                                                       BUS
+                                                                                                                            STAN
+                                                                                                                                  D
+
+                                                             TIMINGS DATA
+
+                                                                                    PHASE                                                           CYCLE
+                                                                                                                                                     TIME
+
+                                          ROAD FROM                         1                             2       3
+
+                                          A      MYSORE          R              S                             S   EXCLUSIVE
+                                                                                                                     PEDESTRIAN
+                     DATA
+
+                                          B MAJESTIC /                                                    LS
+
+                                                     MARKET
+
+                                          07:00     08:00                   25                            40      10                                075
+
+                                          08:00     11:00                   25                            90      10                                125
+
+                     TIMINGS 11:00                  16:00                   25                            40      10                                075
+
+                                          16:00     20:30                   25                            90      10                                125
+
+                                          20:30     23:00                   25                            40      10                                075
+
+                     SUNDAY 07:00                   23:00                   25                            40      10                                075
+
+               SATELLITE BUS STAND JUNCTION, BYATARAYANAPURA POLICE STATION - FIXED
+                                                                                40
+

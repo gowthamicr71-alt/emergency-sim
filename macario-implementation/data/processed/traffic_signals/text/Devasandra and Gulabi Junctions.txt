@@ -1,0 +1,72 @@
+DEVASANDRA JUNCTION, R.T. NAGAR POLICE STATION - FIXED
+
+                                                                                               TIMINGS DATA                                                                    CYCLE
+                                                                                                                                                                                TIME
+                                                                                                                     PHASE
+                                                                                                                                                                                 77
+      ROAD FROM                                                                                1                 2                     3                    4                    98
+                                                                                                                                                                                 80
+      A                                                                   MSR HOSPITAL  R          S                  S                          EXCLUSIVE                       97
+                                                                                                                                                    PEDESTRIAN                   76
+DATA  B                                                                   BEL                                    LS                    L                                         77
+
+      C                                                                   RMV                  L                         RL
+
+      07:00                                                                    08:00           20                35                    15        07
+
+      08:00                                                                    11:00           25                45                    20        08
+
+TIMINGS 11:00                                                                  16:00           20                35                    15        06
+
+      16:00                                                                    21:00           25                45                    20        07
+
+      21:00                                                                    22:30           20                35                    15        06
+
+SUNDAY 07:00                                                                   22:00           20                35                    15        07
+
+                                                                                                                                                                   FROM TNR
+                                                                                                                                                                      PALYA
+                                                                                                                                                                D
+FROM MSR                                                                                               FROM BEL
+HOSPITAL                                                                                           B                                                                                                         B
+
+               A                                                                                                                    A                                                                                           FROM MARAPPA
+                                                                                                                                                                                                                                    GARDENS
+                                                                       C                                              FROM JAYAMAHAL
+
+                   FROM RMV
+
+                                                                                                                                               FROM BENSON  C
+                                                                                                                                                  TOWN
+
+                                                                                                   TIMINGS DATA                                                                CYCLE
+                                                                                                                                                                                TIME
+                                                                                                                           PHASE
+                                                                                                                                                                   5
+      ROAD FROM                                                                            1          2                  3                 4
+
+      A                                                                   BENSON TOWN R L S
+
+                B                                                         TNR PALYA                   RL S                                                      EXCLUSIVE
+DATA                                                                      JAYAMAHAL                                        RL S                                    PEDESTRIAN
+
+               C
+
+      D MARAPPA GARDENS                                                                                                                    RL S
+
+      07:00                                                                    08:00       35         25                 15                15                   6              096
+
+      08:00                                                                    11:00       55         35                 15                15                   6              126
+
+TIMINGS 11:00                                                                  16:00       30         25                 15                15                   6              096
+
+      16:00                                                                    21:00       40         60                 20                20                   6              146
+
+      21:00                                                                    23:00       30         30                 10                10                   6              086
+
+SUNDAY 07:00                                                                   22:00       35         25                 15                15                   6              096
+
+                   GULABI JUNCTION, R.T. NAGAR POLICE STATION - FIXED
+
+                                                                                                                 112
+

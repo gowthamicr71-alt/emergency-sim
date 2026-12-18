@@ -1,0 +1,83 @@
+                          HEBBAL FLY OVER JUNCTION, HEBBAL POLICE STATION - FIXED
+
+                          RING ROAD X BELLARY ROAD                                                                                                 TIMINGS DATA                                                     CYCLE
+                                     ROAD FROM                                                                                                                                                                       TIME
+                                                                                                                                                                          PHASE
+                                                                                                                                                                                                      4
+                                                                                                                                                   1                2                    3
+
+                                      A               DEVANAHALLI                                                                               RL                                       L            EXCLUSIVE
+                                                                                                                                                                                                         PEDESTRIAN
+                          DATA        B               BEL CIRCLE                                                                                   L                LS
+
+                                      C               NAGAVARA                                                                                                          SR                     S
+
+                                07:00                 08:00                                                                                        30               50                40              10                  130
+
+                                08:00                 11:00                                                                                        40               60                50              10                  160
+
+                          TIMINGS 11:00               16:30                                                                                        30               50                40              10                  130
+
+                                16:30                 21:30                                                                                        40               60                50              10                  160
+
+                                21:30                 23:00                                                                                        30               50                40              05                  125
+
+                          SUNDAY 07:30                23:00                                                                                        30               50                40              10                  130
+
+                                                                                                                          FROM NAGAVARA                                                           SERVICE ROAD            A
+                                                                                                                                                                                                                                            FROM
+                                                                                          C
+                                                                                                                                                                                                                                                DEVANAHALLI
+           A                                                                                                                                                                                                                                                         SERVICE ROAD
+
+     FRIOM
+DEVANAHALLI
+
+                                                                                                                                                   FLY OVER                  FROM
+                                                                                                                                                                        KODIGEHALLI
+
+                                                                                                                                                                          C
+
+                                                                                                                                                      P
+                                                                                                                                                BUS STO
+
+             HEBBAL LAKE              FRIOM                                                                                                                                                       SERVICE ROAD
+                                                                                                                                                                                                                   FORM
+                                      B  BEL CIRC                                                                                                                                                                     HEBBAL
+                                             LE
+                                                                                                                                                                                                                                                                   SERVICE ROAD
+
+                                                                                                                                                                                                      B
+
+                                                                                                                                                             TIMINGS DATA                                       CYCLE
+                                                                                                                                                                                                                  TIME
+                                                                                                                                                                               PHASE
+                                                                                                                                                                                                  4
+                                             ROAD FROM                                                                                                   1          2                 3
+
+                                                   A  DEVANAHALLI                                                                               R            S          S
+
+                                DATA               B  HEBBAL                                                                                                            SR                  S
+
+                                                   C  KODIGEHALLI                                                                                                                                 RL
+
+                                             00:00                                                                                       07:00           10         50               15           10                 085
+
+                                             07:00                                                                                       08:30           20         30               30           30                 110
+
+                                             08:30                                                                                       11:00           20         35               30           30                 115
+
+                          TIMINGS 11:00 17:00 20 30 30 25 105
+
+                                             17:00                                                                                       20:00           25         40               40           40                 145
+
+                                             20:00                                                                                       22:00           20         30               35           30                 115
+
+                                             22:00                                                                                       23:00           20         30               25           25                 100
+
+                                             23:00                                                                                       23:59           10         50               15           10                 085
+
+                                KODIGEHALLI GATE JUNCTION, HEBBAL POLICE STATION - FIXED
+
+                                                                                                                                                                60
+

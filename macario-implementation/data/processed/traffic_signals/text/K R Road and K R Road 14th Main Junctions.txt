@@ -1,0 +1,78 @@
+                        K.R. ROAD JUNCTION (NEAR JSS), BANASHANKARI POLICE STATION - FIXED
+
+                                                                                                                         TIMINGS DATA                                                                                                          CYCLE
+                                                                                                                                                                                                                                                TIME
+                                                                                                                                        PHASE
+                                                                                                                                                                                                                                  5
+                              ROAD FROM                                  1                                               2          3                                 4
+
+                              A               MARKET                     RL S                                            LS         L
+
+                              B               BANASHANKARI                                                               LS                                                                                                    EXCLUSIVE
+                                                                                                                                                                                                                                  PEDESTRIAN
+                        DATA
+
+                              C               JAYANAGAR                                                                         RL S                                  LS
+
+                              D                  THYAGARAJA              L                                                                                            LS
+
+                                                 NAGARA
+
+                              07:00              08:00                   40                                              20         30                                40                                                          10          140
+
+                              08:00              12:00                   60                                              30         40                                60                                                          10          200
+
+TIMINGS 12:00                                    16:00                   40                                              20         30                                40                                                          10          140
+
+                              16:00              22:00                   60                                              30         40                                60                                                          10          200
+
+                              22:00              23:00                   60                                              30         40                                60                                                       10             200
+
+SUNDAY 07:30                                     22:30                   40                                              20         30                                40                                                          10          140
+
+                                                 FROM
+                                                    BANASHANKARI
+                                                 B
+                                                                                                                                                               B
+                                                                                    D                                           FROM BHARATI
+                                                                                                     FROM THYGARAJA             NARSING HOME
+                                                                                                             NAGARA
+FROM JAYANAGAR                                                                                                                                                                                                                                        C
+                     C
+                                                                                                                                                                                                                                                             FROM
+                                                                                                                                                                                                                                                      BANASHANKARI
+
+                                                                                                                                                                                                                            A
+                                              A
+                                 FROM MARKET                                                                                                                              FROM
+                                                                                                                                                                             TYAGARAJA
+
+                                                                                                                                                                                 NAGAR
+
+                        K.R. RD X TYAGARAJA NAGAR RD                                                                 TIMINGS DATA                                                                                                             CYCLE
+                                                                                                                                                                                                                                               TIME
+                                                                                                                                           PHASE
+                                                                                                                                                                                                                                               091
+                                     ROAD FROM                                                                       1          2                                 3                                                            4               131
+                                                                                                                                                                                                                                               101
+                                              A TYAGARAJA NAGAR R L L                                                                                                     EXCLUSIVE                                                            136
+                                                                                                                                                                             PEDESTRIAN                                                        091
+                        DATA                  B  BHARATI NURSING                                                             R      S                                 S
+
+                                                 HOME
+
+                                              C  BANASHANKARI                                                        L                                            LS
+
+                                 08:00                            09:00                                              25         30                                30      06
+
+                                 09:00                            12:00                                              40         50                                35      06
+
+                        TIMINGS 12:00                             17:00                                              30         35                                30      06
+
+                                 17:00                            20:30                                              40         50                                40      06
+
+                                 20:30                            22:00                                              25         30                                30      06
+
+                              K.R.ROAD 14TH MAIN, BANASHANKARI POLICE STATION - FIXED
+                                                                                   25
+

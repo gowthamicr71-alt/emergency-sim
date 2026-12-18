@@ -1,0 +1,86 @@
+          ISRO JUNCTION - AIRPORT ROAD, AIRPORT POLICE STATION - VAC
+
+                                                                                                               TIMINGS DATA
+
+          OLD AIRPORT RD X WIND                                                                                         PHASE                                                                                                             CYCLE
+                    TUNNEL RD                                                                                                                                                                                                              TIME
+
+             ROAD FROM                                                                                 1       2        3                                                                             4
+
+                  A                                                      WIND TUNNEL             RL S
+                                                                               ROAD
+                  B                                                                                            RL S     L S*                            EXCLUSIVE
+   DATA                                                                    DOMLUR                                                                          PEDESTRIAN
+                                                                                                       L R* L S
+                  C                                                          HAL
+
+                 D                                                                                **
+                                                                                       ISRO       RL
+
+             07:00                                                                     08:30      25           35       65                              10                                                                                138
+                                                                                                                                                                                                                                          193
+             08:30                                                                     11:30      40           50       90                              10                                                                                138
+                                                                                                                                                                                                                                          193
+             11:30                                                                     16:30      25           35       65                              10                                                                                138
+                                                                                                                                                                                                                                          138
+TIMINGS 16:30 20:30 40 50 90 10
+                                                                                                                                                                                                                                                       NOTE : * BLINK
+             20:30                                                                     23:00      25           35       65                              10
+
+SUNDAY 07:00                                                                           22:30      25           35       65                              10
+
+                                                                      A     FROM WIND                                                                                                                                  FROM
+                                                                         TUNNEL ROAD                                                                                                                                      KARIYAMMANAGAR
+                          PIZZA
+                            HUT                                                                                                           SERVICE ROAD                                                                 D
+                                                                                                                              B
+FROM HAL                                                                                                                      FROM                                                                                                                         SERVICE ROAD
+AIRPORT C                                                                                                          DEVARABISENAHALLI
+                                                                                                                                                                                                                                                                                 FROM
+                                                                                               B                                       SERVICE ROAD                                                                                                                       MARATHAHALLI
+                                                                                              FROM DOMLUR                                                                                                                                                         A
+                                                                                                                                                                                                                                                          SERVICE ROAD
+                                                                                                   SIGNAL
+
+                                                                                                                                                                                                   C  KADUBESANAHALLI
+                 ISRO
+
+SILK BOARD RD X MARATHALLI RD                                                                              TIMINGS DATA                                                                                                             CYCLE
+                                                                                                                                                                                                                                     TIME
+                                                                                                                          PHASE
+                                                                                                                                                                                                                       5
+          ROAD FROM                                                                                 1      2         3           4
+                                                                                              RL S
+          A          MARATHALLI                                                                            LS                                                                                                          L
+
+          B          DEVARABISANA                                                                          L S RL S              L
+
+                     HALLI JN
+
+DATA
+
+          C KADUBESANAHALLI                                                                                          L  RL S
+
+          D KARIYAMMANAGAR                                                                    L                                                                                                       RL S
+
+          07:00                                                          08:00                20           60      15            15                                                                                    15                 125
+
+          08:00                                                          11:00                30           80      30            25                                                                                    25                 190
+
+TIMINGS
+
+          11:00                                                          17:30                25           60      25            25                                                                                    25                 160
+
+          17:30                                                          21:30                30           80      30            25                                                                                    25                 190
+
+          21:30                                                          22:00                15           50      15            15                                                                                    15                 110
+
+SATURDAY                                                                                      15           50      15            15
+
+&         07:00                                                          22:00                                                                                                                                         15                 110
+
+SUNDAY
+
+   KADUBEESANAHALLI JUNCTION, AIRPORT POLICE STATION - FIXED
+                                                          8
+

@@ -1,0 +1,72 @@
+BASAVAMANTAPA CIRCLE JUNCTION, Dr. RAJKUMAR ROAD, MAGADI ROAD POLICE STATION - FIXED
+
+                                                                                      TIMINGS DATA                                                                                                                               CYCLE
+                                                                                                                                                                                                                                  TIME
+                                                                                                           PHASE
+                                                                                                                                                                                                                  4
+                      ROAD FROM                                                          1             2                 3
+
+                      A MAGADI ROAD R L S                                                              LS                                                                                          EXCLUSIVE
+                                                                                                                                                                                                      PEDESTRIAN
+                DATA  B                                                BASHYAM                         LS                L
+
+                                                                       CIRCLE
+
+                      C                                                RAJAJINAGAR                                RL
+
+                                                                       6TH BLOCK
+
+                      07:00                                            08:00          20               35         15                                                                                              07             077
+
+                      08:00                                            11:00          30               50         25                                                                                              10             115
+
+                TIMINGS 11:00                                          17:00          20               40         20                                                                                              07             087
+
+                      17:00                                            20:00          30               50         25                                                                                              10             115
+
+                      20:00                                            23:00          20               35         15                                                                                              06             076
+
+                SUNDAY 07:30                                           22:00          20               35         15                                                                                              06             076
+
+FROM MAGADI  A                                                                                                                                     A
+                                                                                                                              FROM
+ROAD                                                                                                                    DASARAHALLI
+
+                                                                                      B                                                                                                                                                   B FROM
+                                                                                            FROM BASHYAM                                                                                                                                        PRASANNA
+                                                                                                   CIRCLE
+                CONTROLLER                           FROM
+                                                        RAJAJINAGAR                                                                                                                             C
+                                                    C
+                                                            6TH BLOCK
+                                                                                                                                                                                                 FROM
+                                                                                                                                                                                                    CHOLARAPALYA
+
+                      MAGADI RD X CHOULURPALYA RD                                     TIMINGS DATA                                                                                                                                 CYCLE
+                                                                                                                                                                                                                                    TIME
+                                                                                                                  PHASE
+                                                                                                                                                                                                                      4
+                                                       ROAD FROM                            1              2                3
+
+                                                       A               DASARAHALLI    R         S              S                                                                                                  EXCLUSIVE
+                                                                                                                                                                                                                     PEDESTRIAN
+                DATA                                   B               PRASANNA                            LS               L
+
+                                                       C               CHOLARAPALYA         L                     RL
+
+                                                       07:00                   08:00        20             40            20                                                                                       05             085
+
+                                                       08:00                   11:00        20            50             25                                                                                       05             100
+
+                                                       11:00                   16:00        15            40             20                                                                                       05             080
+
+                TIMINGS 16:00 21:00 20                                                                    50             25                                                                                       05             100
+
+                                                       21:00                   23:00        20             40            20                                                                                       05             085
+
+                SUNDAY 07:30                                                   22:30        20             40            20                                                                                       05             090
+
+                      CHOLUR PALYA JUNCTION, MAGADI ROAD POLICE STATION - FIXED
+
+                                                                                                   89
+

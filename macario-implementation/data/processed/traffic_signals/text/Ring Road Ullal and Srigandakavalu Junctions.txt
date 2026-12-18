@@ -1,0 +1,81 @@
+RING ROAD -ULLAL JUNCTION, KAMAKSHIPALYA POLICE STATION - FIXED
+
+                                                                                                        TIMINGS DATA                                                    CYCLE
+                                                                                                                                                                         TIME
+                                                                                                                               PHASE
+                                                                                                                                                           5
+      ROAD FROM                                                                                   1           2          3                    4
+
+      A                                                                    NAGARBHAVI             RL S                   L
+
+                                                                           CIRCLE                                                                          EXCLUSIVE
+                                                                                                                                                              PEDESTRIAN
+      B                                                                    KENGERI                            RL S                            L
+
+DATA
+
+      C                                                                    UNIVERCITY                         L      RL S
+
+                                                                           CIRCLE
+
+      D                                                                    ULLAL                  L                                       RL S
+
+      08:00                                                                   11:00               45          45         30                   25           10             155
+
+TIMINGS 11:00                                                                 16:00                                  BLINKING MODE
+
+      16:00                                                                   20:00               45          45         30                   25           10             155
+
+      09:00                                                                   11:00               35          35         20                   15           10             115
+
+SUNDAY 11:00                                                                  17:00                                  BLINKING MODE
+
+      17:00                                                                   20:00               35          35         20                   15           10             115
+
+                                                                           B  FROM
+                                                                                  KENGERI
+
+                                                                                                                                       A
+
+                                                                                                                            FROM
+                                                                                                                     SUNKADAKATTE
+
+FROM UNIVERCITY                                                                                       FROM                                                                                                                                 B
+                                                                                                  ULLAL ROAD                                                                                                                             FROM
+      CIRCLE C
+                                                                                                   D                                                                                                                             KOTTEGEPALYA
+                                                                        A
+                                                                                                                                                                                      CONTROLLER
+                                                                                                                                                  C
+
+      FROM                                                                                                                                           FROM
+         NAGARABHAVI                                                                                                                              KENGERI
+
+MAGADI ROAD X OUTER RING ROAD                                                                         TIMINGS DATA                                                       CYCLE
+                                                                                                                                                                           TIME
+            ROAD FROM                                                                                                         PHASE
+                                                                                                                                                           4
+                                                                                                        1            2                    3
+
+                      A                                                       SUNKADAKATTE R                  S          S                                 EXCLUSIVE
+                                                                                                                                                              PEDESTRIAN
+DATA                  B                                                       KOTTEGEPALYA                           LS                   L
+
+                      C                                                       KENGERI                   L                                 RL
+
+      07:00                                                                                08:00        20           50                   30               10             110
+
+      08:00                                                                                11:00        30           75                   50               10             165
+
+TIMINGS 11:00                                                                              16:00        20           50                   30               10             110
+
+      16:00                                                                                21:00        30           75                   50               10             165
+
+      21:00                                                                                22:00        20           50                   30               00             100
+
+SUNDAY 07:30                                                                               22:00        20           50                   30               10             110
+
+SRIGANDAKAVALU JUNCTION, KAMAKSHIPALYA POLICE STATION - FIXED
+
+                                                                                                                 78
+

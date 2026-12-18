@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en" data-type="software" data-site-kind="software">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0d171e" />
+  <meta name="description" content="Follow an illustrative emergency-dispatch run through incident intake, unit assignment, route selection and simulation review in Bengaluru." />
+  <meta name="page-type" content="software" />
+  <meta name="site-kind" content="software" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Emergency Dispatch Simulator | Response Intelligence" />
+  <meta property="og:description" content="A scroll-led walkthrough of one simulated emergency response, from report to route review." />
+  <title>Emergency Dispatch Simulator | Response Intelligence</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='7' fill='%2349d8ea'/%3E%3Cpath d='M17 7h6v10h10v6H23v10h-6V23H7v-6h10z' fill='%230d171e'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600&family=Sora:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./dispatch-journey.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script defer src="./dispatch-journey.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Response Intelligence home">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="brand-name">RESPONSE<span>/</span>INTELLIGENCE</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#platform">The platform</a>
+        <a href="#workflow">How it works</a>
+        <a href="#method">Method &amp; data</a>
+        <a class="nav-cta" href="/">Open the simulator <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="platform" aria-labelledby="hero-title" data-enter>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> REAL-TIME EMERGENCY RESPONSE INTELLIGENCE</p>
+          <h1 id="hero-title">Every Second Matters.<br /><span>Every Route Counts.</span></h1>
+          <p class="hero-lead">An emergency dispatch and traffic-routing simulator for Bengaluru. Follow one illustrative response as it moves from incident report to route review.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="/">Explore the Platform <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="#workflow">Discover How It Works <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-footnote"><span>ONE RESPONSE</span><span>FOUR DECISIONS</span><span>SIMULATED DATA</span></div>
+        </div>
+
+        <div class="product-window" aria-label="Illustrative Bengaluru incident map preview">
+          <div class="window-head">
+            <div class="window-title"><span class="window-symbol" aria-hidden="true">+</span><span>Dispatch overview</span></div>
+            <span class="status-pill"><i aria-hidden="true"></i> Simulation</span>
+          </div>
+          <div class="map-holder hero-map-holder">
+            <canvas class="fallback-network" aria-hidden="true"></canvas>
+            <div id="hero-map" class="map-view" role="img" aria-label="Illustrative incident on OpenStreetMap tiles with a synthetic study road graph, centered on Bengaluru"></div>
+            <div class="map-overlay-label map-label-top">BENGALURU <span>STUDY NETWORK</span></div>
+            <div class="map-overlay-label map-label-bottom">INCIDENT 0148 <span>ILLUSTRATIVE EVENT</span></div>
+          </div>
+          <div class="window-foot"><span>BASE MAP <b>OPENSTREETMAP</b></span><span>ROAD OVERLAY <b>SYNTHETIC STUDY GRAPH</b></span></div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#workflow"><span class="scroll-line" aria-hidden="true"></span> Follow one response</a>
+    </section>
+
+    <section class="story" id="workflow" data-big-scene="dispatch-response" data-big-scene-opts='{"hold":1}' aria-labelledby="story-title">
+      <div class="story-wrap">
+        <div class="story-intro">
+          <p class="eyebrow eyebrow-light">A SIMULATED RESPONSE / BENGALURU</p>
+          <h2 id="story-title">One dispatch.<br /><span>Four connected decisions.</span></h2>
+          <p>The map stays in view while the run changes. Scroll through the sequence or choose a stage directly.</p>
+        </div>
+
+        <div class="story-layout">
+          <div class="chapter-list" aria-label="Dispatch sequence">
+            <article class="chapter is-active" id="chapter-report" data-stage="0" aria-labelledby="chapter-title-1">
+              <button class="chapter-select" type="button" data-stage-select="0" aria-pressed="true">
+                <span class="chapter-index">01</span><span class="chapter-title" id="chapter-title-1">Receive the incident</span><span class="chapter-arrow" aria-hidden="true">↘</span>
+              </button>
+              <p>A report enters with a location, incident type and severity. The simulator places the event on the map for the run.</p>
+              <span class="chapter-state">INCIDENT / OPEN</span>
+            </article>
+            <article class="chapter" id="chapter-unit" data-stage="1" aria-labelledby="chapter-title-2">
+              <button class="chapter-select" type="button" data-stage-select="1" aria-pressed="false">
+                <span class="chapter-index">02</span><span class="chapter-title" id="chapter-title-2">Assign a response unit</span><span class="chapter-arrow" aria-hidden="true">↘</span>
+              </button>
+              <p>The dispatch view changes as an example unit is assigned. Vehicle type and availability stay visible beside the incident.</p>
+              <span class="chapter-state">FLEET / ASSIGNED</span>
+            </article>
+            <article class="chapter" id="chapter-route" data-stage="2" aria-labelledby="chapter-title-3">
+              <button class="chapter-select" type="button" data-stage-select="2" aria-pressed="false">
+                <span class="chapter-index">03</span><span class="chapter-title" id="chapter-title-3">Trace a traffic-aware route</span><span class="chapter-arrow" aria-hidden="true">↘</span>
+              </button>
+              <p>The selected route is drawn against the study graph. Simulated road costs can change how a routing strategy moves through the network.</p>
+              <span class="chapter-state">NETWORK / ROUTE SHOWN</span>
+            </article>
+            <article class="chapter" id="chapter-review" data-stage="3" aria-labelledby="chapter-title-4">
+              <button class="chapter-select" type="button" data-stage-select="3" aria-pressed="false">
+                <span class="chapter-index">04</span><span class="chapter-title" id="chapter-title-4">Review the run</span><span class="chapter-arrow" aria-hidden="true">↘</span>
+              </button>
+              <p>Inspect the completed simulation and compare its dispatch choices. Results describe this run only; they are not live-service outcomes.</p>
+              <span class="chapter-state">RUN / REVIEW</span>
+            </article>
+          </div>
+
+          <aside class="story-scene" aria-label="Dispatch map, updated by the response stages">
+            <div class="scene-topbar"><span><span class="scene-live-dot" aria-hidden="true"></span> RESPONSE SIMULATION</span><span id="scene-step-label">01 / 04</span></div>
+            <div class="scene-map-wrap">
+              <canvas class="fallback-network" aria-hidden="true"></canvas>
+              <div id="story-map" class="map-view" role="img" aria-label="Illustrative emergency incident in Bengaluru; no live call or dispatch is shown"></div>
+              <div class="scene-tag scene-incident"><span class="tag-mark tag-alert" aria-hidden="true">!</span><span><b>INCIDENT 0148</b><small>Illustrative event</small></span></div>
+              <div class="scene-tag scene-unit" id="scene-unit-tag" hidden><span class="tag-mark tag-unit" aria-hidden="true">A</span><span><b>UNIT A—04</b><small>Example vehicle</small></span></div>
+              <div class="scene-map-note">SYNTHETIC STUDY GRAPH <span>·</span> ILLUSTRATIVE ROUTE</div>
+            </div>
+            <div class="scene-detail">
+              <div><p class="scene-kicker" id="scene-kicker">01 / Incident intake</p><h3 id="scene-title">A report is placed on the map.</h3></div>
+              <p id="scene-description" class="scene-description">Incident location and severity start the simulated response.</p>
+            </div>
+            <div class="stage-controls" role="group" aria-label="Choose a response stage">
+              <button type="button" data-stage-select="0" aria-label="Show stage 1, receive the incident" aria-pressed="true">01</button>
+              <button type="button" data-stage-select="1" aria-label="Show stage 2, assign a response unit" aria-pressed="false">02</button>
+              <button type="button" data-stage-select="2" aria-label="Show stage 3, trace a route" aria-pressed="false">03</button>
+              <button type="button" data-stage-select="3" aria-label="Show stage 4, review the run" aria-pressed="false">04</button>
+              <span class="stage-hint">Select a stage</span>
+            </div>
+            <p class="sr-only" id="scene-live" aria-live="polite" aria-atomic="true">Stage 1 of 4. Incident intake.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="method" id="method" aria-labelledby="method-title">
+      <div class="method-wrap">
+        <div class="method-heading">
+          <p class="eyebrow">METHOD &amp; DATA</p>
+          <h2 id="method-title">A map is not a live dispatch feed.</h2>
+          <p>The page demonstrates a simulation workflow. Its map sources, study graph and sample markers are deliberately separated from operational emergency data.</p>
+        </div>
+        <div class="data-ledger" aria-label="Map and simulation data sources">
+          <div><span>Basemap</span><strong>OpenStreetMap tiles centered on Bengaluru</strong></div>
+          <div><span>Road overlay</span><strong>Local synthetic study graph from the project</strong></div>
+          <div><span>Incident, unit, station and route</span><strong>Illustrative map layers for this walkthrough</strong></div>
+          <div><span>Machine-learning integration</span><strong>Not enabled in the current dashboard path</strong></div>
+          <div><span>Simulation output</span><strong>Run results only; no field-service guarantees</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="close" aria-labelledby="close-title">
+      <div class="close-wrap">
+        <div><p class="eyebrow eyebrow-light">REAL-TIME EMERGENCY RESPONSE INTELLIGENCE</p><h2 id="close-title">See every decision<br /><span>in the same run.</span></h2><p>Open the simulator dashboard to inspect its controls and current project workflow.</p></div>
+        <a class="button button-primary" href="/">Open the Simulator <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#top" aria-label="Response Intelligence, back to top"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span class="brand-name">RESPONSE<span>/</span>INTELLIGENCE</span></a>
+    <p>Map tiles © OpenStreetMap contributors. Local road layer: synthetic project study graph. Incident, vehicle, station and route: illustrative.</p>
+    <a class="footer-up" href="#top">Back to top ↑</a>
+  </footer>
+</body>
+</html>

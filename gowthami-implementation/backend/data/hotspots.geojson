@@ -1,0 +1,53 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.572675,
+          12.899954
+        ]
+      },
+      "properties": {
+        "method": "kmeans",
+        "cluster_id": 1,
+        "n_incidents": 70,
+        "data_source": "ryan-engine-db"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.691961,
+          12.99993
+        ]
+      },
+      "properties": {
+        "method": "kmeans",
+        "cluster_id": 2,
+        "n_incidents": 53,
+        "data_source": "ryan-engine-db"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.527247,
+          13.039205
+        ]
+      },
+      "properties": {
+        "method": "kmeans",
+        "cluster_id": 3,
+        "n_incidents": 70,
+        "data_source": "ryan-engine-db"
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+                                                           KUDULU GATE JUNCTION, MADIWALA POLICE STATION - FIXED
+
+                                                                                                      TIMINGS DATA
+
+                                                                                                                                                           PHASE                                                 CYCLE
+                                                                                                                                                                                                                  TIME
+                                                           ROAD FROM                                  1                                                 2         3
+                                                                                                                                                                                                  4
+
+                                                           A      HOSUR                 R                S                                                 S                                      EXCLUSIVE
+                                                                                                                                                                                                     PEDESTRIAN
+            DATA                                           B      MADIWALA                                                                              LS R
+
+                                                           C      KUDLU                                                                                          RL
+
+                                                           07:00          08:00                       20                                                35            20 (15)                     15 (10)        090 (080)
+                                                                          11:00                       30 (25)                                           45 (40)       20 (15)                     15 (10)        110 (090)
+            TIMINGS                                        08:00          17:00                       25                                                35            15                          10
+                                                           11:00          21:00                       35 (25)                                           45 (40)       20 (15)                     15 (10)            085
+            WEEKDAYS /                                     17:00          23:00                       20                                                35            15                          06             115 (090)
+
+            (SATURDAY                                                                                                                                                                                                076
+             & SUNDAY)
+
+                                                           21:00
+
+            AMAZON                                                        FROM HOSUR                                                                                      DAIRY       B                                                                        FROM ADUGO
+               DISTRIBUTOR                                                                              SERVICE ROAD                                                 FR C O IR M CLE                                                                          C       DI
+                                             SERVICE ROAD                                                                              AGARWAL
+                                                                                                                                          HOSPITAL
+FROM KUDLU
+   VILLAGE
+
+            SERVICE ROAD                                                                SERVICE ROAD
+                                          FROM
+                                             MADIWALA                                                                                                                A                     FRO
+                                                                                                                                                                                      MADIWALA M
+
+                                                                                                      TIMINGS DATA
+
+                                                           DR. MARIGOWDA RD X HOSUR RD JN                                                                  PHASE                                  CYCLE
+                                                                                                                                                                                                   TIME
+                                                                  ROAD FROM                              1                                                 2            3
+                                                                                                                                                                                                   110
+                                                                  A       MADIWALA                       LS                                                L         EXCLUSIVE                     160
+                                                                                                                                                                        PEDESTRIAN                 110
+                                                           DATA   B       DAIRY CIRCLE                                                                  RL                                         160
+                                                                                                                                                                                                   110
+                                                                  C       ADUGODI                                                                   S                                              110
+
+                                                                  07:00          08:30                   40                                                60        10
+
+                                                                  08:30          11:00                   60                                                90        10
+
+                                                           TIMINGS 11:00         16:30                   40                                                60        10
+
+                                                                  16:30          20:30                   60                                                90        10
+
+                                                                  20:30          23:00                   40                                                60        10
+
+                                                           SUNDAY 07:00          22:30                   40                                                60        10
+
+            MADIWALA CHECK POST JUNCTION, MADIWALA POLICE STATION - VAC
+
+                                                                                                                                                    87
+

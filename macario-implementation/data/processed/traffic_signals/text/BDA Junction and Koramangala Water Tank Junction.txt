@@ -1,0 +1,71 @@
+              BDA JUNCTION, ADUGODI TRAFFIC POLICE STATION - FIXED
+
+KORAMANGALA 100FT INNER RING                                                                            TIMINGS DATA                                                                      CYCLE
+              RD X 7 TH MAIN                                                                                                                                                               TIME
+                                                                                                                   PHASE
+
+           ROAD FROM                                                                       1                  2                  3                                     4
+
+              A                                                WATER TANK            R         S                  S                                       EXCLUSIVE
+                                                                                                                                                             PEDESTRIAN
+DATA          B                                                CANARA BANK                                    LS                 L
+
+              C                                                WIPRO JUNCITON              L                                     RL
+
+           07:00                                               08:00                       20                 35                 20                                    10                 085
+
+           08:00                                               11:00                       20                 60                 35                                    10                 125
+
+TIMINGS 11:00                                                  16:00                       20                 40                 25                                    10                 095
+
+           16:00                                               21:00                       20                 65                 35                                    10                 130
+
+           21:00                                               23:00                       20                 35                 15                                    10                 080
+
+SUNDAY 08:00                                                   22:00                       20                 35                 20                                    10                 085
+
+                  A                                                                                                                                                                    BFROM
+ FROM KMG                                                                                                                                                                     KRUPANIDHI
+WATER TANK                                                                                                                                                                                                           INDIAN INSTITUTE
+                                                                                        B      FROM                                      KORAMANGALA                                                                OF ASTROPHYSICS
+                 KORAMANGALA                                                                                                               WATER TANK
+                 BDA COMPLEX                                                               KORAMANGALA                                                                                                                  C FROM
+                                                                                                                  FROM BDA D
+                                                            C                              CANARA BANK                                                                                                                                        MADIWALA
+                                                                                                                  JUNCTION
+                                                                            NANDINI                                                                                    A
+                                                                            PALACE                                                          STLJOHNS
+                                                                                                                                             HOSPITAL
+                  FROM WIPRO
+                     JUNCTION
+
+                                                                                                                                                          FROM
+                                                                                                                                                             ST.JOHNS
+
+SARJAPURA RD X KORAMANGALA                                                                           TIMINGS DATA                                                                        CYCLE
+        100 FT INNER RING RD                                                                                                                                                               TIME
+                                                                                                                    PHASE
+            ROAD FROM                                                                                                                                                      5
+                                                                                  1                     2            3                                 4
+                                                                            RL S
+           A      ST.JOHNS                                                                           LS                                                                    L
+                                                                                  L
+           B      KRUPANIDHI                                                                         LS           EXCLUSIVE                            L
+                                                                                 25                                  PEDESTRIAN
+DATA                                                                          45 (30)
+                                                                               35 (30)
+           C      MADIWALA                                                     50 (40)                                           RL S
+                                                                               35 (25)
+           D      BDA JUNCTION                                                                                                                                         RL S
+
+           07:00                                               08:00                                   30          10                  30                                35                 130
+                                                               11:00                                 45 (30)       10                45 (30)                           60 (40)            205 (140)
+TIMINGS    08:00                                               16:00                                               10                35 (30)                           45 (40)            170 (145)
+weekdays   11:00                                               21:30                                   35          10                40 (30)                           55 (40)            190 (155)
+/(sunday)  16:00                                               23:00                                   35         10 (7)             40 (30)                           35 (30)            150 (122)
+                                                                                                       30
+           21:30
+
+           KORAMANGALA WATER TANK, ADUGODI POLICE STATION - FIXED
+                                                                2
+

@@ -1,0 +1,87 @@
+            NGV REAR GATE JUNCTION, ADUGODI TRAFFIC POLICE STATION - FIXED
+
+                                                                   TIMINGS DATA
+
+            KORAMANGALA 80FT PERIPHERAL                                        PHASE                                                                     CYCLE
+                        RD X 80 FT ROAD                                                                                                                    TIME
+                                                               1           2          3
+                        ROAD FROM                                                                                                            4
+
+                  A            SONY WORLD           RL S                              L                                          EXCLUSIVE
+                                                                                                                                    PEDESTRIAN
+            DATA  B PASSPORT OFFICE                                    RL S
+
+                  C            KORAMANGALA                                 L       RL S
+
+                               POLICE STATION
+
+                  07:00           09:00                        35          30        25                                          10                                         100
+
+                  09:00           11:00                        65          40        35                                          10                                         150
+
+            TIMINGS 11:00         16:00                        45          30         25                                         10                                         110
+
+                  16:00           20:00                        65          40         35                                         10                                         150
+
+                  20:00           22:00                        30          25         20                                         10                                         085
+
+SUNDAY 08:00                      22:30                        35          30         25                                         10                                         100
+
+                                  FROM                                                                                                                      A
+                                     KORAMANGAL PS
+                               C                                                                                                                            FROM
+                                                                                                                                                               SRINIVAGILU
+
+FROM SONY                                                                                                             SUBHIKSHA                                              MAHINDRA
+   WORLD A                                                                                                                                                                  SHOWROOM
+                                                                                      FROM NATIONAL
+                                                                                                                                                                                                            FROM
+                                                                               C GAMES SPORTS VILLAGE
+                                                                                                                                                                                           MAHARAJA JN D
+                                                    B
+
+                                                       FROM PASSPORT
+                                                               OFFICE
+
+                                                                                             INVESTSMART                                                                     SONY
+                                                                                                                                                                            WORLD
+
+                  FROM NGV                                                                                                       FROM BDA
+                                                                                                                                    COMPLEX
+
+                                                                                                                                 B
+
+                                                                       TIMINGS DATA                                                                           CYCLE
+                                                                                                                                                               TIME
+                                                                                      PHASE
+                                                                                                                                                 5
+                  ROAD FROM                         1                  2       3             4
+
+                            A  SRINIVAGILU          RL S               LS                    L
+
+                            B  BDA COMPLEX                             LS      L                                                             EXCLUSIVE
+                                                                                                                                                PEDESTRIAN
+            DATA                                                               RL S
+                            C SPORTS VILLAGE NATIONAL GAMES L
+
+                            D  MAHARAJA JN                                            RL S
+
+                  07:00           08:00             35                 45      65            50                                              10                             205
+
+                  08:00           11:00             50                 85      65            55                                              10                             265
+
+                  11:00           17:00             40                 65      50            50                                              10                             215
+
+            TIMINGS 17:00         21:00             50                 85      65            55                                              10                             265
+
+                  21:00           22:00             40                 50      55            50                                              10                             205
+
+                  22:00           23:30             30                 30      20            20                                              05                             105
+
+                  23:30           24:00             20                 20      15            15                                              05                             075
+
+            SUNDAY 08:00          23:00             40                 65      50            50                                              10                             215
+
+SONY WORLD (KORAMANGALA 80FT. RD), JUNCTION, ADUGODI POLICE STATION - VAC
+                                                                       5
+

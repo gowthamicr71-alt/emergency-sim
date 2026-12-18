@@ -1,0 +1,1599 @@
+{
+  "pdf_count": 124,
+  "status_counts": {
+    "text": 121,
+    "partial": 0,
+    "no_text": 3
+  },
+  "documents": [
+    {
+      "file": "14th Cross Peenya and Bagalgunte Junctions.pdf",
+      "pages": null,
+      "text_chars": 666,
+      "status": "text",
+      "junction_headers": [
+        "TH CROSS PEENYA JUNCTION, PEENYA POLICE STATION - FIXED",
+        "BAGALGUNTE JUNCTION, PEENYA POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "29th BTM Road and Arakere Gate Junctions.pdf",
+      "pages": null,
+      "text_chars": 936,
+      "status": "text",
+      "junction_headers": [
+        "TH BTM ROAD JUNCTION, MICO LAYOUT POLICE STATION - FIXED",
+        "ARAKERE GATE JUNCTION, MICO LAYOUT POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Adigas and Anjeneya Temple Junctions.pdf",
+      "pages": null,
+      "text_chars": 752,
+      "status": "text",
+      "junction_headers": [
+        "ADIGAS JUNCTION (ULSOOR RD. - DICKENSON RD.), ULSOOR POLICE STATION - SYNC",
+        "ANJENEYA TEMPLE JUNCTION, ULSOOR POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Adugodi and Aishwarya Junctions.pdf",
+      "pages": null,
+      "text_chars": 982,
+      "status": "text",
+      "junction_headers": [
+        "ADUGODI JUNCTION, ADUGODI POLICE STATION - VAC",
+        "AISHWARYA JUNCTION ("
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Anepalya and Arts and Craft Circle Junctions.pdf",
+      "pages": null,
+      "text_chars": 726,
+      "status": "text",
+      "junction_headers": [
+        "ANEPALYA JUNCTION, ASHOK NAGAR POLICE STATION - FIXED",
+        "B CIRCLEROAD",
+        "C KAMRAJ CIRCLE L RL S",
+        "ARTS & CRAFT CIRCLE JUNCTION, ASHOK NAGAR POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Arvind Super Bazaar and Attimobbe Junctions.pdf",
+      "pages": null,
+      "text_chars": 790,
+      "status": "text",
+      "junction_headers": [
+        "ARVIND SUPER BAZAAR JUNCTION, BANASHANKARI POLICE STATION - FIXED",
+        "ATTIMOBBE JUNCTION, BANASHANKARI POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Automart and Ayyappa Temple Junctions.pdf",
+      "pages": null,
+      "text_chars": 703,
+      "status": "text",
+      "junction_headers": [
+        "AUTOMART JUNCTION, MADIWALA POLICE STATION - FIXED",
+        "AYYAPPA TEMPLE JUNCTION, MADIWALA POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Baglur Cross and Hunsemarenahalli Junctions.pdf",
+      "pages": null,
+      "text_chars": 914,
+      "status": "text",
+      "junction_headers": [
+        "BAGALUR CROSS JUNCTION, YELAHANKA POLICE STATION - FIXED",
+        "HUNSEMARENAHALLI JUNCTION, YELAHANKA POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Banashankari Bus Stand and Devegowda Petrol Bu.pdf",
+      "pages": null,
+      "text_chars": 985,
+      "status": "text",
+      "junction_headers": [
+        "BANASHANKARI BUS STAND JUNCTION, BANASHANKARI POLICE STATION - FIXED",
+        "DEVEGOWDA PETROL BUNK JUNCTION (RANI CHANNAMMA CIRCLE), BANASHANKARI POLICE STATION - VAC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Bangalore Body Builders and Medical College Ci.pdf",
+      "pages": null,
+      "text_chars": 687,
+      "status": "text",
+      "junction_headers": [
+        "BANGALORE BODY BUILDERS JUNCTION, CENTRAL POLICE STATION - FIXED",
+        "A SIRSI CIRCLE R S S EXCLUSIVE",
+        "FROM SIRSI CIRCLE JUNCTION",
+        "A BASAPPA CIRCLE R L S L EXCLUSIVE",
+        "C MINTO CIRCLE RL",
+        "MEDICAL COLLEGE CIRCLE JUNCTION, CENTRAL POLICE STATION - VAC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Basavamantapa Circle and Cholur Palya Junction.pdf",
+      "pages": null,
+      "text_chars": 756,
+      "status": "text",
+      "junction_headers": [
+        "BASAVAMANTAPA CIRCLE JUNCTION, D",
+        "CHOLUR PALYA JUNCTION, MAGADI ROAD POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "BDA Junction and Koramangala Water Tank Junction.pdf",
+      "pages": null,
+      "text_chars": 959,
+      "status": "text",
+      "junction_headers": [
+        "BDA JUNCTION, ADUGODI TRAFFIC POLICE STATION - FIXED",
+        "D BDA JUNCTION RL S"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "BEML Gate and Big Bazaar Junctions.pdf",
+      "pages": null,
+      "text_chars": 816,
+      "status": "text",
+      "junction_headers": [
+        "BEML GATE JUNCTION (SURANJANDAS ROAD JN), INDIRANAGAR POLICE STATION - FIXED",
+        "BIG BAZAAR JUNCTION (PHARMED FACTORY JN), INDIRANAGAR POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Bharathi Nursing Home and Chamarajpet 5th Main.pdf",
+      "pages": null,
+      "text_chars": 809,
+      "status": "text",
+      "junction_headers": [
+        "BHARATHI NURSING HOME JUNCTION (K.R. ROAD), BASAVANAGUDI POLICE STATION - FIXED",
+        "CIRCLE CIRCLE",
+        "B ROYAN CIRCLE LS",
+        "TH MAIN JUNCTION, BASAVANAGUDI POLICE STATION - VAC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Bhashyam Circle and Mekhri Circle Junctions.pdf",
+      "pages": null,
+      "text_chars": 862,
+      "status": "text",
+      "junction_headers": [
+        "BHASHYAM CIRCLE JUNCTION, SADASHIVA NAGAR POLICE STATION - VAC",
+        "A CIRCLE MARAMMA R L S L",
+        "FROM CIRCLE FROM A",
+        "MEKHRI CIRCLE JUNCTION, SADASHIVA NAGAR POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Bhashyam Circle Rajajinagar and ESI Hospital.pdf",
+      "pages": null,
+      "text_chars": 796,
+      "status": "text",
+      "junction_headers": [
+        "BHASHYAM CIRCLE-RAJAJINAGAR JUNCTION, RAJAJINAGAR POLICE STATION - FIXED",
+        "RAJAJINAGAR D CIRCLE",
+        "D BASHYAM CIRCLE L RL S",
+        "ESI HOSPITAL - RAJAJINAGAR JUNCTION, RAJAJINAGAR POLICE STATION -FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Bilekahalli and BTM 16th Main Outer Ring Road.pdf",
+      "pages": null,
+      "text_chars": 1020,
+      "status": "text",
+      "junction_headers": [
+        "BILEKAHALLI JUNCTION, MICO LAYOUT POLICE STATION - FIXED",
+        "TH MAIN - ORR JUNCTION, MICO LAYOUT POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Blood Bank and Devanga Hostel Junctions.pdf",
+      "pages": null,
+      "text_chars": 697,
+      "status": "text",
+      "junction_headers": [
+        "BLOOD BANK CIRCLE JUNCTION, ULSOOR GATE POLICE STATION - VAC",
+        "A SUBBAIAH CIRCLE R L S L",
+        "C RICHMOND CIRCLE",
+        "B HUDSON CIRCLE LS",
+        "DEVANGA HOSTEL JUNCTION, ULSOOR GATE POLICE STATION - VAC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "BMTC and K H Junctions.pdf",
+      "pages": null,
+      "text_chars": 793,
+      "status": "text",
+      "junction_headers": [
+        "BMTC JUNCTION (K.H. ROAD), WILSON GARDEN POLICE STATION - FIXED",
+        "A K.H.CIRCLE R S S EXCLUSIVE",
+        "K.H.CIRCLE FROM",
+        "K.H.CIRCLE",
+        "A K.H.CIRCLE S",
+        "K.H. JUNCTION, WILSON GARDEN POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Bommanahalli and G B Palya Junctions.pdf",
+      "pages": null,
+      "text_chars": 859,
+      "status": "text",
+      "junction_headers": [
+        "BOMMANAHALLI JUNCTION, MADIWALA POLICE STATION - FIXED",
+        "G.B.PALYA JUNCTION, MADIWALA POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Briyand Circle and Dr TCM Royan Road Junctions.pdf",
+      "pages": null,
+      "text_chars": 661,
+      "status": "text",
+      "junction_headers": [
+        "BRIYAND CIRCLE JUNCTION, CHIKKAPETH POLICE STATION - VAC",
+        "DATA B SIRSI CIRCLE R S S",
+        "FROM SIRSI CIRCLE C",
+        "DR. TCM ROYAN ROAD JUNCTION-NEAR AMBEDKAR STATUE, CHIKKAPETH POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Butchery and Cambell Junctions.pdf",
+      "pages": null,
+      "text_chars": 734,
+      "status": "text",
+      "junction_headers": [
+        "BUTCHERY JUNCTION, ASHOK NAGAR POLICE STATION - FIXED",
+        "CAMPBELL ROAD JUNCTION, ASHOK NAGAR POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Byappanahalli and CMH Road -Indiranagar 80 Fee.pdf",
+      "pages": null,
+      "text_chars": 810,
+      "status": "text",
+      "junction_headers": [
+        "BYAPPANAHALLI JUNCTION (SURANJANDAS & OM ROAD), INDIRANAGAR POLICE STATION - FIXED",
+        "FT. ROAD JUNCTION ("
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Canara Bank and Delmia Junctions.pdf",
+      "pages": null,
+      "text_chars": 639,
+      "status": "text",
+      "junction_headers": [
+        "CANARA BANK JUNCTION (JAYANAGAR",
+        "TH CROSS &",
+        "DELMIA - JAYANAGAR JUNCTION, JAYANAGAR POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Cash Pharmacy and CMP Gate Junctions.pdf",
+      "pages": null,
+      "text_chars": 710,
+      "status": "text",
+      "junction_headers": [
+        "CASH PHARMACY JUNCTION, ASHOK NAGAR POLICE STATION - VAC",
+        "DATA B NANJAPPA CIRCLE P RL",
+        "CMP GATE JUNCTION, ASHOK NAGAR POLICE STATION - VAC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "CB Roads Airport and Domlur Water Tank Juncti.pdf",
+      "pages": null,
+      "text_chars": 769,
+      "status": "text",
+      "junction_headers": [
+        "CB ROAD AIRPORT JUNCTION, ULSOOR POLICE STATION - FIXED",
+        "HOSP COMMAND IT O AL JUNCTION",
+        "DOMLUR WATER TANK JUNCTION, ULSOOR POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Chaundaraya Circle Udaya TV and Krishna Flou.pdf",
+      "pages": null,
+      "text_chars": 789,
+      "status": "text",
+      "junction_headers": [
+        "CHAUNDARAYA CIRCLE",
+        "KRISHNA FLOOR MILL JUNCTION, HIGH GROUNDS POLICE STATION - VAC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "CMH Roads Double Road Junction.pdf",
+      "pages": null,
+      "text_chars": 0,
+      "status": "no_text",
+      "junction_headers": [],
+      "has_timing_table": false,
+      "needs_ocr_or_visual_check": true
+    },
+    {
+      "file": "Coffee Board and Gopal Gowda Circle Junctions.pdf",
+      "pages": null,
+      "text_chars": 1058,
+      "status": "text",
+      "junction_headers": [
+        "COFFEE BOARD JUNCTION, CUBBON PARK POLICE STATION - SYNC",
+        "COMMISSIONER CIRCLE",
+        "A K.R.CIRCLE RL S LS",
+        "GOPAL GOWDA CIRCLE JUNCTION, CUBBON PARK POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Dairy Circle and Gurappanapalya Junctions.pdf",
+      "pages": null,
+      "text_chars": 772,
+      "status": "text",
+      "junction_headers": [
+        "DAIRY CIRCLE JUNCTION, MICO LAYOUT POLICE STATION - FIXED",
+        "GURAPPANAPALYA JUNCTION, MICO LAYOUT POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Devasandra and Gulabi Junctions.pdf",
+      "pages": null,
+      "text_chars": 671,
+      "status": "text",
+      "junction_headers": [
+        "DEVASANDRA JUNCTION, R.T. NAGAR POLICE STATION - FIXED",
+        "GULABI JUNCTION, R.T. NAGAR POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Doddaballapura Cross and Nandi Cross Rani Cro.pdf",
+      "pages": null,
+      "text_chars": 746,
+      "status": "text",
+      "junction_headers": [
+        "DODDABALLAPURA CROSS (VIJIPURA CROSS & BYPASS-DODDABALLAPURA) JUNCTION, DEVANAHALLI POLICE STATION - FIXED",
+        "NANDI CROSS (RANI CROSS) JUNCTION, DEVANAHALLI POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Doddanekund Junction.pdf",
+      "pages": null,
+      "text_chars": 0,
+      "status": "no_text",
+      "junction_headers": [],
+      "has_timing_table": false,
+      "needs_ocr_or_visual_check": true
+    },
+    {
+      "file": "DSouza Circle and Johnson Market Junctions.pdf",
+      "pages": null,
+      "text_chars": 651,
+      "status": "text",
+      "junction_headers": [
+        "D'SOUZA CIRCLE JUNCTION, ASHOK NAGAR POLICE STATION - FIXED",
+        "AG GAR INDIA CIRCLE",
+        "B SHULE CIRCLE RL S",
+        "JOHNSON MARKET JUNCTION, ASHOK NAGAR POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Electronic City Gate 2and Naganathapura Juncti.pdf",
+      "pages": null,
+      "text_chars": 969,
+      "status": "text",
+      "junction_headers": [
+        "NAGANATHAPURA JUNCTION, ELECTRONIC CITY POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Elite and K G Junctions.pdf",
+      "pages": null,
+      "text_chars": 553,
+      "status": "text",
+      "junction_headers": [
+        "ELITE JUNCTION, UPPAR PETH POLICE STATION - SYNC",
+        "A KG JUNCTION R S EXCLUSIVE",
+        "FROM KG JUNCTION A UPPARPET POLICE STATION",
+        "RAO CIRCLE RAO CIRCLE",
+        "K.G. JUNCTION, UPPAR PETH POLICE STATION - SYNC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Fire Force and Ring Road Near Kengunte Junctio.pdf",
+      "pages": null,
+      "text_chars": 836,
+      "status": "text",
+      "junction_headers": [
+        "FIRE FORCE JUNCTION (WCR",
+        "ND CROSS JN) RAJAJINAGAR - KAMAKSHIPALYA POLICE STATION",
+        "ND CROSS",
+        "TH CROSS",
+        "TH CROSS WEST OF FROM",
+        "RING ROAD NEAR KENGUNTE JUNCTION, KAMAKSHIPALYA POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "FTI and Mahalaxmi Junctions.pdf",
+      "pages": null,
+      "text_chars": 708,
+      "status": "text",
+      "junction_headers": [
+        "FTI JUNCTION (KANTEERAVA STUDIO), RAJAJINAGAR POLICE STATION - VAC",
+        "MAHALAXMI ENTRANCE JUNCTION, RAJAJINAGAR POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Geeta Circle and Jayanagar 27th Cross Junction.pdf",
+      "pages": null,
+      "text_chars": 874,
+      "status": "text",
+      "junction_headers": [
+        "GEETA CIRCLE JUNCTION, JAYANAGAR POLICE STATION - FIXED",
+        "PUTTANNA CIRCLE",
+        "C ARBINDO CIRCLE",
+        "TH CROSS JUNCTION (JAYANAGAR"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Gokuldas Images and Gurugunta Palya Junctions.pdf",
+      "pages": null,
+      "text_chars": 543,
+      "status": "text",
+      "junction_headers": [
+        "GOKULDAS IMAGES JUNCTION, YESHVANTAPUR POLICE STATION - ROAD WIDENING",
+        "DATA B JALAHALLI CROSS",
+        "C BEL CIRCLE RL",
+        "GURUGUNTA PALYA JUNCTION, YESHVANTAPUR POLICE STATION - ROAD WIDENING"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Hains and Haj Camp Junctions.pdf",
+      "pages": null,
+      "text_chars": 655,
+      "status": "text",
+      "junction_headers": [
+        "HAINS JUNCTION, SHIVAJI NAGAR POLICE STATION - VAC",
+        "A HAINS CIRCLE R S S EXCLUSIVE",
+        "HAJ CAMP JUNCTION, SHIVAJI NAGAR POLICE STATION"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Havanur Circle and Jaimunirao Circle Magadi M.pdf",
+      "pages": null,
+      "text_chars": 762,
+      "status": "text",
+      "junction_headers": [
+        "HAVANUR CIRCLE (BASAVESHWARANAGAR) JUNCTION, VIJAYA NAGAR POLICE STATION - FIXED",
+        "JAIMUNIRAO CIRCLE-MAGADI MAIN ROAD JUNCTION, VIJAYA NAGAR POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Hebbal Fly Over and Kodigehalli Gate Junctions.pdf",
+      "pages": null,
+      "text_chars": 768,
+      "status": "text",
+      "junction_headers": [
+        "HEBBAL FLY OVER JUNCTION, HEBBAL POLICE STATION - FIXED",
+        "DATA B BEL CIRCLE L LS",
+        "KODIGEHALLI GATE JUNCTION, HEBBAL POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Hesaragatta Cross and Jalahalli Cross Junction.pdf",
+      "pages": null,
+      "text_chars": 578,
+      "status": "text",
+      "junction_headers": [
+        "HESARAGATTA CROSS JUNCTION, PEENYA POLICE STATION - FIXED",
+        "JALAHALLI CROSS (SM CIRCLE) JUNCTION, PEENYA POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Hoodi and ESI Ramamurthy Nagar Junctions.pdf",
+      "pages": null,
+      "text_chars": 667,
+      "status": "text",
+      "junction_headers": [
+        "HOODI JUNCTION, K.R. PURAM POLICE STATION - FIXED",
+        "RAMAMURTHY NAGAR JUNCTION, K.R. PURAM POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Hope Farm and Kundenahalli Gate Junctions.pdf",
+      "pages": null,
+      "text_chars": 762,
+      "status": "text",
+      "junction_headers": [
+        "HOPE FARM JUNCTION, WHITE FIELD POLICE STATION - FIXED",
+        "KUNDENAHALLI GATE JUNCTION, WHITE FIELD POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Hosakerehalli and Ittamadu unctions.pdf",
+      "pages": null,
+      "text_chars": 694,
+      "status": "text",
+      "junction_headers": [
+        "HOSAKEREHALLI JUNCTION, BANASHANKARI POLICE STATION - VAC",
+        "ITTAMADU JUNCTION, BANASHANKARI POLICE STATION - VAC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "HOSMAT and Kensington Junctions.pdf",
+      "pages": null,
+      "text_chars": 724,
+      "status": "text",
+      "junction_headers": [
+        "HOSMAT JUNCTION, ULSOOR POLICE STATION - BWSSB WORK",
+        "B TRINITY CIRCLE P",
+        "FROMCIRCLE FRO MM AHAL",
+        "KENSINGTON JUNCTION, ULSOOR POLICE STATION - VAC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Hoysala Circle and KIMCO Junctions.pdf",
+      "pages": null,
+      "text_chars": 691,
+      "status": "text",
+      "junction_headers": [
+        "HOYSALA CIRCLE KENGERI UPANAGAR JUNCTION, BYATARAYANAPURA POLICE STATION - FIXED",
+        "KIMCO JUNCTION (MYSORE ROAD), BYATARAYANAPURA POLICE STATION - VAC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "HSR 14th Main and Iblur Junctions.pdf",
+      "pages": null,
+      "text_chars": 760,
+      "status": "text",
+      "junction_headers": [
+        "TH MAIN JUNCTION, MADIWALA POLICE STATION - FIXED",
+        "SARJAPURA RD X ORR JUNCTION TIMINGS DATA CYCLE",
+        "IBLUR JUNCTION (SARJAPUR ROAD), MADIWALA POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Hudson Circle and N R Square Junctions.pdf",
+      "pages": null,
+      "text_chars": 896,
+      "status": "text",
+      "junction_headers": [
+        "HUDSON CIRCLE JUNCTION, ULSOOR GATE POLICE STATION - SYNC",
+        "N.R. SQUARE JUNCTION, ULSOOR GATE POLICE STATION - SYNC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Hulimavu and J D Mara Junctions.pdf",
+      "pages": null,
+      "text_chars": 771,
+      "status": "text",
+      "junction_headers": [
+        "HULIMAVU JUNCTION, MICO LAYOUT POLICE STATION - FIXED",
+        "J.D. MARA JUNCTION, MICO LAYOUT POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "ISRO Airport Road and Kadubeesanahalli Junctions.pdf",
+      "pages": null,
+      "text_chars": 874,
+      "status": "text",
+      "junction_headers": [
+        "ISRO JUNCTION - AIRPORT ROAD, AIRPORT POLICE STATION - VAC",
+        "KADUBEESANAHALLI JUNCTION, AIRPORT POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "J P Nagar 15th Cross and J P Nagar 9th Cross -.pdf",
+      "pages": null,
+      "text_chars": 862,
+      "status": "text",
+      "junction_headers": [
+        "TH CROSS JUNCTION (JP NAGAR",
+        "D CROSS",
+        "TH CROSS &",
+        "TH MAIN JUNCTION, JAYANAGAR POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Jaipuria Junction.pdf",
+      "pages": null,
+      "text_chars": 0,
+      "status": "no_text",
+      "junction_headers": [],
+      "has_timing_table": false,
+      "needs_ocr_or_visual_check": true
+    },
+    {
+      "file": "Jayadeva Hospital and Marenahalli 18th Main Ro.pdf",
+      "pages": null,
+      "text_chars": 800,
+      "status": "text",
+      "junction_headers": [
+        "TH MAIN PETROL BUNK JUNCTION, MICO LAYOUT POLICE STATION"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "JBS Nursing Home and JSS Junctions.pdf",
+      "pages": null,
+      "text_chars": 797,
+      "status": "text",
+      "junction_headers": [
+        "JBS NURSING HOME JUNCTION, BANASHANKARI POLICE STATION - FIXED",
+        "C JSS CIRCLE R S S",
+        "JSS CIRCLE JBS FROM K.R.RD",
+        "C JUNCTION",
+        "JSS JUNCTION, BANASHANKARI POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "K R Market and Minerva Circle Junctions.pdf",
+      "pages": null,
+      "text_chars": 727,
+      "status": "text",
+      "junction_headers": [
+        "K.R. MARKET JUNCTION, K.R. MARKET POLICE STATION - VAC",
+        "MINERVA CIRCLE JUNCTION, K.R. MARKET POLICE STATION - SYNC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "K R Road and K R Road 14th Main Junctions.pdf",
+      "pages": null,
+      "text_chars": 754,
+      "status": "text",
+      "junction_headers": [
+        "K.R. ROAD JUNCTION (NEAR JSS), BANASHANKARI POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Kalyan Nagar ORR and Kammanahalli Junctions.pdf",
+      "pages": null,
+      "text_chars": 819,
+      "status": "text",
+      "junction_headers": [
+        "KALYAN NAGAR ORR JUNCTION, BANASAVADI POLICE STATION - FIXED",
+        "KAMMANAHALLI JUNCTION, BANASAVADI POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Kamakya Nursing Home and Katriguppe Junctions.pdf",
+      "pages": null,
+      "text_chars": 787,
+      "status": "text",
+      "junction_headers": [
+        "KAMAKYA JUNCTION, BANASHANKARI POLICE STATION - VAC",
+        "KATRIGUPPE JUNCTION, BANASHANKARI POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Kankapura and Konanakunte Junctions.pdf",
+      "pages": null,
+      "text_chars": 753,
+      "status": "text",
+      "junction_headers": [
+        "KANAKAPURA - RING ROAD JUNCTION, K.S. LAYOUT POLICE STATION - FIXED",
+        "KONANAKUNTE JUNCTION (KANAKAPURA ROAD), K.S. LAYOUT POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "KHB and Marenahalli Junctions.pdf",
+      "pages": null,
+      "text_chars": 719,
+      "status": "text",
+      "junction_headers": [
+        "KHB JUNCTION, VIJAYA NAGAR POLICE STATION - VAC",
+        "C HAVANUR CIRCLE L RL",
+        "MARENAHALLI JUNCTION (VIJAYANAGAR), VIJAYA NAGAR POLICE STATION - VAC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Kogilu Cross and Yelahanka Circle Junctions.pdf",
+      "pages": null,
+      "text_chars": 803,
+      "status": "text",
+      "junction_headers": [
+        "KOGILU CROSS JUNCTION, YELAHANKA POLICE STATION - FIXED",
+        "FR V O IL M LAGE CROSS JN KOGILU",
+        "C KOGILU CROSS R S",
+        "YELAHANKA CIRCLE JUNCTION, YELAHANKA POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Kudulu Gate and Madiwala Junctions.pdf",
+      "pages": null,
+      "text_chars": 780,
+      "status": "text",
+      "junction_headers": [
+        "KUDULU GATE JUNCTION, MADIWALA POLICE STATION - FIXED",
+        "DATA B DAIRY CIRCLE RL",
+        "MADIWALA CHECK POST JUNCTION, MADIWALA POLICE STATION - VAC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Kuvempu Circle and M S Ramaiah Junctions.pdf",
+      "pages": null,
+      "text_chars": 781,
+      "status": "text",
+      "junction_headers": [
+        "KUVEMPU CIRCLE-BEL JUNCTION, YESHVANTAPUR POLICE STATION - VAC",
+        "C BEL CIRCLE RL S",
+        "FROM BEL CIRCLE"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Kuvempu Circle and Manipal Hospital Junctions.pdf",
+      "pages": null,
+      "text_chars": 735,
+      "status": "text",
+      "junction_headers": [
+        "KUVEMPU CIRCLE JUNCTION - HAL MAIN GATE, AIRPORT POLICE STATION - FIXED",
+        "A ISRO JUNCTION R L S LS L EXCLUSIVE",
+        "MANIPAL HOSPITAL JUNCTION, AIRPORT POLICE STATION - VAC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Lalbagh Main Gate and NIMHANS Junctions.pdf",
+      "pages": null,
+      "text_chars": 587,
+      "status": "text",
+      "junction_headers": [
+        "LALBAGH MAIN GATE JUNCTION, WILSON GARDEN POLICE STATION - VAC",
+        "B K H CIRCLE",
+        "END CIRCLE",
+        "FROM K H CIRCLE B",
+        "A CIRCLE FROM NIMHANS",
+        "A DAIRY CIRCLE LS EXCLUSIVE",
+        "NIMHANS JUNCTION, WILSON GARDEN POLICE STATION - VAC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Lalbagh West Gate and National College Junctio.pdf",
+      "pages": null,
+      "text_chars": 969,
+      "status": "text",
+      "junction_headers": [
+        "LALBAGH WEST GATE JUNCTION, BASAVANAGUDI POLICE STATION - VAC",
+        "NATIONAL COLLEGE JUNCTION, BASAVANAGUDI POLICE STATION - VAC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Leprosy Hospital Circle and M C Circle Junctio.pdf",
+      "pages": null,
+      "text_chars": 774,
+      "status": "text",
+      "junction_headers": [
+        "LEPROSY HOSPITAL CIRCLE (HUNSEMARA) JUNCTION, MAGADI ROAD POLICE STATION - VAC",
+        "M.C.CIRCLE, MAGADI ROAD POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Link Road Malleshwaram and LRDE Junctions.pdf",
+      "pages": null,
+      "text_chars": 721,
+      "status": "text",
+      "junction_headers": [
+        "LINK ROAD-MALLESHWARAM JUNCTION, HIGH GROUNDS POLICE STATION - VAC",
+        "BASAVESHWARA CIRCLE ROAD TIME",
+        "LRDE JUNCTION, HIGH GROUNDS POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Lower Agaram India garage and Mayo Hall Junc.pdf",
+      "pages": null,
+      "text_chars": 746,
+      "status": "text",
+      "junction_headers": [
+        "LOWER AGARAM JUNCTION (INDIA GARAGE), ASHOK NAGAR POLICE STATION - FIXED",
+        "CRAFTS JUNCTION",
+        "C JUNCTION",
+        "DATA B TRINITY JUNCTION LS L",
+        "MAYO HALL JUNCTION, ASHOK NAGAR POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Malleshwaram 18th Cross Circle and Malleshwara.pdf",
+      "pages": null,
+      "text_chars": 777,
+      "status": "text",
+      "junction_headers": [
+        "TH CROSS JUNCTION (SAMPIGE ROAD), MALLESHWARAM POLICE STATION - VAC",
+        "B HDFC JUNCTION LS PEDESTRIAN",
+        "D TWDS CIRCLE",
+        "DTWDS CIRCLE",
+        "TH CROSS",
+        "TH CROSS R S S EXCLUSIVE",
+        "TH CROSS JUNCTION, MALLESHWARAM POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Marathalli Bridge and Yamlur Junctions.pdf",
+      "pages": null,
+      "text_chars": 690,
+      "status": "text",
+      "junction_headers": [
+        "MARATHALLI BRIDGE JUNCTION, AIRPORT POLICE STATION - FIXED",
+        "YAMALUR JUNCTION, AIRPORT POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Mariappa Circle and Nagavara Junctions.pdf",
+      "pages": null,
+      "text_chars": 855,
+      "status": "text",
+      "junction_headers": [
+        "MARIAPPA CIRCLE (CMR CIRCLE) JUNCTION, BANASAVADI POLICE STATION - FIXED",
+        "NAGAVARA JUNCTION (ORR), BANASAVADI POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Modi Bridge and Navrang Junctions.pdf",
+      "pages": null,
+      "text_chars": 831,
+      "status": "text",
+      "junction_headers": [
+        "MODI BRIDGE JUNCTION, MALLESHWARAM POLICE STATION - SYNC",
+        "NAVRANG THEATRE JUNCTION, MALLESHWARAM POLICE STATION - VAC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Modi Hospital and National School Junctions.pdf",
+      "pages": null,
+      "text_chars": 771,
+      "status": "text",
+      "junction_headers": [
+        "MODI HOSPITAL JUNCTION, VIJAYA NAGAR POLICE STATION - FIXED",
+        "NATIONAL SCHOOL JUNCTION, VIJAYA NAGAR POLICE STATION - VAC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Mosque Circle and Pottery Circle Junctions.pdf",
+      "pages": null,
+      "text_chars": 681,
+      "status": "text",
+      "junction_headers": [
+        "MOSQUE CIRCLE (MOSQUE RD - MM RD)JUNCTION, FRAZER TOWN POLICE STATION - FIXED",
+        "TOWN TOWN CIRCLE",
+        "POTTERY CIRCLE JUNCTION, FRAZER TOWN POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Mother Theresa and Nanjappa Circle Junctions.pdf",
+      "pages": null,
+      "text_chars": 734,
+      "status": "text",
+      "junction_headers": [
+        "MOTHER THERESA JUNCTION, ASHOK NAGAR POLICE STATION - FIXED",
+        "A D'SOUZA CIRCLE LS P EXCLUSIVE",
+        "SHULE CIRCLE",
+        "STREET JUNCTION",
+        "NANJAPPA CIRCLE JUNCTION, ASHOK NAGAR POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Mysore Road and Mysore Road Ring Road Junction.pdf",
+      "pages": null,
+      "text_chars": 779,
+      "status": "text",
+      "junction_headers": [
+        "MYSORE ROAD - RING ROAD JUNCTION, BYATARAYANAPURA POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Nanjappa Circle and Chandrika Junctions.pdf",
+      "pages": null,
+      "text_chars": 709,
+      "status": "text",
+      "junction_headers": [
+        "NANJAPPA CIRCLE (VIDYARANYAPURA) JUNCTION, HEBBAL POLICE STATION - FIXED",
+        "CHANDRIKA JUNCTION, HIGH GROUNDS POLICE STATION - VAC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Navarang and Rajajinagar Junctions.pdf",
+      "pages": null,
+      "text_chars": 762,
+      "status": "text",
+      "junction_headers": [
+        "NAVARANG BAR JUNCTION, D",
+        "TH CROSS",
+        "A NAVRANG CIRCLE R L S L L",
+        "RAJAJINAGAR ENTRANCE JUNCTION, RAJAJINAGAR POLICE STATION - VAC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "NGV Rear Gate and Sony World Koramangala Junctio.pdf",
+      "pages": null,
+      "text_chars": 927,
+      "status": "text",
+      "junction_headers": [
+        "NGV REAR GATE JUNCTION, ADUGODI TRAFFIC POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "NTTF Circle and Peenya 2nd Stage Junctions.pdf",
+      "pages": null,
+      "text_chars": 639,
+      "status": "text",
+      "junction_headers": [
+        "NTTF CIRCLE JUNCTION, PEENYA POLICE STATION - FIXED",
+        "TH CROSS R L S EXCLUSIVE",
+        "B TVS CROSS RL S",
+        "D FROM TVS CROSS A",
+        "ND STAGE JUNCTION, PEENYA POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Old Madras Roads Double Road and Old Madras.pdf",
+      "pages": null,
+      "text_chars": 729,
+      "status": "text",
+      "junction_headers": [
+        "OLD MADRAS ROAD & DOUBLE ROAD JUNCTION (PS JUNCTION), INDIRANAGAR POLICE STATION - FIXED",
+        "FT RD.JUNCTION, INDIRANAGAR POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Old Madras Roads Indiranagar 100 Feet Road an.pdf",
+      "pages": null,
+      "text_chars": 708,
+      "status": "text",
+      "junction_headers": [
+        "FT. ROAD JUNCTION, INDIRANAGAR POLICE STATION - FIXED",
+        "OLD MADRAS ROAD & SUDDAGUNTE PALYA JUNCTION, INDIRANAGAR POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Palmgroove and Richmond Circle Junctions.pdf",
+      "pages": null,
+      "text_chars": 770,
+      "status": "text",
+      "junction_headers": [
+        "PALMGROOVE JUNCTION, ASHOK NAGAR POLICE STATION - FIXED",
+        "A CIRCLE",
+        "D'SOUZA CIRCLE",
+        "A SHOOLEY CIRCLE R L S EXCLUSIVE",
+        "RICHMOND CIRCLE JUNCTION, ASHOK NAGAR POLICE STATION - VAC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Platform Road and Shivananda Circle Junctions.pdf",
+      "pages": null,
+      "text_chars": 872,
+      "status": "text",
+      "junction_headers": [
+        "PLATFORM ROAD JUNCTION, HIGH GROUNDS POLICE STATION - VAC",
+        "SHIVANANDA CIRCLE JUNCTION, HIGH GROUNDS POLICE STATION - VAC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Police Corner and Poornima Theatre Junctions.pdf",
+      "pages": null,
+      "text_chars": 872,
+      "status": "text",
+      "junction_headers": [
+        "POLICE CORNER JUNCTION, ULSOOR GATE POLICE STATION - SYNC",
+        "DATA K.R.CIRCLE",
+        "ND CROSS LS",
+        "POORNIMA THEATRE JUNCTION, ULSOOR GATE POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Prasanna and Dr Rajkumar Roads 10th Cross Jun.pdf",
+      "pages": null,
+      "text_chars": 805,
+      "status": "text",
+      "junction_headers": [
+        "PRASANNA JUNCTION, MAGADI ROAD POLICE STATION - VAC",
+        "TH CROSS JUNCTION, MALLESHWARAM POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Puttamma Choultry and Shankar Mutt Junctions.pdf",
+      "pages": null,
+      "text_chars": 797,
+      "status": "text",
+      "junction_headers": [
+        "PUTTAMMA CHOULTRY JUNCTION-NAGARABHAVI ROAD, VIJAYA NAGAR POLICE STATION - FIXED",
+        "SHANKAR MUTT CIRCLE (VIJAYANAGAR) JUNCTION, VIJAYA NAGAR POLICE STATION - VAC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Puttanna and Rajalaxmi Kalyanan Mantapa Juncti.pdf",
+      "pages": null,
+      "text_chars": 701,
+      "status": "text",
+      "junction_headers": [
+        "PUTTANNA JUNCTION, JAYANAGAR POLICE STATION - FIXED",
+        "SHOPPING COMPLEX CIRCLE B",
+        "FROM JP NAGARI CIRCLE",
+        "C SOUTHEND CIRCLE L RL"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "R T Nagar Police Station and Taralabalu Juncti.pdf",
+      "pages": null,
+      "text_chars": 718,
+      "status": "text",
+      "junction_headers": [
+        "R.T. NAGAR POLICE STATION JUNCTION, R.T. NAGAR POLICE STATION - FIXED",
+        "TARALABALU JUNCTION, R.T. NAGAR POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "R V Teachers College and Vani Vilas Roads Shan.pdf",
+      "pages": null,
+      "text_chars": 791,
+      "status": "text",
+      "junction_headers": [
+        "R.V. TEACHER COLLEGE JUNCTION, BASAVANAGUDI POLICE STATION - VAC",
+        "VANI VILAS ROAD & SHANKARMUTT ROAD JUNCTION, BASAVANAGUDI POLICE STATION - VAC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Rajajinagar 1st Block and Rajajinagar 19th Mai.pdf",
+      "pages": null,
+      "text_chars": 802,
+      "status": "text",
+      "junction_headers": [
+        "ST BLOCK JUNCTION, MALLESHWARAM POLICE STATION - VAC",
+        "TH MAIN JUNCTION, MALLESHWARAM POLICE STATION - SYNC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Rajarajeshwari and Satellite Bus Stand Junctio.pdf",
+      "pages": null,
+      "text_chars": 692,
+      "status": "text",
+      "junction_headers": [
+        "RAJARAJESHWARI JUNCTION, BYATARAYANAPURA POLICE STATION - FIXED",
+        "SATELLITE BUS STAND JUNCTION, BYATARAYANAPURA POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Ramaiah Circle and Tamari Kannan Junctions.pdf",
+      "pages": null,
+      "text_chars": 704,
+      "status": "text",
+      "junction_headers": [
+        "RAMAIAH CIRCLE-ULSOOR POLICE STATION JUNCTION, ULSOOR POLICE STATION - SYNC",
+        "TAMARI KANNAN JUNCTION, ULSOOR POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Ring Road Ullal and Srigandakavalu Junctions.pdf",
+      "pages": null,
+      "text_chars": 771,
+      "status": "text",
+      "junction_headers": [
+        "RING ROAD -ULLAL JUNCTION, KAMAKSHIPALYA POLICE STATION - FIXED",
+        "SRIGANDAKAVALU JUNCTION, KAMAKSHIPALYA POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "RRR Okalipuram Circle and 18th Main Jayanaga.pdf",
+      "pages": null,
+      "text_chars": 726,
+      "status": "text",
+      "junction_headers": [
+        "TH BLOCK JUNCTION, MICO LAYOUT POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Sadashivanagar and Tata Institute Circle Junct.pdf",
+      "pages": null,
+      "text_chars": 942,
+      "status": "text",
+      "junction_headers": [
+        "SADASHIVANAGAR JUNCTION, SADASHIVA NAGAR POLICE STATION - VAC",
+        "MEKRI CIRCLE X TATA INSTITUTE ROAD TIMINGS DATA CYCLE",
+        "DATAPOLICE STATIONBMEKRI CIRCLE R S S",
+        "MAR CIRCLE D",
+        "B CIRCLE",
+        "A CIRCLE MARAMMA RL S S",
+        "TATA INSTITUTE CIRCLE JUNCTION, SADASHIVA NAGAR POLICE STATION - VAC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Sagar Appollo and Swagat Main Road Junctions.pdf",
+      "pages": null,
+      "text_chars": 898,
+      "status": "text",
+      "junction_headers": [
+        "SAGAR APPOLLO JUNCTION, MICO LAYOUT POLICE STATION - FIXED",
+        "SWAGAT MAIN ROAD JUNCTION, MICO LAYOUT POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Sagar Theatre and SBM Junctions.pdf",
+      "pages": null,
+      "text_chars": 756,
+      "status": "text",
+      "junction_headers": [
+        "SAGAR THEATRE JUNCTION, UPPAR PETH POLICE STATION - SYNC",
+        "K G CIRCLE",
+        "SUBBANNA CIRCLE A",
+        "FROM SBM FROM K.R. CIRCLE",
+        "B K.R.CIRCLE P EXCLUSIVE R SR S",
+        "SBM JUNCTION, UPPAR PETH POLICE STATION - SYNC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Sarjapur Road Checkpost and Silk Board Junctio.pdf",
+      "pages": null,
+      "text_chars": 1038,
+      "status": "text",
+      "junction_headers": [
+        "SARJAPUR ROAD-CHECKPOST JUNCTION, MADIWALA POLICE STATION - FIXED",
+        "SILK BOARD JUNCTION, MADIWALA POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Shivaji Talkies and Town Hall Junctions.pdf",
+      "pages": null,
+      "text_chars": 807,
+      "status": "text",
+      "junction_headers": [
+        "SHIVAJI TALKIES JUNCTION, ULSOOR GATE POLICE STATION - SYNC",
+        "TOWN HALL JUNCTION, ULSOOR GATE POLICE STATION - SYNC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Shivanahalli and Vijayanagar Bus Stand Junctio.pdf",
+      "pages": null,
+      "text_chars": 752,
+      "status": "text",
+      "junction_headers": [
+        "SHIVANAHALLI JUNCTION, WOC ROAD, VIJAYA NAGAR POLICE STATION - FIXED",
+        "VIJAYANAGAR BUS STAND JUNCTION, VIJAYA NAGAR POLICE STATION"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Siddalingaiah and Devanahalli Cross Junctions.pdf",
+      "pages": null,
+      "text_chars": 733,
+      "status": "text",
+      "junction_headers": [
+        "SIDDALINGAIAH JUNCTION, CUBBON PARK POLICE STATION - VAC",
+        "A HUDSON CIRCLE R L S L L",
+        "WDS K.R.CIRCLEC FROM BIAL",
+        "FROM HUDSON CIRCLE",
+        "DEVANAHALLI CROSS (BYPASS CROSS) JUNCTION, DEVANAHALLI POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Siddapura and Urvashi Junctions.pdf",
+      "pages": null,
+      "text_chars": 674,
+      "status": "text",
+      "junction_headers": [
+        "SIDDAPURA JUNCTION, WILSON GARDEN POLICE STATION - VAC",
+        "A DAIRY CIRCLE LS L",
+        "C CIRCLE",
+        "A HUDSON CIRCLE LS",
+        "URVASHI JUNCTION, WILSON GARDEN POLICE STATION - VAC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Sirsi Circle and Chikkajala Junctions.pdf",
+      "pages": null,
+      "text_chars": 716,
+      "status": "text",
+      "junction_headers": [
+        "SIRSI CIRCLE JUNCTION, CENTRAL POLICE STATION - VAC",
+        "CHIKKAJALA JUNCTION, CHIKKAJALA POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Sony World and Arbindo Circle Junctions.pdf",
+      "pages": null,
+      "text_chars": 818,
+      "status": "text",
+      "junction_headers": [
+        "SONY WORLD JUNCTION (I",
+        "ARBINDO CIRCLE JUNCTION, JAYANAGAR POLICE STATION - VAC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Srinivagilu and UCO Bank Junctions.pdf",
+      "pages": null,
+      "text_chars": 821,
+      "status": "text",
+      "junction_headers": [
+        "SRINIVAGILU JUNCTION (EJIPURA), ADUGODI TRAFFIC POLICE STATION - FIXED",
+        "UCO BANK JUNCTION (FORUM), ADUGODI POLICE STATION - VAC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Subbanna and Upparpeth Junctions.pdf",
+      "pages": null,
+      "text_chars": 562,
+      "status": "text",
+      "junction_headers": [
+        "SUBBANNA JUNCTION, UPPAR PETH POLICE STATION - VAC",
+        "ANAND RAO CIRCLE K.G.CIRCLE",
+        "A K.G.CIRCLE S P",
+        "UPPARPETH JUNCTION, UPPAR PETH POLICE STATION - SYNC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Subedhar Chatram Road and B M Shri CMH and 100.pdf",
+      "pages": null,
+      "text_chars": 779,
+      "status": "text",
+      "junction_headers": [
+        "SUBEDHAR CHATRAM ROAD JUNCTION - NEAR SHESHADRIPURAM PS, HIGH GROUNDS POLICE STATION - FIXED",
+        "RAO CIRCLE"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Thomas Bakery and Tyagi Henagalavarayan Juncti.pdf",
+      "pages": null,
+      "text_chars": 829,
+      "status": "text",
+      "junction_headers": [
+        "THOMAS BAKERY JUNCTION, SHIVAJI NAGAR POLICE STATION - VAC",
+        "TYAGI HENAGALAVARAYAN JUNCTION (DICKENSON RD.), SHIVAJI NAGAR POLICE STATION - VAC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "TIMKIN and Veerasandra Junctions.pdf",
+      "pages": null,
+      "text_chars": 776,
+      "status": "text",
+      "junction_headers": [
+        "TIMKIN JUNCTION, ELECTRONIC CITY POLICE STATION - FIXED",
+        "VEERASANDRA JUNCTION, ELECTRONIC CITY POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Trinity Circle and Webbs Circle Junctions.pdf",
+      "pages": null,
+      "text_chars": 813,
+      "status": "text",
+      "junction_headers": [
+        "TRINITY CIRCLE JUNCTION, ULSOOR POLICE STATION - SYNC",
+        "B WEBS JUNCTION R S S EXCLUSIVE",
+        "FROM R CIRCLE AMAIAH A",
+        "WEBBS CIRCLE JUNCTION, ULSOOR POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Ullasappa and Vishweshwaraiah Junctions.pdf",
+      "pages": null,
+      "text_chars": 806,
+      "status": "text",
+      "junction_headers": [
+        "ULLASAPPA JUNCTION, BANASAVADI POLICE STATION - FIXED",
+        "D KULLAPPA CIRCLE L RL S",
+        "VISHWESHWARAIAH JUNCTION (UTTAM SAGAR), BANASAVADI POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Ulsoor Gate and Anand Rao Junctions.pdf",
+      "pages": null,
+      "text_chars": 875,
+      "status": "text",
+      "junction_headers": [
+        "ULSOOR GATE JUNCTION, ULSOOR GATE POLICE STATION - SYNC",
+        "C HUDSON CIRCLE",
+        "ANAND RAO JUNCTION, UPPAR PETH POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Veeranna Palya and Bhadrappa Layout Junctions.pdf",
+      "pages": null,
+      "text_chars": 959,
+      "status": "text",
+      "junction_headers": [
+        "VEERANNA PALYA JUNCTION (BEL, H.O.), FRAZER TOWN POLICE STATION - VAC",
+        "SERVICE ROAD CIRCLE",
+        "B BEL CIRCLE L S UL S EXCLUSIVE",
+        "BHADRAPPA LAYOUT JUNCTION, HEBBAL POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Vidyapeeta Circle and Yediyur Circle Junctions.pdf",
+      "pages": null,
+      "text_chars": 781,
+      "status": "text",
+      "junction_headers": [
+        "VIDTAPETTA CIRCLE JUNCTION, BASAVANAGUDI POLICE STATION - FIXED",
+        "THYAGARAJANAGAR CIRCLE",
+        "YEDIYUR CIRCLE JUNCTION, BASAVANAGUDI POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Vijipura Cross and Devanahalli Cross Junctions.pdf",
+      "pages": null,
+      "text_chars": 601,
+      "status": "text",
+      "junction_headers": [
+        "VIJIPURA CROSS-DEVANAHALLI CROSS JUNCTION, DEVANAHALLI POLICE STATION - FIXED",
+        "RANI CROSS",
+        "BHEL JUNCTION, ELECTRONIC CITY POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Vinayaka and Coles Park Junctions.pdf",
+      "pages": null,
+      "text_chars": 839,
+      "status": "text",
+      "junction_headers": [
+        "VINAYAKA JUNCTION, SADASHIVA NAGAR POLICE STATION - FIXED",
+        "TH CROSS",
+        "C HAINS CIRCLE RL S",
+        "COLES PARK JUNCTION, SHIVAJI NAGAR POLICE STATION - VAC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Wilson Garden and Amritahalli Junctions.pdf",
+      "pages": null,
+      "text_chars": 860,
+      "status": "text",
+      "junction_headers": [
+        "TH CROSS JUNCTION, WILSON GARDEN POLICE STATION - FIXED",
+        "DAIRY CIRCLE X WILSON GARDEN RD TIMINGS DATA CYCLE",
+        "A DAIRY CIRCLE RL S LS EXCLUSIVE",
+        "AMRITAHALLI JUNCTION (BYATARAYANAPURA AIRPORT ROAD), YELAHANKA POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Wipro and Hennur Road Davis Road Junctions.pdf",
+      "pages": null,
+      "text_chars": 706,
+      "status": "text",
+      "junction_headers": [
+        "WIPRO JUNCTION, ELECTRONIC CITY POLICE STATION - FIXED",
+        "HENNUR ROAD-DAVIS ROAD JUNCTION, FRAZER TOWN POLICE STATION - FIXED"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    },
+    {
+      "file": "Yellahanka Bypass and BEL Circle Junctions.pdf",
+      "pages": null,
+      "text_chars": 870,
+      "status": "text",
+      "junction_headers": [
+        "YELAHANKA BYPASS JUNCTION, YELAHANKA POLICE STATION - FIXED",
+        "SERVICE ROAD CIRCLE A",
+        "B KUVEMPU CIRCLE RL S LS",
+        "BEL CIRCLE JUNCTION, YESHVANTAPUR POLICE STATION - VAC"
+      ],
+      "has_timing_table": true,
+      "needs_ocr_or_visual_check": false
+    }
+  ]
+}

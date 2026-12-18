@@ -1,0 +1,77 @@
+RRR (OKALIPURAM) JUNCTION, MALLESHWARAM POLICE STATION - SYNC
+
+                                                                                                       TIMINGS DATA                                                           CYCLE
+                                                                                                                                                                               TIME
+                                                                                                                                  PHASE
+                                                                                                                                                                 3
+               ROAD FROM                                                                                              1         2
+
+                           A                                                       PLATFORM                   R          S                  S      EXCLUSIVE
+                                                                                                                                                      PEDESTRIAN
+DATA                       B                                                       KARNATAKA                                    LS
+
+                                                                                   BHAVAN
+
+                           C                                                       OKALIPURAM                       L
+
+               07:00                                                                            12:00            50             115                20                            185
+
+               12:00                                                                            16:00            40             105                20                            165
+
+TIMINGS        16:00                                                                            21:00            50             115                20                            185
+
+               21:00                                                                            23:00            40             105                20                            165
+
+                                                                                                                                                                         FROM    A
+                                                                                                                                                                      JAYADEVA
+                                                                                                                                                                                                                              FROM J.P.NAGAR
+                       A                                                                                   B  FROM                                                                                                               3RD PHASE
+FROM PLATFORM                                                                                                                                                                                                            C
+                                                                                                              KARNATAKA
+     JUNCTION
+                                                                                                              BHAVAN
+                                                                                C
+                                                                                                                                         D
+
+                                                                                                                                FROM TILAK
+                                                                                                                                   NAGAR
+
+                  FROM                                                                                                                             B
+               OKALIPURAM
+
+                                                                                                                                                      FROM RAGI
+                                                                                                                                                   GUDDA
+
+TILAK NAGAR RD X JAYADEVA RD                                                                                     TIMINGS DATA                                                    CYCLE
+                                                                                                                                                                                  TIME
+                                                                                                                                PHASE
+                                                                                                                                                                                  150
+      ROAD FROM                                                                                        1            2       3                  4                  5               185
+                                                                                                                                                                                  155
+      A                                                                            JAYADEVA     RL S                LS      L                                                     175
+                                                                                                                                                                                  130
+      B                                                                            RAGI GUDDA                       LS                         L                  EXCLUSIVE       145
+                                                                                                                                                                     PEDESTRIAN
+DATA
+
+      C J.P.NAGAR                                                                                                           RL S
+
+                  3RD PHASE
+
+      D                                                                            TILAK NAGAR         L                                    RL S
+
+      07:00                                                                        08:00               25        50         40                 25                 10
+
+      08:00                                                                        11:00               35        60         50                 30                 10
+
+TIMINGS 11:00                                                                      17:00               30        50         40                 25                 10
+
+      17:00                                                                        21:00               35        50         50                 30                 10
+
+      21:00                                                                        23:00               25        50         30                 20                 05
+
+SUNDAY 07:30                                                                       22:30               25        50         37                 25                 08
+
+28TH MAIN JAYANAGAR 9TH BLOCK JUNCTION, MICO LAYOUT POLICE STATION - FIXED
+                                                                    97
+

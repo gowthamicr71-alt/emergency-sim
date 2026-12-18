@@ -1,0 +1,73 @@
+                           HULIMAVU JUNCTION, MICO LAYOUT POLICE STATION - FIXED
+
+                     BANNERGHATTA RD X HULIMAVU JN         TIMINGS DATA                                                                      CYCLE
+                                                                                                                                              TIME
+                                                                                      PHASE
+                                                                                                                                              075
+                           ROAD FROM                          1             2                   3                  4                          115
+                                                                                                                                              085
+                              A             HULIMAVU       RL              L                                      EXCLUSIVE                   120
+                                                                                                                     PEDESTRIAN               075
+                     DATA     B             BANNERGATTA              R            S                S                                          072
+
+                              C             AREKERE           L                                 LS
+
+                           07:00            08:00          15           15                   35                   10
+
+                           08:00            10:00             25        15                   65                   10
+
+                     TIMINGS 10:00          17:30          15           15                   45                   10
+
+                           17:30            20:30             25        15                   70                   10
+
+                           20:30            22:00          15           15                   40                   05
+
+                     SUNDAY 07:00           22:00          15           15                   35                   07
+
+                           NAGAPPA COMPLEX
+
+                  B                                                     FROM A
+         FROM                                                        JAYADEVA
+BANNERUGHATTA                                                        HOSPITAL
+
+                                                           C                                                                                        B  FROM
+                                                               FROM
+                                                                                                                                                       BANNERUGHATTA
+                                                            AREKERE
+                                                                                                                                                       ROAD
+
+                                                HIGH MAST                                                                        CONTROLLER
+
+                           A                                                                             FROM  C
+                                                                                                      J.P.NAGAR
+                           FROM
+                              HULIMAVU
+
+                           BANNERUGHATTA RD X              TIMINGS DATA                                                          CYCLE
+                           J.P.NAGAR DOUBLE RD                                                                                    TIME
+                                                                                         PHASE
+                                                                                                                                  100
+                           ROAD FROM                       1            2                    3                    4               170
+                                                                                                                                  100
+                           A JAYADEVA R S                                      S                      EXCLUSIVE                   170
+                                        HOSPITAL                                                         PEDESTRIAN               095
+                                                                                                                                  097
+                     DATA  B            BANNERUGHATTA                   LS                   L
+
+                           C            J.P.NAGAR          L                         RL
+
+                           07:00            08:00          20           45           25                        10
+
+                           08:00            10:30          35           95           30                        10
+
+                     TIMINGS 10:30          17:00          20           45           25                        10
+
+                           17:00            21:30          35           95           30                        10
+
+                           21:30            23:00          20           45           25                        05
+
+                     SUNDAY 07:00           22:30          20           45           25                        07
+
+                           J.D. MARA JUNCTION, MICO LAYOUT POLICE STATION - FIXED
+                                                                              101
+

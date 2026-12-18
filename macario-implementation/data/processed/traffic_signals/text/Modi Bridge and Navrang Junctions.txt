@@ -1,0 +1,83 @@
+            MODI BRIDGE JUNCTION, MALLESHWARAM POLICE STATION - SYNC
+
+            T.V.TOWER RD X HEBBAL RD                                                                 TIMINGS DATA                                                                                                                                       CYCLE
+                                                                                                                                                                                                                                                         TIME
+                     ROAD FROM                                                                                                   PHASE
+                                                                                                                                                                                                                                          5
+                                                                                       1                 2       3                             4
+
+                  A                   MODI HOSPITAL                                    RL S              LS
+
+                  B                   NAVRANG                                                            L S RL S                                                                                                                         EXCLUSIVE
+                                                                                                                                                                                                                                             PEDESTRIAN
+DATA
+
+                  C                   RAJAJINAGAR                                                                L                         RL
+
+                                      1ST BLOCK
+
+                  D                   SHIVANNAHALLI                                    L                                                   RL
+
+                                      JN
+
+            06:30                         08:30                                        22                52      17                        27                                   10                                                                                                 140
+
+            08:30                         11:00                                        32                67      22                        37                                   10                                                                                                 180
+
+TIMINGS 11:00                             16:00                                        22                52      17                        27                                   10                                                                                                 140
+
+            16:00                         21:00                                        32                67      22                        37                                   10                                                                                                 180
+
+            21:00                         23:00                                        22                52      17                        27                                   10                                                                                                 140
+
+                                      UNDER PASS                                                                                        NOTE: AMBER = 3 SEC. FOR ALL THE PHASES
+                                                           FROM RAJAJI NAGAR I
+                                                               BLOCK JN       C                                                                                                                                                                                   FROM
+                                                                                                                                                                                                                                                                 A   YESHWANTHPUR
+
+FROM MODI
+
+HOSPITAL A
+
+                                                                                       FROM NAVRANG              HOSPITAL FROM MODI D
+
+                                                                                       B
+
+                                                                                                                                                                                                                                                                                              FROM B
+
+                                                                                                                                                                                                                                                                                        MALLESHWARAM
+
+            D NAVRANGFROM                                                                                                                                        FROM MAJESTIC
+                                                                                                                                                                                                                                 THEATRESHIVANAHLLI JN
+                          UNDER PASS
+                                                                                                                                                                                                                C
+
+            DR.RAJKUMAR RD X M.K.K. RD                                                               TIMINGS DATA                                                                                                                         CYCLE
+                                                                                                                                                                                                                                           TIME
+                                                                                                                          PHASE
+                                                                                                                                                                                                                                           126
+                     ROAD FROM                                                                       1       2                          3         4                                                                                        175
+                                                                                                                                                                                                                                           126
+                                      A   YESHWANTHPUR R L S                                                                                                                                                                               175
+                                                                                                                                                                                                                                           121
+                                      B   MALLESHWARAM                                                       LS                         L         EXCLUSIVE
+                                                                                                                                                     PEDESTRIAN
+            DATA
+
+                                      C   MAJESTIC                                                                   RL S
+
+                                      D   MODI HOSPITAL                                              L       LS
+
+                     06:30                                                      08:30                43      43                  30               10
+
+                     08:30                                                      11:00                60      60                  45               10
+
+            TIMINGS 11:00                                                       16:00                43      43                  30               10
+
+                     16:00                                                      21:00                60      60                  45               10
+
+                     21:00                                                      23:00                43      43                  30               05
+
+NAVRANG THEATRE JUNCTION, MALLESHWARAM POLICE STATION - VAC
+                                                                95
+

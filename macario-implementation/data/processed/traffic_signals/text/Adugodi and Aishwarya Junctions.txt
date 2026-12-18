@@ -1,0 +1,75 @@
+                                                           ADUGODI JUNCTION, ADUGODI POLICE STATION - VAC
+
+      HOSUR LASKAR RD X NEW MICO RD                                                            TIMINGS DATA                                                                                          CYCLE
+                                                                                                                                                                                                      TIME
+                  ROAD FROM                                                                                     PHASE
+                                                                                                                                                                                      4
+                                                                                           1            2            3
+
+                                                        A      UCO BANK                    LS                        L
+
+                                                        B      KORAMANGALA                              RL S                                                                    EXCLUSIVE
+                                                                                                                             RL S                                                  PEDESTRIAN
+DATA                                                           VILLAGE
+
+                                                        C      MICO BANDE
+
+                  D                                            ANEPALYA                    LS           L
+
+               07:00                                                08:00                  40           20           30                                                         10                               100
+TIMINGS 08:00                                                       11:00                                                                                                                                     190 (145)
+weekdays 11:00                                                      16:30                  90 (70)      35 (25)      55 (40)                                                    10
+/(sunday)                                                           21:00                                                                                                                                        135
+                                                                    23:00                  65           25           35                                                         10                            190 (145)
+               16:30
+               21:00                                                                       90 (70)      35 (25)      55 (40)                                                    10                               098
+
+                                                                                           40           20           30                                                         08
+
+                                                           C   FROM MICO                                                 FROM
+                                                                  BANDE                                                     VENKATAPURA
+
+FROM UCO                                                                   D  FROM                                                                           D                                                                   B
+                                                                                                        JAKKASANDRA FROM A                                                                                                                   FROM
+ BANK JN A                                                                    ANEPALYA JN
+                                                                                                                                                                  SERVICE ROAD                                                          KRUPANIDHI
+                                                     B                                                                                                                                                                                          JN
+
+                                                                                                                                                                                                                         SERVICE ROAD
+
+                  FROM                                                                                                   AISHWARYA
+                     KORAMANGALA
+                                                                                                                         DEPARTMENTAL
+                         VILLAGE
+                                                                                                                              STORES                                                  C        FROM
+                                                                                                                                                                                                  KORAMAGALA
+
+                                                                                                                                                                                                      WIPRO
+
+                                                                                               TIMINGS DATA                                                                                                   CYCLE
+                                                                                                                                                                                                                TIME
+                                                                                                              PHASE
+                                                                                                                                                                                                              120 (088)
+           ROAD FROM                                                          1                     2            3       4                                                         5                          175 (118)
+                                                                                                                                                                                                              155 (108)
+           A                                            JAKKASANDRA        RL S                                                                                                 10 (8)                        175 (123)
+                                                                                                                                                                                10 (8)                        120 (071)
+           B                                            KRUPANIDHI                         RL S             L                                                                   10 (8)EXCLUSIVE
+                                                                                                                                                                                10 (8)   PEDESTRIAN
+DATA                                                                                                                                                                            10 (6)
+
+           C                                            WIPRO                 L                         RL S
+
+           D                                            VENKATAPURA                                                  RL S
+
+           07:00                                           08:00              30 (20)          40 (30)      25 (20)    15 (10)
+                                                           11:00              60 (40)          35 (25)      35 (25)     35 (20)
+TIMINGS    08:00                                           16:30              75 (50)          25 (20)      25 (20)     20 (10)
+weekdays   11:00                                           21:00              60 (50)          35 (25)      35 (25)     35 (15)
+/(sunday)  16:30                                           23:00              30 (20)          40 (20)      25 (15)     15 (10)
+
+           21:00
+
+AISHWARYA JUNCTION (7th Mn. 1st Block Koramangala), ADUGODI TRAFFIC POLICE STATION - FIXED
+                                                                                1
+

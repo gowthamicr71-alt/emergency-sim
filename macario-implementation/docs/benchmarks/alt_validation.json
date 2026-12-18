@@ -1,0 +1,1737 @@
+{
+  "generated_at": "2026-12-06T14:17:24+00:00",
+  "graph": {
+    "junctions": 199287,
+    "roads": 496809
+  },
+  "graph_load_s": 59.2,
+  "alt": {
+    "landmarks": 12,
+    "build_or_load_s": 3.9,
+    "memory_mb": 38.3,
+    "fingerprint": "f01e96cf99911f41"
+  },
+  "tolerance": {
+    "relative": 1e-09,
+    "absolute_s": 1e-06
+  },
+  "scenarios": [
+    {
+      "label": "free_flow",
+      "pairs": 79,
+      "reachable": 79,
+      "unreachable": 0,
+      "mismatches": [],
+      "astar_ms": {
+        "n": 79,
+        "mean": 400.6570531674248,
+        "median": 240.61380000784993,
+        "p95": 1455.4049998987466,
+        "max": 1598.5868000425398
+      },
+      "alt_ms": {
+        "n": 79,
+        "mean": 212.13012657576252,
+        "median": 109.73759996704757,
+        "p95": 842.2719000373036,
+        "max": 1313.7764998245984
+      },
+      "astar_expanded": {
+        "n": 79,
+        "mean": 47677.60759493671,
+        "median": 27516.0,
+        "p95": 156310.0,
+        "max": 185768.0
+      },
+      "alt_expanded": {
+        "n": 79,
+        "mean": 6823.379746835443,
+        "median": 2969.0,
+        "p95": 26391.0,
+        "max": 43702.0
+      },
+      "by_kind": {
+        "cross_city": {
+          "n": 11,
+          "astar_ms_median": 99.76979997009039,
+          "alt_ms_median": 89.62250011973083
+        },
+        "long": {
+          "n": 46,
+          "astar_ms_median": 447.5924000144005,
+          "alt_ms_median": 222.94689994305372
+        },
+        "nearby": {
+          "n": 20,
+          "astar_ms_median": 18.63160007633269,
+          "alt_ms_median": 4.468000028282404
+        },
+        "same_node": {
+          "n": 1,
+          "astar_ms_median": 14.575100038200617,
+          "alt_ms_median": 0.09789993055164814
+        },
+        "short": {
+          "n": 1,
+          "astar_ms_median": 19.033499993383884,
+          "alt_ms_median": 4.515300039201975
+        }
+      }
+    },
+    {
+      "label": "congested_jams",
+      "pairs": 79,
+      "reachable": 79,
+      "unreachable": 0,
+      "mismatches": [],
+      "astar_ms": {
+        "n": 79,
+        "mean": 516.8766468362529,
+        "median": 257.28549994528294,
+        "p95": 1818.3880001306534,
+        "max": 2011.6808998864144
+      },
+      "alt_ms": {
+        "n": 79,
+        "mean": 353.9279215362017,
+        "median": 137.02520006336272,
+        "p95": 1549.2418999783695,
+        "max": 2327.498700004071
+      },
+      "astar_expanded": {
+        "n": 79,
+        "mean": 49109.93670886076,
+        "median": 28637.0,
+        "p95": 160491.0,
+        "max": 184792.0
+      },
+      "alt_expanded": {
+        "n": 79,
+        "mean": 10638.898734177215,
+        "median": 4378.0,
+        "p95": 45977.0,
+        "max": 67531.0
+      },
+      "by_kind": {
+        "cross_city": {
+          "n": 11,
+          "astar_ms_median": 173.6747999675572,
+          "alt_ms_median": 134.97249991632998
+        },
+        "long": {
+          "n": 46,
+          "astar_ms_median": 610.063900006935,
+          "alt_ms_median": 330.91759984381497
+        },
+        "nearby": {
+          "n": 20,
+          "astar_ms_median": 9.223999921232462,
+          "alt_ms_median": 7.606500061228871
+        },
+        "same_node": {
+          "n": 1,
+          "astar_ms_median": 0.038899946957826614,
+          "alt_ms_median": 0.05719996988773346
+        },
+        "short": {
+          "n": 1,
+          "astar_ms_median": 39.009299827739596,
+          "alt_ms_median": 8.17990000359714
+        }
+      }
+    }
+  ],
+  "unreachable": {
+    "target": 7218644718,
+    "closed_roads": 1,
+    "astar": "RouteNotFoundError (expected)",
+    "alt": "RouteNotFoundError (expected)"
+  },
+  "rows": {
+    "free_flow": [
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 21.600000094622374,
+        "alt_ms": 4.419799894094467,
+        "astar_expanded": 675,
+        "alt_expanded": 96,
+        "cost_s": 141.64131344776837,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 13.805099995806813,
+        "alt_ms": 1.4648998621851206,
+        "astar_expanded": 79,
+        "alt_expanded": 60,
+        "cost_s": 177.72726402169272,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 14.765399973839521,
+        "alt_ms": 4.468000028282404,
+        "astar_expanded": 419,
+        "alt_expanded": 154,
+        "cost_s": 102.60988447022758,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 14.704599976539612,
+        "alt_ms": 1.0599000379443169,
+        "astar_expanded": 238,
+        "alt_expanded": 29,
+        "cost_s": 78.72227540941572,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 13.942999998107553,
+        "alt_ms": 0.8602000307291746,
+        "astar_expanded": 166,
+        "alt_expanded": 26,
+        "cost_s": 104.42188453421271,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 22.341799922287464,
+        "alt_ms": 10.796200018376112,
+        "astar_expanded": 1753,
+        "alt_expanded": 499,
+        "cost_s": 476.1570099738133,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 16.608000034466386,
+        "alt_ms": 3.6278001498430967,
+        "astar_expanded": 464,
+        "alt_expanded": 131,
+        "cost_s": 97.93462536401425,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 17.363499850034714,
+        "alt_ms": 1.8644998781383038,
+        "astar_expanded": 881,
+        "alt_expanded": 62,
+        "cost_s": 168.83308823394609,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 46.933700097724795,
+        "alt_ms": 14.23229998908937,
+        "astar_expanded": 4442,
+        "alt_expanded": 379,
+        "cost_s": 383.93276490418555,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 37.49329992569983,
+        "alt_ms": 22.8925000410527,
+        "astar_expanded": 3669,
+        "alt_expanded": 677,
+        "cost_s": 631.2320747376323,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 32.3208998888731,
+        "alt_ms": 3.799899946898222,
+        "astar_expanded": 2625,
+        "alt_expanded": 116,
+        "cost_s": 340.82284915118606,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 15.040599973872304,
+        "alt_ms": 2.581600099802017,
+        "astar_expanded": 485,
+        "alt_expanded": 108,
+        "cost_s": 133.05079459564024,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 56.29380000755191,
+        "alt_ms": 13.85600003413856,
+        "astar_expanded": 7305,
+        "alt_expanded": 577,
+        "cost_s": 597.6019520330636,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 16.320700058713555,
+        "alt_ms": 4.812699975445867,
+        "astar_expanded": 802,
+        "alt_expanded": 183,
+        "cost_s": 219.27181662173098,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 14.536499977111816,
+        "alt_ms": 2.0274000708013773,
+        "astar_expanded": 433,
+        "alt_expanded": 62,
+        "cost_s": 114.77160817670038,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 27.956200065091252,
+        "alt_ms": 29.539700131863356,
+        "astar_expanded": 3134,
+        "alt_expanded": 1025,
+        "cost_s": 533.8820357555103,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 50.12780008837581,
+        "alt_ms": 10.254000080749393,
+        "astar_expanded": 5324,
+        "alt_expanded": 328,
+        "cost_s": 348.55638868323126,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 18.63160007633269,
+        "alt_ms": 6.757199997082353,
+        "astar_expanded": 990,
+        "alt_expanded": 291,
+        "cost_s": 196.22042013275527,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 79.91730002686381,
+        "alt_ms": 45.48850003629923,
+        "astar_expanded": 10109,
+        "alt_expanded": 1675,
+        "cost_s": 522.7540506362658,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 47.425900120288134,
+        "alt_ms": 17.685499973595142,
+        "astar_expanded": 6028,
+        "alt_expanded": 690,
+        "cost_s": 392.89976878231096,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 279.3402001261711,
+        "alt_ms": 103.13190007582307,
+        "astar_expanded": 32570,
+        "alt_expanded": 2969,
+        "cost_s": 1275.640355861969,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 876.9326000474393,
+        "alt_ms": 137.44369987398386,
+        "astar_expanded": 96728,
+        "alt_expanded": 3789,
+        "cost_s": 1897.273644471486,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 1457.4331000912935,
+        "alt_ms": 842.2719000373036,
+        "astar_expanded": 154896,
+        "alt_expanded": 25155,
+        "cost_s": 2279.033128896802,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 240.61380000784993,
+        "alt_ms": 26.859999867156148,
+        "astar_expanded": 37001,
+        "alt_expanded": 737,
+        "cost_s": 1087.2034261783156,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 509.6885999664664,
+        "alt_ms": 193.21639998815954,
+        "astar_expanded": 55397,
+        "alt_expanded": 5396,
+        "cost_s": 1537.5257023004533,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 865.302300080657,
+        "alt_ms": 195.22079988382757,
+        "astar_expanded": 103445,
+        "alt_expanded": 6474,
+        "cost_s": 1912.163654997996,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 348.6339000519365,
+        "alt_ms": 393.86850013397634,
+        "astar_expanded": 51659,
+        "alt_expanded": 12245,
+        "cost_s": 1400.5335977673415,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 1195.6840998027474,
+        "alt_ms": 1216.5999000426382,
+        "astar_expanded": 153951,
+        "alt_expanded": 43702,
+        "cost_s": 2458.4733412750497,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 302.6868999004364,
+        "alt_ms": 109.73759996704757,
+        "astar_expanded": 34782,
+        "alt_expanded": 3751,
+        "cost_s": 1387.0838409093724,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 168.47630008123815,
+        "alt_ms": 31.25749994069338,
+        "astar_expanded": 19018,
+        "alt_expanded": 894,
+        "cost_s": 1120.2519225113085,
+        "match": true
+      },
+      {
+        "kind": "cross_city",
+        "reachable": true,
+        "astar_ms": 187.72859987802804,
+        "alt_ms": 148.4626999590546,
+        "astar_expanded": 20286,
+        "alt_expanded": 4650,
+        "cost_s": 772.5115007218095,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 57.77839990332723,
+        "alt_ms": 11.355900205671787,
+        "astar_expanded": 10855,
+        "alt_expanded": 469,
+        "cost_s": 1434.8538211735338,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 660.5835999362171,
+        "alt_ms": 773.829999845475,
+        "astar_expanded": 94099,
+        "alt_expanded": 26391,
+        "cost_s": 1616.7436296531725,
+        "match": true
+      },
+      {
+        "kind": "short",
+        "reachable": true,
+        "astar_ms": 19.033499993383884,
+        "alt_ms": 4.515300039201975,
+        "astar_expanded": 3342,
+        "alt_expanded": 158,
+        "cost_s": 314.5732095325212,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 920.38459982723,
+        "alt_ms": 402.77549996972084,
+        "astar_expanded": 122892,
+        "alt_expanded": 16338,
+        "cost_s": 2508.9893487385048,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 885.1320999674499,
+        "alt_ms": 498.00270004197955,
+        "astar_expanded": 106566,
+        "alt_expanded": 17841,
+        "cost_s": 1872.0153820068488,
+        "match": true
+      },
+      {
+        "kind": "cross_city",
+        "reachable": true,
+        "astar_ms": 187.11389997042716,
+        "alt_ms": 134.71160014159977,
+        "astar_expanded": 20200,
+        "alt_expanded": 4096,
+        "cost_s": 707.525898225644,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 1455.4049998987466,
+        "alt_ms": 610.7359998859465,
+        "astar_expanded": 179451,
+        "alt_expanded": 18490,
+        "cost_s": 2468.254650288984,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 585.7703001238406,
+        "alt_ms": 786.197799956426,
+        "astar_expanded": 74140,
+        "alt_expanded": 23437,
+        "cost_s": 1390.6705824291316,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 333.69020000100136,
+        "alt_ms": 18.05309997871518,
+        "astar_expanded": 36557,
+        "alt_expanded": 608,
+        "cost_s": 1193.8352537401836,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 263.50450003519654,
+        "alt_ms": 113.68250008672476,
+        "astar_expanded": 28133,
+        "alt_expanded": 2914,
+        "cost_s": 943.8036079506858,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 128.66599997505546,
+        "alt_ms": 78.54530005715787,
+        "astar_expanded": 15073,
+        "alt_expanded": 2428,
+        "cost_s": 1162.219147109925,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 616.5785999037325,
+        "alt_ms": 596.2159000337124,
+        "astar_expanded": 66826,
+        "alt_expanded": 16232,
+        "cost_s": 1594.9461143111644,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 447.5924000144005,
+        "alt_ms": 233.11259993351996,
+        "astar_expanded": 49054,
+        "alt_expanded": 6512,
+        "cost_s": 1535.2575445255368,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 1573.6916000023484,
+        "alt_ms": 222.94689994305372,
+        "astar_expanded": 143830,
+        "alt_expanded": 5491,
+        "cost_s": 2313.895177048117,
+        "match": true
+      },
+      {
+        "kind": "cross_city",
+        "reachable": true,
+        "astar_ms": 329.67019989155233,
+        "alt_ms": 201.91990002058446,
+        "astar_expanded": 36484,
+        "alt_expanded": 6080,
+        "cost_s": 1124.3757384033122,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 640.0421999860555,
+        "alt_ms": 192.4952999688685,
+        "astar_expanded": 73562,
+        "alt_expanded": 4658,
+        "cost_s": 1919.6500129739693,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 1210.586099885404,
+        "alt_ms": 484.66599988751113,
+        "astar_expanded": 123190,
+        "alt_expanded": 12922,
+        "cost_s": 2147.882795780126,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 1598.5868000425398,
+        "alt_ms": 1313.7764998245984,
+        "astar_expanded": 185768,
+        "alt_expanded": 40060,
+        "cost_s": 2579.1185672964752,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 242.94849997386336,
+        "alt_ms": 123.54140006937087,
+        "astar_expanded": 27516,
+        "alt_expanded": 3479,
+        "cost_s": 1297.5947357628563,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 295.52929988130927,
+        "alt_ms": 388.56870005838573,
+        "astar_expanded": 33332,
+        "alt_expanded": 11848,
+        "cost_s": 1212.742250662626,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 172.70870017819107,
+        "alt_ms": 125.37449994124472,
+        "astar_expanded": 20771,
+        "alt_expanded": 3888,
+        "cost_s": 1567.382413998101,
+        "match": true
+      },
+      {
+        "kind": "cross_city",
+        "reachable": true,
+        "astar_ms": 43.76989998854697,
+        "alt_ms": 28.690499952062964,
+        "astar_expanded": 5770,
+        "alt_expanded": 872,
+        "cost_s": 494.38219972108584,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 1421.1184000596404,
+        "alt_ms": 578.9608000777662,
+        "astar_expanded": 156310,
+        "alt_expanded": 15774,
+        "cost_s": 2662.829749790415,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 250.19860011525452,
+        "alt_ms": 18.140700180083513,
+        "astar_expanded": 30179,
+        "alt_expanded": 414,
+        "cost_s": 1390.8326983498794,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 400.6954999640584,
+        "alt_ms": 43.52790000848472,
+        "astar_expanded": 47426,
+        "alt_expanded": 1157,
+        "cost_s": 1240.1645821179163,
+        "match": true
+      },
+      {
+        "kind": "cross_city",
+        "reachable": true,
+        "astar_ms": 99.76979997009039,
+        "alt_ms": 62.30669980868697,
+        "astar_expanded": 11586,
+        "alt_expanded": 1876,
+        "cost_s": 608.8710183329297,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 344.16740015149117,
+        "alt_ms": 379.7267999034375,
+        "astar_expanded": 39572,
+        "alt_expanded": 10121,
+        "cost_s": 1005.4748915702806,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 932.3730999603868,
+        "alt_ms": 294.2711999639869,
+        "astar_expanded": 104001,
+        "alt_expanded": 8346,
+        "cost_s": 1726.147176259405,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 1054.493600036949,
+        "alt_ms": 308.1521999556571,
+        "astar_expanded": 136469,
+        "alt_expanded": 11505,
+        "cost_s": 1953.0651650387065,
+        "match": true
+      },
+      {
+        "kind": "cross_city",
+        "reachable": true,
+        "astar_ms": 95.07669997401536,
+        "alt_ms": 89.62250011973083,
+        "astar_expanded": 14981,
+        "alt_expanded": 3473,
+        "cost_s": 606.907629672578,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 1088.7670000083745,
+        "alt_ms": 54.973100079223514,
+        "astar_expanded": 131552,
+        "alt_expanded": 2053,
+        "cost_s": 2549.240586586149,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 282.7502000145614,
+        "alt_ms": 111.27160000614822,
+        "astar_expanded": 41564,
+        "alt_expanded": 2935,
+        "cost_s": 1250.4620875743765,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 418.80910005420446,
+        "alt_ms": 527.8262998908758,
+        "astar_expanded": 46832,
+        "alt_expanded": 20680,
+        "cost_s": 1215.757563575983,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 1173.649000003934,
+        "alt_ms": 518.6914999503642,
+        "astar_expanded": 156195,
+        "alt_expanded": 19402,
+        "cost_s": 3217.779462845027,
+        "match": true
+      },
+      {
+        "kind": "cross_city",
+        "reachable": true,
+        "astar_ms": 198.8769001327455,
+        "alt_ms": 139.5634999498725,
+        "astar_expanded": 22272,
+        "alt_expanded": 4896,
+        "cost_s": 963.0193098807906,
+        "match": true
+      },
+      {
+        "kind": "cross_city",
+        "reachable": true,
+        "astar_ms": 56.54680007137358,
+        "alt_ms": 26.96809987537563,
+        "astar_expanded": 10044,
+        "alt_expanded": 1062,
+        "cost_s": 859.9425553359732,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 246.51330010965466,
+        "alt_ms": 235.4633999057114,
+        "astar_expanded": 38511,
+        "alt_expanded": 9148,
+        "cost_s": 1216.6104988264112,
+        "match": true
+      },
+      {
+        "kind": "cross_city",
+        "reachable": true,
+        "astar_ms": 54.83600008301437,
+        "alt_ms": 45.79830006696284,
+        "astar_expanded": 8844,
+        "alt_expanded": 1464,
+        "cost_s": 924.3679585418973,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 128.85310011915863,
+        "alt_ms": 42.413300136104226,
+        "astar_expanded": 16021,
+        "alt_expanded": 1206,
+        "cost_s": 927.5196543600106,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 824.3480001110584,
+        "alt_ms": 368.42700000852346,
+        "astar_expanded": 101369,
+        "alt_expanded": 13857,
+        "cost_s": 1816.0218817588334,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 534.2659999150783,
+        "alt_ms": 229.59430003538728,
+        "astar_expanded": 62332,
+        "alt_expanded": 9180,
+        "cost_s": 1433.2682548878306,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 1364.617699990049,
+        "alt_ms": 1252.8967999387532,
+        "astar_expanded": 182226,
+        "alt_expanded": 40819,
+        "cost_s": 2742.3948116125694,
+        "match": true
+      },
+      {
+        "kind": "cross_city",
+        "reachable": true,
+        "astar_ms": 144.27219983190298,
+        "alt_ms": 110.55970005691051,
+        "astar_expanded": 19142,
+        "alt_expanded": 4585,
+        "cost_s": 790.2571876153743,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 146.49179996922612,
+        "alt_ms": 58.03880002349615,
+        "astar_expanded": 24202,
+        "alt_expanded": 2307,
+        "cost_s": 1093.8093583648044,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 206.57850010320544,
+        "alt_ms": 132.28749996051192,
+        "astar_expanded": 26482,
+        "alt_expanded": 4073,
+        "cost_s": 954.3491896082253,
+        "match": true
+      },
+      {
+        "kind": "cross_city",
+        "reachable": true,
+        "astar_ms": 42.28339996188879,
+        "alt_ms": 17.39239995367825,
+        "astar_expanded": 5634,
+        "alt_expanded": 589,
+        "cost_s": 712.6144697416444,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 447.56349991075695,
+        "alt_ms": 167.03429981134832,
+        "astar_expanded": 65619,
+        "alt_expanded": 5982,
+        "cost_s": 1536.094553257216,
+        "match": true
+      },
+      {
+        "kind": "same_node",
+        "reachable": true,
+        "astar_ms": 14.575100038200617,
+        "alt_ms": 0.09789993055164814,
+        "astar_expanded": 1,
+        "alt_expanded": 1,
+        "cost_s": 0.0,
+        "match": true
+      }
+    ],
+    "congested_jams": [
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 8.272799896076322,
+        "alt_ms": 4.3650001753121614,
+        "astar_expanded": 934,
+        "alt_expanded": 160,
+        "cost_s": 168.6747412951302,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 0.5934999790042639,
+        "alt_ms": 1.5436999965459108,
+        "astar_expanded": 87,
+        "alt_expanded": 66,
+        "cost_s": 187.301268791366,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 3.158099949359894,
+        "alt_ms": 5.079800030216575,
+        "astar_expanded": 427,
+        "alt_expanded": 164,
+        "cost_s": 104.22635802911934,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 1.6895998269319534,
+        "alt_ms": 1.1702000629156828,
+        "astar_expanded": 232,
+        "alt_expanded": 29,
+        "cost_s": 78.72227540941572,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 1.3085000682622194,
+        "alt_ms": 0.7589999586343765,
+        "astar_expanded": 164,
+        "alt_expanded": 25,
+        "cost_s": 104.42188453421271,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 11.99080003425479,
+        "alt_ms": 9.26299998536706,
+        "astar_expanded": 1408,
+        "alt_expanded": 373,
+        "cost_s": 476.1570099738133,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 3.913099877536297,
+        "alt_ms": 3.734000027179718,
+        "astar_expanded": 414,
+        "alt_expanded": 130,
+        "cost_s": 97.93462536401425,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 6.641600048169494,
+        "alt_ms": 2.3276000283658504,
+        "astar_expanded": 787,
+        "alt_expanded": 67,
+        "cost_s": 169.4223353176001,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 39.65270007029176,
+        "alt_ms": 21.94519992917776,
+        "astar_expanded": 4756,
+        "alt_expanded": 770,
+        "cost_s": 424.58524758491615,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 24.210399948060513,
+        "alt_ms": 13.89449997805059,
+        "astar_expanded": 3370,
+        "alt_expanded": 494,
+        "cost_s": 631.2320747376323,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 48.96829999051988,
+        "alt_ms": 32.08849998190999,
+        "astar_expanded": 5658,
+        "alt_expanded": 1060,
+        "cost_s": 471.48963566527925,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 3.396200016140938,
+        "alt_ms": 2.5199998635798693,
+        "astar_expanded": 457,
+        "alt_expanded": 88,
+        "cost_s": 145.57648914448788,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 70.67520008422434,
+        "alt_ms": 35.608300007879734,
+        "astar_expanded": 7282,
+        "alt_expanded": 889,
+        "cost_s": 633.3491634054332,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 9.223999921232462,
+        "alt_ms": 7.606500061228871,
+        "astar_expanded": 861,
+        "alt_expanded": 201,
+        "cost_s": 234.12002582063587,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 3.597100032493472,
+        "alt_ms": 2.220399910584092,
+        "astar_expanded": 421,
+        "alt_expanded": 56,
+        "cost_s": 114.77160817670038,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 22.473899880424142,
+        "alt_ms": 30.21729993633926,
+        "astar_expanded": 3004,
+        "alt_expanded": 1074,
+        "cost_s": 564.0255887767619,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 71.54350006021559,
+        "alt_ms": 24.649899918586016,
+        "astar_expanded": 5523,
+        "alt_expanded": 505,
+        "cost_s": 366.44425894730244,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 10.409499984234571,
+        "alt_ms": 14.413899974897504,
+        "astar_expanded": 1026,
+        "alt_expanded": 334,
+        "cost_s": 210.03367729279697,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 119.67790010385215,
+        "alt_ms": 108.63270005211234,
+        "astar_expanded": 10535,
+        "alt_expanded": 2318,
+        "cost_s": 551.0578562721134,
+        "match": true
+      },
+      {
+        "kind": "nearby",
+        "reachable": true,
+        "astar_ms": 70.6275999546051,
+        "alt_ms": 25.27340012602508,
+        "astar_expanded": 5629,
+        "alt_expanded": 622,
+        "cost_s": 406.01561431797694,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 366.23040004633367,
+        "alt_ms": 130.05000003613532,
+        "astar_expanded": 31601,
+        "alt_expanded": 3734,
+        "cost_s": 1326.021051067943,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 1079.4709001202136,
+        "alt_ms": 226.6194000840187,
+        "astar_expanded": 97285,
+        "alt_expanded": 7886,
+        "cost_s": 1940.4203639152051,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 1717.6073999144137,
+        "alt_ms": 1500.6545998621732,
+        "astar_expanded": 160147,
+        "alt_expanded": 45977,
+        "cost_s": 2476.2661536973615,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 354.0811000857502,
+        "alt_ms": 102.15600021183491,
+        "astar_expanded": 37255,
+        "alt_expanded": 3134,
+        "cost_s": 1123.3304367696915,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 505.07209985516965,
+        "alt_ms": 310.9573998954147,
+        "astar_expanded": 55966,
+        "alt_expanded": 8768,
+        "cost_s": 1601.1169564344877,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 1308.653799816966,
+        "alt_ms": 628.463399829343,
+        "astar_expanded": 123941,
+        "alt_expanded": 21038,
+        "cost_s": 2179.924384681132,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 653.5556998569518,
+        "alt_ms": 555.1986000500619,
+        "astar_expanded": 57377,
+        "alt_expanded": 15513,
+        "cost_s": 1516.9951298114036,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 1721.711999969557,
+        "alt_ms": 1916.830499889329,
+        "astar_expanded": 153313,
+        "alt_expanded": 54494,
+        "cost_s": 2562.451686851671,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 333.4278999827802,
+        "alt_ms": 125.57170004583895,
+        "astar_expanded": 38988,
+        "alt_expanded": 4677,
+        "cost_s": 1498.1399553256276,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 246.23969988897443,
+        "alt_ms": 90.79889999702573,
+        "astar_expanded": 22307,
+        "alt_expanded": 2644,
+        "cost_s": 1209.088234237246,
+        "match": true
+      },
+      {
+        "kind": "cross_city",
+        "reachable": true,
+        "astar_ms": 234.11429999396205,
+        "alt_ms": 176.71359982341528,
+        "astar_expanded": 21050,
+        "alt_expanded": 5882,
+        "cost_s": 844.3004922029812,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 84.67549993656576,
+        "alt_ms": 36.06269997544587,
+        "astar_expanded": 11637,
+        "alt_expanded": 1353,
+        "cost_s": 1590.6921711932046,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 1043.9369000960141,
+        "alt_ms": 986.0614000353962,
+        "astar_expanded": 101845,
+        "alt_expanded": 33106,
+        "cost_s": 1748.8604994149603,
+        "match": true
+      },
+      {
+        "kind": "short",
+        "reachable": true,
+        "astar_ms": 39.009299827739596,
+        "alt_ms": 8.17990000359714,
+        "astar_expanded": 3420,
+        "alt_expanded": 181,
+        "cost_s": 333.7167157460717,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 1262.0830000378191,
+        "alt_ms": 867.5599000416696,
+        "astar_expanded": 128426,
+        "alt_expanded": 27794,
+        "cost_s": 2685.901504999852,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 1186.6619000211358,
+        "alt_ms": 1019.0524000208825,
+        "astar_expanded": 112079,
+        "alt_expanded": 32462,
+        "cost_s": 2010.8864350187378,
+        "match": true
+      },
+      {
+        "kind": "cross_city",
+        "reachable": true,
+        "astar_ms": 173.6747999675572,
+        "alt_ms": 130.4164999164641,
+        "astar_expanded": 20027,
+        "alt_expanded": 4489,
+        "cost_s": 729.8426023930207,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 2011.6808998864144,
+        "alt_ms": 1265.5273000709713,
+        "astar_expanded": 184546,
+        "alt_expanded": 41338,
+        "cost_s": 2694.212369316287,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 742.6952999085188,
+        "alt_ms": 957.1641001384705,
+        "astar_expanded": 80571,
+        "alt_expanded": 28730,
+        "cost_s": 1500.5720823809934,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 305.73919997550547,
+        "alt_ms": 23.209800012409687,
+        "astar_expanded": 33555,
+        "alt_expanded": 778,
+        "cost_s": 1217.2282519114963,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 532.5220001395792,
+        "alt_ms": 309.6722001209855,
+        "astar_expanded": 42532,
+        "alt_expanded": 9867,
+        "cost_s": 1174.0023914215121,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 114.20409986749291,
+        "alt_ms": 64.8344000801444,
+        "astar_expanded": 14946,
+        "alt_expanded": 2150,
+        "cost_s": 1202.0917152330314,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 794.4296998903155,
+        "alt_ms": 730.9164998587221,
+        "astar_expanded": 68401,
+        "alt_expanded": 20276,
+        "cost_s": 1684.163289573447,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 607.0940000936389,
+        "alt_ms": 589.77170009166,
+        "astar_expanded": 51164,
+        "alt_expanded": 17663,
+        "cost_s": 1686.7674894420093,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 1543.3137998916209,
+        "alt_ms": 444.5416999515146,
+        "astar_expanded": 145885,
+        "alt_expanded": 12308,
+        "cost_s": 2470.508360122373,
+        "match": true
+      },
+      {
+        "kind": "cross_city",
+        "reachable": true,
+        "astar_ms": 412.8402001224458,
+        "alt_ms": 195.0383000075817,
+        "astar_expanded": 39802,
+        "alt_expanded": 7284,
+        "cost_s": 1190.020511944243,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 860.6664000544697,
+        "alt_ms": 330.91759984381497,
+        "astar_expanded": 84105,
+        "alt_expanded": 12294,
+        "cost_s": 2142.083349129128,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 1291.474600089714,
+        "alt_ms": 732.0497001055628,
+        "astar_expanded": 117698,
+        "alt_expanded": 19973,
+        "cost_s": 2278.337799523662,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 1818.3880001306534,
+        "alt_ms": 1549.2418999783695,
+        "astar_expanded": 184546,
+        "alt_expanded": 45969,
+        "cost_s": 2692.206060356482,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 323.9407001528889,
+        "alt_ms": 242.12840013206005,
+        "astar_expanded": 29594,
+        "alt_expanded": 7573,
+        "cost_s": 1400.461969106675,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 242.81960004009306,
+        "alt_ms": 252.91809998452663,
+        "astar_expanded": 28637,
+        "alt_expanded": 7490,
+        "cost_s": 1258.9839438237893,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 173.9010999444872,
+        "alt_ms": 155.77569999732077,
+        "astar_expanded": 19587,
+        "alt_expanded": 4378,
+        "cost_s": 1626.685110616138,
+        "match": true
+      },
+      {
+        "kind": "cross_city",
+        "reachable": true,
+        "astar_ms": 46.88629996962845,
+        "alt_ms": 42.00579994358122,
+        "astar_expanded": 6106,
+        "alt_expanded": 1525,
+        "cost_s": 532.3613645101599,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 1608.8020000606775,
+        "alt_ms": 1029.3674001004547,
+        "astar_expanded": 157565,
+        "alt_expanded": 33007,
+        "cost_s": 2819.312533671697,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 363.07870014570653,
+        "alt_ms": 80.15429996885359,
+        "astar_expanded": 32896,
+        "alt_expanded": 2830,
+        "cost_s": 1486.2414948139433,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 370.2335001435131,
+        "alt_ms": 57.56670003756881,
+        "astar_expanded": 44016,
+        "alt_expanded": 1432,
+        "cost_s": 1243.903707265592,
+        "match": true
+      },
+      {
+        "kind": "cross_city",
+        "reachable": true,
+        "astar_ms": 178.34080010652542,
+        "alt_ms": 177.7620001230389,
+        "astar_expanded": 14859,
+        "alt_expanded": 4936,
+        "cost_s": 723.5939779803965,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 417.8385999985039,
+        "alt_ms": 349.4626001920551,
+        "astar_expanded": 40559,
+        "alt_expanded": 12176,
+        "cost_s": 1055.1978818330617,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 1199.1125999484211,
+        "alt_ms": 450.3258001059294,
+        "astar_expanded": 109546,
+        "alt_expanded": 13751,
+        "cost_s": 1825.3933057174613,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 1455.666300142184,
+        "alt_ms": 483.5315002128482,
+        "astar_expanded": 131913,
+        "alt_expanded": 14530,
+        "cost_s": 1995.8973859341202,
+        "match": true
+      },
+      {
+        "kind": "cross_city",
+        "reachable": true,
+        "astar_ms": 137.85050017759204,
+        "alt_ms": 134.97249991632998,
+        "astar_expanded": 15820,
+        "alt_expanded": 4271,
+        "cost_s": 639.1978413682183,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 1525.9322999045253,
+        "alt_ms": 137.02520006336272,
+        "astar_expanded": 122716,
+        "alt_expanded": 3208,
+        "cost_s": 2580.738081911668,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 452.2511998657137,
+        "alt_ms": 167.66999987885356,
+        "astar_expanded": 40894,
+        "alt_expanded": 4915,
+        "cost_s": 1284.5976375508137,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 610.063900006935,
+        "alt_ms": 1036.9242001324892,
+        "astar_expanded": 56798,
+        "alt_expanded": 28236,
+        "cost_s": 1417.7717745329492,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 1963.7366998940706,
+        "alt_ms": 2076.5299000777304,
+        "astar_expanded": 160491,
+        "alt_expanded": 55906,
+        "cost_s": 3399.4700211774957,
+        "match": true
+      },
+      {
+        "kind": "cross_city",
+        "reachable": true,
+        "astar_ms": 251.77800003439188,
+        "alt_ms": 189.74460009485483,
+        "astar_expanded": 23108,
+        "alt_expanded": 5453,
+        "cost_s": 1015.5805457113923,
+        "match": true
+      },
+      {
+        "kind": "cross_city",
+        "reachable": true,
+        "astar_ms": 124.000099953264,
+        "alt_ms": 56.89580016769469,
+        "astar_expanded": 11059,
+        "alt_expanded": 2061,
+        "cost_s": 913.5163642530248,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 302.00110003352165,
+        "alt_ms": 233.9172000065446,
+        "astar_expanded": 35580,
+        "alt_expanded": 7610,
+        "cost_s": 1230.5327364565042,
+        "match": true
+      },
+      {
+        "kind": "cross_city",
+        "reachable": true,
+        "astar_ms": 69.6154001634568,
+        "alt_ms": 45.44010013341904,
+        "astar_expanded": 8868,
+        "alt_expanded": 1690,
+        "cost_s": 956.1747908126389,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 142.48579996638,
+        "alt_ms": 115.22260005585849,
+        "astar_expanded": 17451,
+        "alt_expanded": 2936,
+        "cost_s": 1026.6734582703216,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 1058.335600188002,
+        "alt_ms": 635.2091000881046,
+        "astar_expanded": 103483,
+        "alt_expanded": 16402,
+        "cost_s": 1934.7818534828962,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 545.6251001451164,
+        "alt_ms": 339.01909994892776,
+        "astar_expanded": 58618,
+        "alt_expanded": 11006,
+        "cost_s": 1476.888710081833,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 2000.963500002399,
+        "alt_ms": 2327.498700004071,
+        "astar_expanded": 184792,
+        "alt_expanded": 67531,
+        "cost_s": 2964.3486817143953,
+        "match": true
+      },
+      {
+        "kind": "cross_city",
+        "reachable": true,
+        "astar_ms": 184.73220011219382,
+        "alt_ms": 182.6081001199782,
+        "astar_expanded": 22043,
+        "alt_expanded": 6800,
+        "cost_s": 894.6423788983825,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 222.84750011749566,
+        "alt_ms": 82.0187998469919,
+        "astar_expanded": 25845,
+        "alt_expanded": 3278,
+        "cost_s": 1214.1413414932247,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 257.28549994528294,
+        "alt_ms": 153.27979996800423,
+        "astar_expanded": 25618,
+        "alt_expanded": 4250,
+        "cost_s": 983.9019823991698,
+        "match": true
+      },
+      {
+        "kind": "cross_city",
+        "reachable": true,
+        "astar_ms": 70.22909983061254,
+        "alt_ms": 44.984000036492944,
+        "astar_expanded": 6231,
+        "alt_expanded": 1062,
+        "cost_s": 765.4512612403101,
+        "match": true
+      },
+      {
+        "kind": "long",
+        "reachable": true,
+        "astar_ms": 655.5832999292761,
+        "alt_ms": 328.7456000689417,
+        "astar_expanded": 67601,
+        "alt_expanded": 9042,
+        "cost_s": 1614.0730755514269,
+        "match": true
+      },
+      {
+        "kind": "same_node",
+        "reachable": true,
+        "astar_ms": 0.038899946957826614,
+        "alt_ms": 0.05719996988773346,
+        "astar_expanded": 1,
+        "alt_expanded": 1,
+        "cost_s": 0.0,
+        "match": true
+      }
+    ]
+  },
+  "jams_added": 20000
+}

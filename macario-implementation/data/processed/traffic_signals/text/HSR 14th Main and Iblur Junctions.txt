@@ -1,0 +1,86 @@
+                                 HSR 14TH MAIN JUNCTION, MADIWALA POLICE STATION - FIXED
+
+                                                                                      TIMINGS DATA
+
+RING ROAD X 14TH MAIN HSR LYT                                                                        PHASE                                                               CYCLE
+                                                                                                                                                                          TIME
+
+                           ROAD FROM                                              1       2          3                   4                                5
+
+                           A                  SILK BOARD               RL S               L
+
+                           B                  AUTOMART                                RL S           L                                                    EXCLUSIVE
+                                                                                                                                                             PEDESTRIAN
+DATA
+
+                           C                  AGARA                                              RL S                    L
+
+                  D                           HSR BDA                             L                                   RL S
+                                              COMPLEX
+               07:00                                                              60      30         70                  25                               00             185
+               08:00                               08:00
+               11:00                               11:00                          80      40         90                  35                               10             255
+TIMINGS 16:30                                      16:30
+               21:00                               21:00                          60      30         80                  30                               10             210
+                                                   23:00
+                                                                                  70      40         100                 35                               10             255
+
+                                                                                  60      30         80                  25                               00             195
+
+                                                 FROM         B
+                                                    AUTOMART
+         HSR 3RD
+          SECTOR                                                           AGARA
+                                                                            LAKE
+        A
+                                                                                                 FROM
+FROM SILK                                                                                        SARJAPUR
+  BOARD
+                                                                                                                B
+
+                                                                                                                                                                                FROM
+                                                                                                                                                                                SILK BOARD
+
+                                                                                                                                                                                    C
+
+                                                                             FROM C
+
+                                                                             AGARA
+
+                  HSR                                                                                                    MARFROM        A
+                                                                                                                             ATHAHALLI
+                  BDA
+
+                  COMPLEX     FROM
+                                 HSR BDA
+                                     COMPLEX
+
+                                 D
+
+                           SARJAPURA RD X ORR JUNCTION                                    TIMINGS DATA                                                                   CYCLE
+                                                                                                                                                                          TIME
+                                                                                                               PHASE
+                                                                                                                                                                          190
+                                              ROAD               FROM                 1          2                    3                    4                              210
+                                                                                                                                                                          190
+                                              A                  MARATHALLI           RL         L                                         EXCLUSIVE                      210
+                                                                                                                                              PEDESTRIAN                  210
+                           DATA               B                  SARJAPUR                     R      S                   S                                                190
+
+                                              C                  SILK BOARD           L                               LS
+
+                                              07:00              8:00                 60         40                80                      10
+
+                                              08:00              10:30                80         40                80                      10
+
+                                              10:30              17:00                60         60                60                      10
+
+                  TIMINGS 17:00 20:30 100 40 60 10
+
+                                              20:30              23:00                80         60                60                      10
+
+                       SUNDAY 07:00                              22:00                60         40                80                      10
+
+                  IBLUR JUNCTION (SARJAPUR ROAD), MADIWALA POLICE STATION - FIXED
+                                                                             86
+

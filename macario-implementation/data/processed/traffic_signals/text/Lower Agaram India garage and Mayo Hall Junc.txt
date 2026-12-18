@@ -1,0 +1,71 @@
+LOWER AGARAM JUNCTION (INDIA GARAGE), ASHOK NAGAR POLICE STATION - FIXED
+
+      VICTORIA RD X PALMGROOVE RD                                                       TIMINGS DATA                                                                            CYCLE
+                                                                                                                                                                                  TIME
+                 ROAD FROM                                                                                          PHASE
+                                                                                                                                                                  4
+                                                                                                        1      2                          3
+
+                                 A                              HOSMAT                  RL S                   L                          P       EXCLUSIVE
+                                                                                                                                                     PEDESTRIAN
+      DATA                       B                              HAL AIRPORT                                    LS                         L
+
+                                 C                              VIVEKNAGAR                                              RL
+
+               07:00                                                             08:30  40                     70                         50      10                        170
+
+               08:30                                                             11:00  50                     100                        70      10                        230
+
+TIMINGS 11:00                                                                    17:30  40                     70                         50      10                        170
+
+               17:30                                                             20:30  50                     100                        70      10                        230
+
+               20:30                                                             23:00  40                     70                         50      10                        170
+
+SUNDAY 07:30                                                                     23:00  40                     70                         50      10                        170
+
+                                                                   TWDS D SOUZA
+                                                                CIRCLE
+
+                        INDIA GARAGE                                                                                                   A
+
+           C                                                                                                   FROM CAUVERY ARTS &
+                                                                                                                   CRAFTS JUNCTION
+     FROM
+VIVEKNAGAR                                                                                FROM HOSMAT
+                                                                                              JUNCTION
+                                                             B
+                                                                                        A
+
+                                                                                                                           MAYO HALL                                                                    B FROM TRINITY
+                                                                                                                                                               C                                                              JUNCTION
+
+                                                                                                                                                                                        PARK
+
+               FROM HAL AIRPORT                                                                                                                   FRO
+                                                                                                                                                      M
+                                                                                                                                                        AD R RO ESIDEN
+                                                                                                                                                                 CY
+
+M.G.ROAD X COMMISSIONARATE RD JN                                                                                   TIMINGS DATA                                                         CYCLE
+                                                                                                                                                                                         TIME
+                                                                                                                           PHASE
+                                                                                                                                                                                         085
+      ROAD FROM                                                                                         1           2                         3                         4                150
+                                                                                                                                                                                         120
+            A CAUVERY ARTS R                                                                                S           S                                               EXCLUSIVE
+                                                                & CRAFTS                                                                                                   PEDESTRIAN
+
+DATA        B                                                   TRINITY JUNCTION                                    LS                        L
+
+            C                                                   RESIDENCY ROAD                          L                                 RL
+
+      07:00                                                                      09:00                  25          25                        25                        10
+
+TIMINGS 09:00                                                                    20:00                  50         40                         50                        10
+
+      20:00                                                                      23:00                  40          30                        40                        10
+
+            MAYO HALL JUNCTION, ASHOK NAGAR POLICE STATION - FIXED
+                                                               16
+

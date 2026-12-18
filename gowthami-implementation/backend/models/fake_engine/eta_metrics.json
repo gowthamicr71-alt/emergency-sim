@@ -1,0 +1,69 @@
+{
+  "data": "SYNTHETIC development simulation (see docs/ML_METHODOLOGY.md)",
+  "n_trips": 2190,
+  "n_seeds": 30,
+  "train_trips": 1642,
+  "test_trips": 548,
+  "chosen_model": "gradient_boosting",
+  "features": [
+    "route_km",
+    "n_junctions",
+    "hour",
+    "is_weekend",
+    "mean_congestion",
+    "n_signals",
+    "astar_eta_s",
+    "unit_type_ambulance",
+    "unit_type_fire_engine",
+    "unit_type_patrol_car"
+  ],
+  "target": "correction_s",
+  "cv": [
+    {
+      "model": "linear_regression",
+      "cv_mae_s_mean": 3.1430204371207857,
+      "cv_mae_s_sd": 0.27445434358059273
+    },
+    {
+      "model": "random_forest",
+      "cv_mae_s_mean": 3.1369829515334615,
+      "cv_mae_s_sd": 0.43770936107646236
+    },
+    {
+      "model": "gradient_boosting",
+      "cv_mae_s_mean": 3.099123532572314,
+      "cv_mae_s_sd": 0.42027835615441295
+    }
+  ],
+  "test": [
+    {
+      "model": "astar_only",
+      "test_mae_s": 4.049452554744526,
+      "test_rmse_s": 7.030726359252373,
+      "test_r2": 0.9855863408565895
+    },
+    {
+      "model": "linear_regression",
+      "test_mae_s": 2.8433805615441328,
+      "test_rmse_s": 4.035071283773196,
+      "test_r2": 0.9952523764009873
+    },
+    {
+      "model": "random_forest",
+      "test_mae_s": 2.7798450163996193,
+      "test_rmse_s": 4.35320307096309,
+      "test_r2": 0.9944742439115243
+    },
+    {
+      "model": "gradient_boosting",
+      "test_mae_s": 2.9534525349436764,
+      "test_rmse_s": 4.423358593092389,
+      "test_r2": 0.9942947043637874
+    }
+  ],
+  "linear_math_check": {
+    "max_abs_diff_ne_vs_sklearn": 8.876455126483052e-12,
+    "max_abs_diff_gd_vs_sklearn": 1.044101740621528e-06
+  },
+  "model_file": "models\\eta.joblib"
+}

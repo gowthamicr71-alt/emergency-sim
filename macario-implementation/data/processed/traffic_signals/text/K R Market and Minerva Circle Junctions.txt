@@ -1,0 +1,85 @@
+                     K.R. MARKET JUNCTION, K.R. MARKET POLICE STATION - VAC
+
+                                                                                                                      TIMINGS DATA                                                         CYCLE
+                                                                                                                                                                                            TIME
+                                                                                                                                            PHASE
+                                                                                                                                                                             3
+                                                                                                ROAD FROM                        1                  2
+
+                                                                                                A  TOWNHALL           RL S                          L
+
+                                                                                                B  MEDICAL                                          RL S                     L
+
+                                                                                                   COLLEGE
+
+                        DATA
+
+                                                                                                C BRIYAND SQUARE                                                          R      S
+
+                                                                                                D  BRIYAND                       L                                           L
+
+                                                                                                   SERVICE ROAD
+
+                                      06:00                                                        08:00                         20                 40                       30                        090
+
+                                      08:00                                                        12:00                         30                 60                       50                        140
+
+                     TIMINGS 12:00                                                                 16:00                         25                 60                       60                        145
+
+                                      16:00                                                        21:00                         30                 65                       50                        145
+
+                                      21:00                                                        23:00                         20                 40                       30                        090
+
+                        SUNDAY 06:30                                                               23:00                         30                 60                       40                        130
+
+                     B  FROM MEDICAL
+                           COLLEGE
+
+                                                                                                                                                                                                            V R R FROM
+                                                                                                                                                                                                                 OAD
+
+                                                                                                                                                                                    A
+                                                                                                                                                                                               A
+
+FROM TOWNHALL                                                                                      C FROM BRIYAND
+
+A                                                                                                          SQUARE
+
+                                                                                                    D FROM BRIYAND SERVICE ROAD                     FROM LALBAGH                                                                     FROM MARKET
+                                                                                                                                                                   C                                                         B
+
+               SHOPS                                                                                                                                                                TOWARDS
+                                     TWDS AVENUE                                                                                                                                       BHARAT TALKIES
+
+                                        ROAD
+                                                                                  MARKET BUS
+                                                                                      TERMINUS
+
+                                                                                                                      TIMINGS DATA
+
+                                                                                                                                                    PHASE                                           CYCLE
+                                                                                                                                                                                                      TIME
+                     ROAD FROM                                                                                    1                  2                                3
+                                                                                                                                                                                    4
+
+                     A                R V ROAD                                                                    LS                 EXCLUSIVE                        L
+                                                                                                                                        PEDESTRIAN
+               DATA  B                MARKET                                                                                                           RL
+
+                                 C    LALBAGH                                                                     L                                                              RL S
+
+                             07:00         9:00                                                                   53                 15                               35            38                                  141
+                             09:00         11:00
+               TIMINGS 11:00               16:00                                                                  85                 15                               43            43                                  186
+                             16:00         20:00
+                             20:00         23:00                                                                  53                 15                               35            50                                  153
+               SUNDAY 07:00                22:00
+                                                                                                                  53                 15                               53            67                                  233
+
+                                                                                                                  53                 15                               35            38                                  141
+
+                                                                                                                  53                 15                               35            38                                  141
+
+                     MINERVA CIRCLE JUNCTION, K.R. MARKET POLICE STATION - SYNC
+                                                                       80
+
